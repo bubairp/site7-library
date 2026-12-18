@@ -1,0 +1,65 @@
+{
+    "format": 1,
+    "title": "05 Page Banner",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "05 Page Banner",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "background": "surfaceDark",
+                        "overlay": "surfaceDark",
+                        "overlayStrength": "50",
+                        "tone": "dark",
+                        "paddingTop": "xxl",
+                        "paddingBottom": "xxl",
+                        "height": "half",
+                        "contentPosition": "middle",
+                        "columns": "1",
+                        "gap": "lg",
+                        "contentWidth": "boxed"
+                    }
+                },
+                "bgMedia": [
+                    {
+                        "file": "images/206f8e7df0a8dc54.webp",
+                        "alt": "",
+                        "title": "Alesia kazantceva V Wc Plb Hgl Yc unsplash"
+                    }
+                ]
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "align": "center"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "heading": "Page banner block",
+                                        "headingTags": "h1",
+                                        "Description": "<p>Page Banner · Show banner heading: on · Background image set.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

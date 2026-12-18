@@ -1,0 +1,29 @@
+{
+    "format": 1,
+    "handle": "18-image-video-with-text",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "18 Image/Video with Text",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elButton",
+        "elHeading",
+        "elImage",
+        "elText"
+    ],
+    "requires": [],
+    "images": [
+        {
+            "file": "images/ab5e01b971b085a3.webp",
+            "title": "Domenico loia h GV2 Tf Oh0ns unsplash",
+            "alt": "",
+            "credit": ""
+        }
+    ],
+    "leftOut": [],
+    "source": {
+        "uid": "ff5c3396-a4a4-4728-a399-b7a2193b9dc0",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

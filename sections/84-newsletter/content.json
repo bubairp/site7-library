@@ -1,0 +1,86 @@
+{
+    "format": 1,
+    "title": "84 Newsletter",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "84 Newsletter",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "2",
+                        "valign": "middle",
+                        "gap": "xxl",
+                        "contentWidth": "boxed",
+                        "background": "lib:aged-paper",
+                        "tone": "light"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Newsletter · Split",
+                                        "heading": "One short email, <em>once</em> a month",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Layout: Split · Block Style background: Aged Paper (light).</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elForm",
+                                    "enabled": true,
+                                    "fields": {
+                                        "selectForm": {
+                                            "form": "Newsletter"
+                                        },
+                                        "buttonText": "Subscribe",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "frmBox": "none"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "type": "elText",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "editorFull": "<p>We never share your email. Unsubscribe at any time.</p>",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "textSize": "sm",
+                                                "txTone": "muted"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

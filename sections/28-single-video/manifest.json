@@ -1,0 +1,29 @@
+{
+    "format": 1,
+    "handle": "28-single-video",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "28 Single-video",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elHeading",
+        "elVideo"
+    ],
+    "requires": [],
+    "images": [
+        {
+            "file": "images/18dc4f582ce4fa2e.webp",
+            "title": "Video cover",
+            "alt": "",
+            "credit": ""
+        }
+    ],
+    "leftOut": [
+        "59105c25ec9b46a78530a016fab118ce.mp4"
+    ],
+    "source": {
+        "uid": "cceaea20-0d74-4d05-9236-ccf272aaaaa1",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

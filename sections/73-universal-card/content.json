@@ -1,0 +1,98 @@
+{
+    "format": 1,
+    "title": "73 Universal Card",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "73 Universal Card",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "1",
+                        "gap": "lg",
+                        "contentWidth": "boxed"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "1"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Universal card",
+                                        "heading": "Card looks",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Card look: Soft shadow · Outlined · Highlighted (one block per look is not needed: this row uses Outlined).</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elContentList",
+                                    "enabled": true,
+                                    "fields": {
+                                        "builderListSource": "pick",
+                                        "builderListSection": "blogs",
+                                        "builderListOrder": "newest",
+                                        "builderListPaging": "none",
+                                        "builderListFilter": "none",
+                                        "builderListSearch": "none",
+                                        "builderListMain": false,
+                                        "pickedEntries": [
+                                            {
+                                                "section": "portfolios",
+                                                "slug": "lumen-coffee-roasters",
+                                                "title": "Lumen Coffee Roasters"
+                                            },
+                                            {
+                                                "section": "portfolios",
+                                                "slug": "tidewater-hotels",
+                                                "title": "Tidewater Hotels"
+                                            },
+                                            {
+                                                "section": "portfolios",
+                                                "slug": "oak-ledger",
+                                                "title": "Oak & Ledger"
+                                            }
+                                        ],
+                                        "buttonText": "Read more",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "clLayout": "grid",
+                                                "clPerRow": "3",
+                                                "clCard": "bordered"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

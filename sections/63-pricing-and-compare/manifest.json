@@ -1,0 +1,20 @@
+{
+    "format": 1,
+    "handle": "63-pricing-and-compare",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "63 Pricing and Compare",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elHeading",
+        "elPricingTable"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [],
+    "source": {
+        "uid": "8251aa1e-3ecd-49c9-94c1-78c83870b8b0",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

@@ -1,0 +1,132 @@
+{
+    "format": 1,
+    "title": "03 Buttons",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "03 Buttons",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "1",
+                        "gap": "lg",
+                        "contentWidth": "boxed"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "1",
+                                    "align": "center"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Buttons",
+                                        "heading": "Every button colour",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Button colour: Default · Primary · Secondary · Light · Dark. Align: Center.</p>"
+                                    }
+                                },
+                                {
+                                    "type": "elButtonGroup",
+                                    "enabled": true,
+                                    "fields": {
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "bgAlign": "center"
+                                            }
+                                        }
+                                    },
+                                    "children": {
+                                        "builderGroupButtons": [
+                                            {
+                                                "type": "builderGroupButton",
+                                                "enabled": true,
+                                                "fields": {
+                                                    "linkUrl": {
+                                                        "label": "Default",
+                                                        "type": "url",
+                                                        "value": "#"
+                                                    },
+                                                    "builderButtonStyle": "outline",
+                                                    "builderButtonSize": "md"
+                                                }
+                                            },
+                                            {
+                                                "type": "builderGroupButton",
+                                                "enabled": true,
+                                                "fields": {
+                                                    "linkUrl": {
+                                                        "label": "Primary",
+                                                        "type": "url",
+                                                        "value": "#"
+                                                    },
+                                                    "builderButtonStyle": "primary",
+                                                    "builderButtonSize": "md"
+                                                }
+                                            },
+                                            {
+                                                "type": "builderGroupButton",
+                                                "enabled": true,
+                                                "fields": {
+                                                    "linkUrl": {
+                                                        "label": "Secondary",
+                                                        "type": "url",
+                                                        "value": "#"
+                                                    },
+                                                    "builderButtonStyle": "secondary",
+                                                    "builderButtonSize": "md"
+                                                }
+                                            },
+                                            {
+                                                "type": "builderGroupButton",
+                                                "enabled": true,
+                                                "fields": {
+                                                    "linkUrl": {
+                                                        "label": "Light",
+                                                        "type": "url",
+                                                        "value": "#"
+                                                    },
+                                                    "builderButtonStyle": "light",
+                                                    "builderButtonSize": "md"
+                                                }
+                                            },
+                                            {
+                                                "type": "builderGroupButton",
+                                                "enabled": true,
+                                                "fields": {
+                                                    "linkUrl": {
+                                                        "label": "Dark",
+                                                        "type": "url",
+                                                        "value": "#"
+                                                    },
+                                                    "builderButtonStyle": "dark",
+                                                    "builderButtonSize": "md"
+                                                }
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

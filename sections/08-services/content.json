@@ -1,0 +1,114 @@
+{
+    "format": 1,
+    "title": "08 Services",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "08 Services",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "1",
+                        "gap": "lg",
+                        "contentWidth": "boxed"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "1"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Services",
+                                        "heading": "Grid view, 3 per row",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Display view: Grid view · Items per row: 3 · Selected services.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elContentList",
+                                    "enabled": true,
+                                    "fields": {
+                                        "builderListSource": "pick",
+                                        "builderListSection": "blogs",
+                                        "builderListOrder": "newest",
+                                        "builderListPaging": "none",
+                                        "builderListFilter": "none",
+                                        "builderListSearch": "none",
+                                        "builderListMain": false,
+                                        "pickedEntries": [
+                                            {
+                                                "section": "services",
+                                                "slug": "website-design-build",
+                                                "title": "Website design & build"
+                                            },
+                                            {
+                                                "section": "services",
+                                                "slug": "platform-migration",
+                                                "title": "Platform migration"
+                                            },
+                                            {
+                                                "section": "services",
+                                                "slug": "custom-integrations",
+                                                "title": "Custom integrations"
+                                            },
+                                            {
+                                                "section": "services",
+                                                "slug": "performance-seo",
+                                                "title": "Performance & SEO"
+                                            },
+                                            {
+                                                "section": "services",
+                                                "slug": "care-plans",
+                                                "title": "Care plans"
+                                            },
+                                            {
+                                                "section": "services",
+                                                "slug": "not-sure-which-service-you-need",
+                                                "title": "Not sure where to start?"
+                                            }
+                                        ],
+                                        "buttonText": "Learn more",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "clLayout": "grid",
+                                                "clPerRow": "3",
+                                                "clCard": "icon",
+                                                "clMeta": "hidden"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

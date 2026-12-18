@@ -1,0 +1,20 @@
+{
+    "format": 1,
+    "handle": "58-blogs",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "58 Blogs",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elContentList",
+        "elHeading"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [],
+    "source": {
+        "uid": "4151292a-1fa1-4e9f-9a71-2d6bd0497e09",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

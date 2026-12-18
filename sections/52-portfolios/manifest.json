@@ -1,0 +1,20 @@
+{
+    "format": 1,
+    "handle": "52-portfolios",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "52 Portfolios",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elContentList",
+        "elHeading"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [],
+    "source": {
+        "uid": "0d22b167-b861-40ec-ba40-3bfdcfda6388",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

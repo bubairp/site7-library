@@ -1,0 +1,148 @@
+{
+    "format": 1,
+    "title": "50 Awards",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "50 Awards",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "1",
+                        "gap": "lg",
+                        "contentWidth": "boxed"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "1"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Awards",
+                                        "heading": "List view",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Display mode: List view · year, title, note, link in one row.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elContentList",
+                                    "enabled": true,
+                                    "fields": {
+                                        "builderListSource": "manual",
+                                        "builderListSection": "blogs",
+                                        "builderListOrder": "newest",
+                                        "builderListPaging": "none",
+                                        "builderListFilter": "none",
+                                        "builderListSearch": "none",
+                                        "builderListMain": false,
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "clLayout": "list",
+                                                "clPerRow": "1",
+                                                "clCard": "boxed"
+                                            }
+                                        }
+                                    },
+                                    "children": {
+                                        "builderCards": [
+                                            {
+                                                "type": "builderCard",
+                                                "enabled": true,
+                                                "fields": {
+                                                    "image": [
+                                                        {
+                                                            "file": "images/1bcb428e09a59f92.webp",
+                                                            "alt": "",
+                                                            "title": "Giorgio trovato XTY6l D8jg M unsplash"
+                                                        }
+                                                    ],
+                                                    "cardMeta": "Awwwards · 2026",
+                                                    "heading": "Site of the Day",
+                                                    "cardText": "Lumen Coffee Roasters storefront."
+                                                }
+                                            },
+                                            {
+                                                "type": "builderCard",
+                                                "enabled": true,
+                                                "fields": {
+                                                    "image": [
+                                                        {
+                                                            "file": "images/b0399e21d751aea0.webp",
+                                                            "alt": "",
+                                                            "title": "Fernando dantas xf Lcoa Ew Ce4 unsplash"
+                                                        }
+                                                    ],
+                                                    "cardMeta": "Craft Partner Awards · 2025",
+                                                    "heading": "Best Craft CMS build",
+                                                    "cardText": "Tidewater Hotels booking site."
+                                                }
+                                            },
+                                            {
+                                                "type": "builderCard",
+                                                "enabled": true,
+                                                "fields": {
+                                                    "image": [
+                                                        {
+                                                            "file": "images/b4840cbd4855003e.webp",
+                                                            "alt": "",
+                                                            "title": "Ezequiel garrido s6 X Wk KD Kyn Y unsplash"
+                                                        }
+                                                    ],
+                                                    "cardMeta": "A11y India · 2025",
+                                                    "heading": "Accessibility honour",
+                                                    "cardText": "Kindred Health patient portal."
+                                                }
+                                            },
+                                            {
+                                                "type": "builderCard",
+                                                "enabled": true,
+                                                "fields": {
+                                                    "image": [
+                                                        {
+                                                            "file": "images/86aff3e23f42c267.webp",
+                                                            "alt": "",
+                                                            "title": "Michael dziedzic n I Ib Uc Quz UM unsplash"
+                                                        }
+                                                    ],
+                                                    "cardMeta": "Kolkata Design Week · 2024",
+                                                    "heading": "Studio of the Year",
+                                                    "cardText": "For a body of work."
+                                                }
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

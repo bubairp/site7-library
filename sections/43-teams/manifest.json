@@ -1,0 +1,20 @@
+{
+    "format": 1,
+    "handle": "43-teams",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "43 Teams",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elContentList",
+        "elHeading"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [],
+    "source": {
+        "uid": "016eed24-f20e-4930-9ca8-6fe0cd3e9baf",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

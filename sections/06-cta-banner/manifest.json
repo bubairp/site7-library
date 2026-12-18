@@ -1,0 +1,27 @@
+{
+    "format": 1,
+    "handle": "06-cta-banner",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "06 CTA Banner",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elButtonGroup",
+        "elHeading"
+    ],
+    "requires": [],
+    "images": [
+        {
+            "file": "images/0a10af64f562f7f2.webp",
+            "title": "Ingmar o KC Ja JM6w RM unsplash",
+            "alt": "",
+            "credit": ""
+        }
+    ],
+    "leftOut": [],
+    "source": {
+        "uid": "94c1a33f-2505-450e-9df6-ae1e65fefd16",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

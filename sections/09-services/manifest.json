@@ -1,0 +1,20 @@
+{
+    "format": 1,
+    "handle": "09-services",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "09 Services",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elContentList",
+        "elHeading"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [],
+    "source": {
+        "uid": "f0712e00-47c9-4b07-a761-d840248843ba",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

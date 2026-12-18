@@ -1,0 +1,115 @@
+{
+    "format": 1,
+    "title": "26 Image Gallery",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "26 Image Gallery",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "1",
+                        "gap": "lg",
+                        "contentWidth": "boxed"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "1"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Image gallery",
+                                        "heading": "Slider view",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Gallery display: Slider view · direct images.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elCarousel",
+                                    "enabled": true,
+                                    "fields": {
+                                        "images": [
+                                            {
+                                                "file": "images/2527ef944acf3eb6.webp",
+                                                "alt": "",
+                                                "title": "Parallax image"
+                                            },
+                                            {
+                                                "file": "images/77c492d885a1f82d.webp",
+                                                "alt": "",
+                                                "title": "Dylan gillis Kdeq A3a Tn BY unsplash"
+                                            },
+                                            {
+                                                "file": "images/ab5e01b971b085a3.webp",
+                                                "alt": "",
+                                                "title": "Domenico loia h GV2 Tf Oh0ns unsplash"
+                                            },
+                                            {
+                                                "file": "images/07640a6b6ec9c7b3.webp",
+                                                "alt": "",
+                                                "title": "Toa heftiba FV3 G Con V Sss unsplash"
+                                            },
+                                            {
+                                                "file": "images/206f8e7df0a8dc54.webp",
+                                                "alt": "",
+                                                "title": "Alesia kazantceva V Wc Plb Hgl Yc unsplash"
+                                            },
+                                            {
+                                                "file": "images/c12132e1eb1f4b7d.webp",
+                                                "alt": "",
+                                                "title": "Luca bravo 9l 326 FI Szk unsplash"
+                                            },
+                                            {
+                                                "file": "images/804ee80fe1883486.webp",
+                                                "alt": "",
+                                                "title": "Lycs architecture U2 BI3 G Mn SSE unsplash"
+                                            },
+                                            {
+                                                "file": "images/d4043dcfdf6ad68b.webp",
+                                                "alt": "",
+                                                "title": "Benjamin child G We0dl VD9e0 unsplash"
+                                            }
+                                        ],
+                                        "builderPerRow": "3",
+                                        "aspectRatio": "fourThree",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "carArrows": "sides"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

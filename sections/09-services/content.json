@@ -1,0 +1,107 @@
+{
+    "format": 1,
+    "title": "09 Services",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "09 Services",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "1",
+                        "gap": "lg",
+                        "contentWidth": "boxed",
+                        "background": "lib:aged-paper",
+                        "tone": "light"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "1"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Services",
+                                        "heading": "Grid view, 4 per row, centred",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Items per row: 4 · Service style text align: Center · Block background: Aged Paper (cards switch to Parchment).</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elContentList",
+                                    "enabled": true,
+                                    "fields": {
+                                        "builderListSource": "pick",
+                                        "builderListSection": "blogs",
+                                        "builderListOrder": "newest",
+                                        "builderListPaging": "none",
+                                        "builderListFilter": "none",
+                                        "builderListSearch": "none",
+                                        "builderListMain": false,
+                                        "pickedEntries": [
+                                            {
+                                                "section": "services",
+                                                "slug": "website-design-build",
+                                                "title": "Website design & build"
+                                            },
+                                            {
+                                                "section": "services",
+                                                "slug": "platform-migration",
+                                                "title": "Platform migration"
+                                            },
+                                            {
+                                                "section": "services",
+                                                "slug": "custom-integrations",
+                                                "title": "Custom integrations"
+                                            },
+                                            {
+                                                "section": "services",
+                                                "slug": "performance-seo",
+                                                "title": "Performance & SEO"
+                                            }
+                                        ],
+                                        "buttonText": "Learn more",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "clLayout": "grid",
+                                                "clPerRow": "4",
+                                                "clCard": "icon",
+                                                "clMeta": "hidden",
+                                                "clAlign": "center"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "format": 1,
+    "handle": "82-form",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "82 Form",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elForm",
+        "elHeading"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [],
+    "source": {
+        "uid": "85ba7824-8203-4d50-97e0-a0644abe275e",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

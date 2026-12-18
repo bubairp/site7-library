@@ -1,0 +1,126 @@
+{
+    "format": 1,
+    "title": "18 Image/Video with Text",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "18 Image/Video with Text",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "2",
+                        "valign": "middle",
+                        "gap": "lg",
+                        "contentWidth": "boxed"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "2"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Image/video with text",
+                                        "heading": "Image right, square, 1:1, button",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Image display side: Right · Image border rounded: off · Shape: 1:1 · Button.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "heading": "Image on the right",
+                                        "headingTags": "h3"
+                                    }
+                                },
+                                {
+                                    "type": "elText",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "editorFull": "<p>Square corners are available for editorial layouts that sit against a full-bleed edge.</p>",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "txLists": "ticks"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "type": "elButton",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "linkUrl": {
+                                            "label": "See our work",
+                                            "type": "url",
+                                            "value": "#"
+                                        },
+                                        "builderButtonStyle": "primary",
+                                        "builderButtonSize": "md"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elImage",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "image": [
+                                            {
+                                                "file": "images/ab5e01b971b085a3.webp",
+                                                "alt": "",
+                                                "title": "Domenico loia h GV2 Tf Oh0ns unsplash"
+                                            }
+                                        ],
+                                        "aspectRatio": "square",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "radius": "none"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

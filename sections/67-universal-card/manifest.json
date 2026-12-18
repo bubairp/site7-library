@@ -1,0 +1,20 @@
+{
+    "format": 1,
+    "handle": "67-universal-card",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "67 Universal Card",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elContentList",
+        "elHeading"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [],
+    "source": {
+        "uid": "1d768f49-44b0-4e8d-a3eb-f7e181afe2fa",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

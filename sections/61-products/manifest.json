@@ -1,0 +1,20 @@
+{
+    "format": 1,
+    "handle": "61-products",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "61 Products",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elContentList",
+        "elHeading"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [],
+    "source": {
+        "uid": "1f1f100d-e7a2-4e54-8d90-9f2cad290387",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

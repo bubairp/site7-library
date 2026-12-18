@@ -1,0 +1,80 @@
+{
+    "format": 1,
+    "title": "23 Single-image",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "23 Single-image",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "1",
+                        "gap": "lg",
+                        "contentWidth": "narrow"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "1"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Single image",
+                                        "heading": "One image",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Single-image block.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elImage",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "image": [
+                                            {
+                                                "file": "images/07640a6b6ec9c7b3.webp",
+                                                "alt": "",
+                                                "title": "Toa heftiba FV3 G Con V Sss unsplash"
+                                            }
+                                        ],
+                                        "aspectRatio": "default",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "radius": "large"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

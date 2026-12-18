@@ -1,0 +1,20 @@
+{
+    "format": 1,
+    "handle": "55-case-studies",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "55 Case Studies",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elContentList",
+        "elHeading"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [],
+    "source": {
+        "uid": "e58852db-160d-48d5-8b67-485c9999fead",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

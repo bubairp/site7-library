@@ -1,0 +1,20 @@
+{
+    "format": 1,
+    "handle": "37-testimonials",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "37 Testimonials",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elHeading",
+        "elTestimonial"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [],
+    "source": {
+        "uid": "90d3e4b9-2ef8-4a70-9cce-2959984cf4dd",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

@@ -1,0 +1,86 @@
+{
+    "format": 1,
+    "title": "83 Newsletter",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "83 Newsletter",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "background": "lib:ink",
+                        "tone": "dark",
+                        "columns": "1",
+                        "gap": "lg",
+                        "contentWidth": "boxed"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "align": "center"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Newsletter · Centered",
+                                        "heading": "Notes from the <em>studio</em>",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Layout: Centered · no Block Style background, so it is the Ink band, like the footer.</p>"
+                                    }
+                                },
+                                {
+                                    "type": "elForm",
+                                    "enabled": true,
+                                    "fields": {
+                                        "selectForm": {
+                                            "form": "Newsletter"
+                                        },
+                                        "buttonText": "Subscribe",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "frmBox": "none",
+                                                "width": "half"
+                                            },
+                                            "mobile": {
+                                                "width": "full"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "type": "elText",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "editorFull": "<p>We never share your email. Unsubscribe at any time.</p>",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "textSize": "sm",
+                                                "txTone": "muted"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

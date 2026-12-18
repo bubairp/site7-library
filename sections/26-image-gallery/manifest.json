@@ -1,0 +1,69 @@
+{
+    "format": 1,
+    "handle": "26-image-gallery",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "26 Image Gallery",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elCarousel",
+        "elHeading"
+    ],
+    "requires": [],
+    "images": [
+        {
+            "file": "images/2527ef944acf3eb6.webp",
+            "title": "Parallax image",
+            "alt": "",
+            "credit": ""
+        },
+        {
+            "file": "images/77c492d885a1f82d.webp",
+            "title": "Dylan gillis Kdeq A3a Tn BY unsplash",
+            "alt": "",
+            "credit": ""
+        },
+        {
+            "file": "images/ab5e01b971b085a3.webp",
+            "title": "Domenico loia h GV2 Tf Oh0ns unsplash",
+            "alt": "",
+            "credit": ""
+        },
+        {
+            "file": "images/07640a6b6ec9c7b3.webp",
+            "title": "Toa heftiba FV3 G Con V Sss unsplash",
+            "alt": "",
+            "credit": ""
+        },
+        {
+            "file": "images/206f8e7df0a8dc54.webp",
+            "title": "Alesia kazantceva V Wc Plb Hgl Yc unsplash",
+            "alt": "",
+            "credit": ""
+        },
+        {
+            "file": "images/c12132e1eb1f4b7d.webp",
+            "title": "Luca bravo 9l 326 FI Szk unsplash",
+            "alt": "",
+            "credit": ""
+        },
+        {
+            "file": "images/804ee80fe1883486.webp",
+            "title": "Lycs architecture U2 BI3 G Mn SSE unsplash",
+            "alt": "",
+            "credit": ""
+        },
+        {
+            "file": "images/d4043dcfdf6ad68b.webp",
+            "title": "Benjamin child G We0dl VD9e0 unsplash",
+            "alt": "",
+            "credit": ""
+        }
+    ],
+    "leftOut": [],
+    "source": {
+        "uid": "9f82e194-55f2-4843-9542-eb0218561470",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

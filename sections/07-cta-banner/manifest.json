@@ -1,0 +1,28 @@
+{
+    "format": 1,
+    "handle": "07-cta-banner",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "07 CTA Banner",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elButtonGroup",
+        "elHeading",
+        "elImage"
+    ],
+    "requires": [],
+    "images": [
+        {
+            "file": "images/ab5e01b971b085a3.webp",
+            "title": "Domenico loia h GV2 Tf Oh0ns unsplash",
+            "alt": "",
+            "credit": ""
+        }
+    ],
+    "leftOut": [],
+    "source": {
+        "uid": "c10f1b8a-b8ea-40ef-a20f-72727650c84b",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

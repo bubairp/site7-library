@@ -1,0 +1,24 @@
+{
+    "format": 1,
+    "handle": "19-image-video-with-text",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "19 Image/Video with Text",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elButtonGroup",
+        "elHeading",
+        "elText",
+        "elVideo"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [
+        "59105c25ec9b46a78530a016fab118ce.mp4"
+    ],
+    "source": {
+        "uid": "b038c18b-ac14-48be-ac7c-9c5cd49f17f1",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

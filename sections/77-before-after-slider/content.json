@@ -1,0 +1,91 @@
+{
+    "format": 1,
+    "title": "77 Before/After Slider",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "77 Before/After Slider",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "1",
+                        "gap": "lg",
+                        "contentWidth": "boxed"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "1"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Before/after slider",
+                                        "heading": "One comparison per row",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Comparisons per row: default (1) · Image shape: default (the before image's own) · Start position: empty (50%).</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elBeforeAfter",
+                                    "enabled": true,
+                                    "fields": {
+                                        "beforeImage": [
+                                            {
+                                                "file": "images/e763cbefb19914fc.webp",
+                                                "alt": "",
+                                                "title": "Lycs architecture U2 BI3 G Mn SSE unsplash before"
+                                            }
+                                        ],
+                                        "afterImage": [
+                                            {
+                                                "file": "images/804ee80fe1883486.webp",
+                                                "alt": "",
+                                                "title": "Lycs architecture U2 BI3 G Mn SSE unsplash"
+                                            }
+                                        ],
+                                        "beforeLabel": "2019",
+                                        "afterLabel": "2026",
+                                        "itemHeading": "Meridian Architects, reception",
+                                        "Description": "<p>Same room, new light: the refit kept the plan and changed every surface.</p>",
+                                        "startPosition": 50,
+                                        "aspectRatio": "sixteenNine",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "radius": "large"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

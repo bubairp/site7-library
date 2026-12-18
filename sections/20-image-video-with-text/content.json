@@ -1,0 +1,133 @@
+{
+    "format": 1,
+    "title": "20 Image/Video with Text",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "20 Image/Video with Text",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "2",
+                        "valign": "middle",
+                        "gap": "xxl",
+                        "contentWidth": "full"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "2"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Image/video with text",
+                                        "heading": "Full width, image left",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Block width: Full width · Image display side: Left · Image border rounded: off · Shape: Default · Button.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elImage",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "image": [
+                                            {
+                                                "file": "images/07640a6b6ec9c7b3.webp",
+                                                "alt": "",
+                                                "title": "Toa heftiba FV3 G Con V Sss unsplash"
+                                            }
+                                        ],
+                                        "aspectRatio": "default",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "radius": "none"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "paddingLeft": "none",
+                                    "paddingRight": "xl"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "heading": "Full width, image on the <em>left</em>",
+                                        "headingTags": "h3"
+                                    }
+                                },
+                                {
+                                    "type": "elText",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "editorFull": "<p>The block runs the full width of the screen. The picture meets the edge; the text lines up with the rest of the page.</p><ul><li>Edge to edge on wide screens</li><li>Text kept to a readable measure</li></ul>",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "txLists": "ticks"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "type": "elButton",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "linkUrl": {
+                                            "label": "Start a project",
+                                            "type": "url",
+                                            "value": "#"
+                                        },
+                                        "builderButtonStyle": "primary",
+                                        "builderButtonSize": "md"
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

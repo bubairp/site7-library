@@ -1,0 +1,21 @@
+{
+    "format": 1,
+    "handle": "12-services",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "12 Services",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elBadge",
+        "elButton",
+        "elHeading"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [],
+    "source": {
+        "uid": "60c1e604-d572-4dc1-bc42-a794913531cc",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

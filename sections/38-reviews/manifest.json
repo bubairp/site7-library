@@ -1,0 +1,20 @@
+{
+    "format": 1,
+    "handle": "38-reviews",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "38 Reviews",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elHeading",
+        "elReviews"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [],
+    "source": {
+        "uid": "967bef6a-75a3-4aeb-a2c1-5402d4eef4e3",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

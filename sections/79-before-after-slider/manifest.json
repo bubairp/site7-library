@@ -1,0 +1,33 @@
+{
+    "format": 1,
+    "handle": "79-before-after-slider",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "79 Before/After Slider",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elBeforeAfter",
+        "elHeading"
+    ],
+    "requires": [],
+    "images": [
+        {
+            "file": "images/b1194aa39c3d90bc.webp",
+            "title": "Luca bravo 9l 326 FI Szk unsplash before",
+            "alt": "",
+            "credit": ""
+        },
+        {
+            "file": "images/c12132e1eb1f4b7d.webp",
+            "title": "Luca bravo 9l 326 FI Szk unsplash",
+            "alt": "",
+            "credit": ""
+        }
+    ],
+    "leftOut": [],
+    "source": {
+        "uid": "a5370887-1575-439e-938e-1a93a1d13a1c",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

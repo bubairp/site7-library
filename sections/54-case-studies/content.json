@@ -1,0 +1,104 @@
+{
+    "format": 1,
+    "title": "54 Case Studies",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "54 Case Studies",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "1",
+                        "gap": "lg",
+                        "contentWidth": "boxed",
+                        "background": "lib:aged-paper",
+                        "tone": "light"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "1"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Case studies",
+                                        "heading": "Slider view",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Display view: Slider view · 3 per row.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elContentList",
+                                    "enabled": true,
+                                    "fields": {
+                                        "builderListSource": "pick",
+                                        "builderListSection": "blogs",
+                                        "builderListOrder": "newest",
+                                        "builderListPaging": "none",
+                                        "builderListFilter": "none",
+                                        "builderListSearch": "none",
+                                        "builderListMain": false,
+                                        "pickedEntries": [
+                                            {
+                                                "section": "casestudies",
+                                                "slug": "harbor-co",
+                                                "title": "Harbor & Co."
+                                            },
+                                            {
+                                                "section": "casestudies",
+                                                "slug": "northline-logistics",
+                                                "title": "Northline Logistics"
+                                            },
+                                            {
+                                                "section": "casestudies",
+                                                "slug": "kindred-health",
+                                                "title": "Kindred Health"
+                                            },
+                                            {
+                                                "section": "casestudies",
+                                                "slug": "aster-finance",
+                                                "title": "Aster Finance"
+                                            }
+                                        ],
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "clLayout": "slider",
+                                                "clPerRow": "3",
+                                                "clCard": "raised"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

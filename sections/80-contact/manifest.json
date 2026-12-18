@@ -1,0 +1,21 @@
+{
+    "format": 1,
+    "handle": "80-contact",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "80 Contact",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elContactInfo",
+        "elForm",
+        "elHeading"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [],
+    "source": {
+        "uid": "118e8998-2875-4a34-b044-e22a19fbecd2",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

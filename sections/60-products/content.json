@@ -1,0 +1,97 @@
+{
+    "format": 1,
+    "title": "60 Products",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "60 Products",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "1",
+                        "gap": "lg",
+                        "contentWidth": "boxed"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "1"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Products",
+                                        "heading": "Grid view",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Display view: Grid view · 3 per row.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elContentList",
+                                    "enabled": true,
+                                    "fields": {
+                                        "builderListSource": "pick",
+                                        "builderListSection": "blogs",
+                                        "builderListOrder": "newest",
+                                        "builderListPaging": "none",
+                                        "builderListFilter": "none",
+                                        "builderListSearch": "none",
+                                        "builderListMain": false,
+                                        "pickedEntries": [
+                                            {
+                                                "section": "products",
+                                                "slug": "field-tote",
+                                                "title": "Field Tote"
+                                            },
+                                            {
+                                                "section": "products",
+                                                "slug": "studio-tee",
+                                                "title": "Studio Tee"
+                                            },
+                                            {
+                                                "section": "products",
+                                                "slug": "canvas-cap",
+                                                "title": "Canvas Cap"
+                                            }
+                                        ],
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "clLayout": "grid",
+                                                "clPerRow": "3",
+                                                "clCard": "raised"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

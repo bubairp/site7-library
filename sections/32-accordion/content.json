@@ -1,0 +1,123 @@
+{
+    "format": 1,
+    "title": "32 Accordion",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "32 Accordion",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "1",
+                        "gap": "lg",
+                        "contentWidth": "narrow"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "1"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Accordion",
+                                        "heading": "Card style",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Display mode: Simple · Display style: Card style.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elAccordion",
+                                    "enabled": true,
+                                    "fields": {
+                                        "accordionDisplayMode": "simpleAccordion",
+                                        "columnReverse": false,
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "accStyle": "cards",
+                                                "accIconSide": "left"
+                                            }
+                                        }
+                                    },
+                                    "children": {
+                                        "expandableContent": [
+                                            {
+                                                "type": "expandableContent",
+                                                "enabled": true,
+                                                "fields": {
+                                                    "plainText": "How much does a new website cost?",
+                                                    "Description": "<p>Most projects fall between ₹6 and ₹18 lakh. We give a fixed quote after discovery.</p>",
+                                                    "images": [
+                                                        {
+                                                            "file": "images/2527ef944acf3eb6.webp",
+                                                            "alt": "",
+                                                            "title": "Parallax image"
+                                                        }
+                                                    ]
+                                                }
+                                            },
+                                            {
+                                                "type": "expandableContent",
+                                                "enabled": true,
+                                                "fields": {
+                                                    "plainText": "How long does a project take?",
+                                                    "Description": "<p>Eight to twelve weeks from kick-off to launch for most marketing sites.</p>",
+                                                    "images": [
+                                                        {
+                                                            "file": "images/ab5e01b971b085a3.webp",
+                                                            "alt": "",
+                                                            "title": "Domenico loia h GV2 Tf Oh0ns unsplash"
+                                                        }
+                                                    ]
+                                                }
+                                            },
+                                            {
+                                                "type": "expandableContent",
+                                                "enabled": true,
+                                                "fields": {
+                                                    "plainText": "What happens after launch?",
+                                                    "Description": "<p>Most clients keep a care plan with the same team that built the site.</p>",
+                                                    "images": [
+                                                        {
+                                                            "file": "images/c12132e1eb1f4b7d.webp",
+                                                            "alt": "",
+                                                            "title": "Luca bravo 9l 326 FI Szk unsplash"
+                                                        }
+                                                    ]
+                                                }
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

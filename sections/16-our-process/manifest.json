@@ -1,0 +1,45 @@
+{
+    "format": 1,
+    "handle": "16-our-process",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "16 Our Process",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elHeading",
+        "elSteps"
+    ],
+    "requires": [],
+    "images": [
+        {
+            "file": "images/3a78a08127e681c5.svg",
+            "title": "Search",
+            "alt": "",
+            "credit": ""
+        },
+        {
+            "file": "images/6e1af47249696d5a.svg",
+            "title": "Pencil",
+            "alt": "",
+            "credit": ""
+        },
+        {
+            "file": "images/7324ab760da8f38d.svg",
+            "title": "Code",
+            "alt": "",
+            "credit": ""
+        },
+        {
+            "file": "images/a1636f23e796e112.svg",
+            "title": "Rocket",
+            "alt": "",
+            "credit": ""
+        }
+    ],
+    "leftOut": [],
+    "source": {
+        "uid": "e0ff1c79-cc2b-4ac0-878b-cf2d7e5aef60",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

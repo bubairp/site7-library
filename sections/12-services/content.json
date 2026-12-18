@@ -1,0 +1,188 @@
+{
+    "format": 1,
+    "title": "12 Services",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "12 Services",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "3",
+                        "gap": "lg",
+                        "contentWidth": "boxed"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "3"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Services",
+                                        "heading": "Custom items",
+                                        "headingTags": "h2",
+                                        "Description": "<p>No services selected · Custom items with a badge instead of an icon.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "background": "surfaceAlt",
+                                    "radius": "card",
+                                    "paddingTop": "lg",
+                                    "paddingBottom": "lg",
+                                    "paddingLeft": "lg",
+                                    "paddingRight": "lg"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elBadge",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "label": "01",
+                                        "builderBadgeStyle": "primary"
+                                    }
+                                },
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "heading": "Content first",
+                                        "headingTags": "h3",
+                                        "Description": "<p>Every page starts with what customers need to read.</p>"
+                                    }
+                                },
+                                {
+                                    "type": "elButton",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "linkUrl": {
+                                            "label": "Our approach",
+                                            "type": "url",
+                                            "value": "#"
+                                        },
+                                        "builderButtonStyle": "ghost",
+                                        "builderButtonSize": "md",
+                                        "iconClass": "arrow-right",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "buttonIcon": "after"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "background": "surfaceAlt",
+                                    "radius": "card",
+                                    "paddingTop": "lg",
+                                    "paddingBottom": "lg",
+                                    "paddingLeft": "lg",
+                                    "paddingRight": "lg"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elBadge",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "label": "02",
+                                        "builderBadgeStyle": "primary"
+                                    }
+                                },
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "heading": "Built to last",
+                                        "headingTags": "h3",
+                                        "Description": "<p>Craft CMS, clean templates, no plugin soup.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "background": "surfaceAlt",
+                                    "radius": "card",
+                                    "paddingTop": "lg",
+                                    "paddingBottom": "lg",
+                                    "paddingLeft": "lg",
+                                    "paddingRight": "lg"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elBadge",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "label": "03",
+                                        "builderBadgeStyle": "primary"
+                                    }
+                                },
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "heading": "Fast by default",
+                                        "headingTags": "h3",
+                                        "Description": "<p>Green Core Web Vitals on every launch.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

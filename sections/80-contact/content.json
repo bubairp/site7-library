@@ -1,0 +1,108 @@
+{
+    "format": 1,
+    "title": "80 Contact",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "80 Contact",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "1",
+                        "gap": "lg",
+                        "contentWidth": "boxed"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "1"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Contact",
+                                        "heading": "Contact layout 1",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Contact page layout: Layout 1 · address, email, phone and timing on.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elContactInfo",
+                                    "enabled": true,
+                                    "fields": {
+                                        "hideAddress": false,
+                                        "hidePhone": false,
+                                        "hideEmail": false,
+                                        "hideTiming": false,
+                                        "showSocial": false,
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "ciLayout": "boxes",
+                                                "ciPerRow": "4",
+                                                "ciBox": "soft",
+                                                "ciIcon": "plain"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "heading": "Send us a message",
+                                        "headingTags": "h2",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "spaceTop": "lg",
+                                                "align": "center"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "type": "elForm",
+                                    "enabled": true,
+                                    "fields": {
+                                        "selectForm": {
+                                            "form": "Contact Form"
+                                        },
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "frmBox": "card"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

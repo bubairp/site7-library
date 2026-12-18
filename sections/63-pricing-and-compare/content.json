@@ -1,0 +1,101 @@
+{
+    "format": 1,
+    "title": "63 Pricing and Compare",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "63 Pricing and Compare",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "1",
+                        "gap": "lg",
+                        "contentWidth": "boxed",
+                        "background": "lib:aged-paper",
+                        "tone": "light"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "1",
+                                    "align": "center"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Pricing and compare",
+                                        "heading": "Highlighted recommended plan",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Pricing layout: Highlighted recommended plan · Currency: ₹ Rupee · Show yearly pricing: on.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elPricingTable",
+                                    "enabled": true,
+                                    "fields": {
+                                        "selectPackage": [
+                                            {
+                                                "section": "packages",
+                                                "slug": "free",
+                                                "title": "Essential"
+                                            },
+                                            {
+                                                "section": "packages",
+                                                "slug": "standard",
+                                                "title": "Growth"
+                                            },
+                                            {
+                                                "section": "packages",
+                                                "slug": "premium",
+                                                "title": "Partner"
+                                            }
+                                        ],
+                                        "currencySymbol": "rupee",
+                                        "showYearlyPricing": true,
+                                        "yearlyDiscountText": "2 months free",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "ptLayout": "cards",
+                                                "prcLook": "soft",
+                                                "prcHighlight": "filled",
+                                                "prcAlign": "left",
+                                                "prcFeatures": "check",
+                                                "prcButton": "full",
+                                                "prcRibbon": "pill",
+                                                "prcPriceSize": "md"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

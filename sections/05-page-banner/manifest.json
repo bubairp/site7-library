@@ -1,0 +1,26 @@
+{
+    "format": 1,
+    "handle": "05-page-banner",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "05 Page Banner",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elHeading"
+    ],
+    "requires": [],
+    "images": [
+        {
+            "file": "images/206f8e7df0a8dc54.webp",
+            "title": "Alesia kazantceva V Wc Plb Hgl Yc unsplash",
+            "alt": "",
+            "credit": ""
+        }
+    ],
+    "leftOut": [],
+    "source": {
+        "uid": "0bff63f9-cc3f-4aa4-b129-6cd150797032",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

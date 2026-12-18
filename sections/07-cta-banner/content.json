@@ -1,0 +1,149 @@
+{
+    "format": 1,
+    "title": "07 CTA Banner",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "07 CTA Banner",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "1",
+                        "gap": "lg",
+                        "contentWidth": "boxed",
+                        "tone": "dark",
+                        "background": "surfaceDark"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "background": "lib:ink",
+                                    "tone": "dark",
+                                    "radius": "large",
+                                    "paddingTop": "xl",
+                                    "paddingBottom": "xl",
+                                    "paddingLeft": "xl",
+                                    "paddingRight": "xl"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "builderInnerSection",
+                                    "enabled": true,
+                                    "fields": {
+                                        "builderContainerStyle": {
+                                            "desktop": {
+                                                "columns": "2",
+                                                "gap": "xl",
+                                                "valign": "middle"
+                                            }
+                                        }
+                                    },
+                                    "children": {
+                                        "builderInnerColumns": [
+                                            {
+                                                "type": "builderInnerColumn",
+                                                "enabled": true,
+                                                "fields": [],
+                                                "children": {
+                                                    "builderInnerElements": [
+                                                        {
+                                                            "type": "elHeading",
+                                                            "enabled": true,
+                                                            "fields": {
+                                                                "cardFill": "own",
+                                                                "badgeText": "CTA Banner · Dark",
+                                                                "heading": "CTA banner, <em>Ink</em> section",
+                                                                "headingTags": "h2",
+                                                                "Description": "<p>Box colour: Ink · Block style background theme dark: on. Use once per page at most.</p>"
+                                                            }
+                                                        },
+                                                        {
+                                                            "type": "elButtonGroup",
+                                                            "enabled": true,
+                                                            "fields": [],
+                                                            "children": {
+                                                                "builderGroupButtons": [
+                                                                    {
+                                                                        "type": "builderGroupButton",
+                                                                        "enabled": true,
+                                                                        "fields": {
+                                                                            "linkUrl": {
+                                                                                "label": "Start a project",
+                                                                                "type": "url",
+                                                                                "value": "#"
+                                                                            },
+                                                                            "builderButtonStyle": "primary",
+                                                                            "builderButtonSize": "md"
+                                                                        }
+                                                                    },
+                                                                    {
+                                                                        "type": "builderGroupButton",
+                                                                        "enabled": true,
+                                                                        "fields": {
+                                                                            "linkUrl": {
+                                                                                "label": "Learn more",
+                                                                                "type": "url",
+                                                                                "value": "#"
+                                                                            },
+                                                                            "builderButtonStyle": "light",
+                                                                            "builderButtonSize": "md"
+                                                                        }
+                                                                    }
+                                                                ]
+                                                            }
+                                                        }
+                                                    ]
+                                                }
+                                            },
+                                            {
+                                                "type": "builderInnerColumn",
+                                                "enabled": true,
+                                                "fields": [],
+                                                "children": {
+                                                    "builderInnerElements": [
+                                                        {
+                                                            "type": "elImage",
+                                                            "enabled": true,
+                                                            "fields": {
+                                                                "cardFill": "own",
+                                                                "image": [
+                                                                    {
+                                                                        "file": "images/ab5e01b971b085a3.webp",
+                                                                        "alt": "",
+                                                                        "title": "Domenico loia h GV2 Tf Oh0ns unsplash"
+                                                                    }
+                                                                ],
+                                                                "aspectRatio": "fourThree",
+                                                                "builderStyle": {
+                                                                    "desktop": {
+                                                                        "radius": "card"
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    ]
+                                                }
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

@@ -1,0 +1,29 @@
+{
+    "format": 1,
+    "handle": "20-image-video-with-text",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "20 Image/Video with Text",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elButton",
+        "elHeading",
+        "elImage",
+        "elText"
+    ],
+    "requires": [],
+    "images": [
+        {
+            "file": "images/07640a6b6ec9c7b3.webp",
+            "title": "Toa heftiba FV3 G Con V Sss unsplash",
+            "alt": "",
+            "credit": ""
+        }
+    ],
+    "leftOut": [],
+    "source": {
+        "uid": "6f18a0cc-fced-4362-8296-3f4119fb6e06",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

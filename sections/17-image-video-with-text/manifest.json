@@ -1,0 +1,28 @@
+{
+    "format": 1,
+    "handle": "17-image-video-with-text",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "17 Image/Video with Text",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elHeading",
+        "elImage",
+        "elText"
+    ],
+    "requires": [],
+    "images": [
+        {
+            "file": "images/2527ef944acf3eb6.webp",
+            "title": "Parallax image",
+            "alt": "",
+            "credit": ""
+        }
+    ],
+    "leftOut": [],
+    "source": {
+        "uid": "189044b0-278c-4a49-aec0-d0d8cf22d1ca",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

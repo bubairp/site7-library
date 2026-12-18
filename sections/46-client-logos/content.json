@@ -1,0 +1,161 @@
+{
+    "format": 1,
+    "title": "46 Client Logos",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "46 Client Logos",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "1",
+                        "gap": "lg",
+                        "contentWidth": "boxed"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "1"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Client logos",
+                                        "heading": "List view",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Display mode: List view · one row between hairlines.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elLogos",
+                                    "enabled": true,
+                                    "fields": {
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "logoLayout": "list",
+                                                "logoPerRow": "6",
+                                                "logoTitle": "hidden"
+                                            }
+                                        }
+                                    },
+                                    "children": {
+                                        "imageTitleLink": [
+                                            {
+                                                "type": "imageTitleLink",
+                                                "enabled": true,
+                                                "title": "Alpine",
+                                                "fields": {
+                                                    "image": [
+                                                        {
+                                                            "file": "images/e6e623c727ca9bf6.svg",
+                                                            "alt": "",
+                                                            "title": "Alpine"
+                                                        }
+                                                    ]
+                                                }
+                                            },
+                                            {
+                                                "type": "imageTitleLink",
+                                                "enabled": true,
+                                                "title": "Auchan",
+                                                "fields": {
+                                                    "image": [
+                                                        {
+                                                            "file": "images/a78d5588a4c9bae7.svg",
+                                                            "alt": "",
+                                                            "title": "Auchan"
+                                                        }
+                                                    ]
+                                                }
+                                            },
+                                            {
+                                                "type": "imageTitleLink",
+                                                "enabled": true,
+                                                "title": "Philips",
+                                                "fields": {
+                                                    "image": [
+                                                        {
+                                                            "file": "images/df952c192b590f32.svg",
+                                                            "alt": "",
+                                                            "title": "Philips"
+                                                        }
+                                                    ]
+                                                }
+                                            },
+                                            {
+                                                "type": "imageTitleLink",
+                                                "enabled": true,
+                                                "title": "Suzuki",
+                                                "fields": {
+                                                    "image": [
+                                                        {
+                                                            "file": "images/30b18857ae1c169b.svg",
+                                                            "alt": "",
+                                                            "title": "Suzuki"
+                                                        }
+                                                    ]
+                                                }
+                                            },
+                                            {
+                                                "type": "imageTitleLink",
+                                                "enabled": true,
+                                                "title": "Airbnb",
+                                                "fields": {
+                                                    "image": [
+                                                        {
+                                                            "file": "images/dfe89b4ceab09282.svg",
+                                                            "alt": "",
+                                                            "title": "Airbnb"
+                                                        }
+                                                    ]
+                                                }
+                                            },
+                                            {
+                                                "type": "imageTitleLink",
+                                                "enabled": true,
+                                                "title": "Klinos",
+                                                "fields": {
+                                                    "image": [
+                                                        {
+                                                            "file": "images/7ce31860c6271400.svg",
+                                                            "alt": "",
+                                                            "title": "Klinos"
+                                                        }
+                                                    ]
+                                                }
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

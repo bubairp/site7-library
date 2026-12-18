@@ -1,0 +1,27 @@
+{
+    "format": 1,
+    "handle": "04-hero-banner-item",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "04 Hero Banner Item",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elButtonGroup",
+        "elHeading"
+    ],
+    "requires": [],
+    "images": [
+        {
+            "file": "images/804ee80fe1883486.webp",
+            "title": "Lycs architecture U2 BI3 G Mn SSE unsplash",
+            "alt": "",
+            "credit": ""
+        }
+    ],
+    "leftOut": [],
+    "source": {
+        "uid": "7701fddd-e9e0-4493-8189-f18fa42b6929",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

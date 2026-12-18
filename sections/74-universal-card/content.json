@@ -1,0 +1,115 @@
+{
+    "format": 1,
+    "title": "74 Universal Card",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "74 Universal Card",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "1",
+                        "gap": "lg",
+                        "contentWidth": "boxed",
+                        "background": "lib:aged-paper",
+                        "tone": "light"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "1"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Universal card",
+                                        "heading": "Soft shadow, slider view",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Card look: Soft shadow · Display view: Slider view.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elContentList",
+                                    "enabled": true,
+                                    "fields": {
+                                        "builderListSource": "pick",
+                                        "builderListSection": "blogs",
+                                        "builderListOrder": "newest",
+                                        "builderListPaging": "none",
+                                        "builderListFilter": "none",
+                                        "builderListSearch": "none",
+                                        "builderListMain": false,
+                                        "pickedEntries": [
+                                            {
+                                                "section": "blogs",
+                                                "slug": "writing-a-website-brief",
+                                                "title": "Writing a website brief that gets better proposals"
+                                            },
+                                            {
+                                                "section": "blogs",
+                                                "slug": "choosing-a-cms-your-editors-will-like",
+                                                "title": "Choosing a CMS your editors will actually like"
+                                            },
+                                            {
+                                                "section": "blogs",
+                                                "slug": "launching-an-online-store-the-first-90-days",
+                                                "title": "Launching an online store: the first 90 days"
+                                            },
+                                            {
+                                                "section": "blogs",
+                                                "slug": "keeping-a-studio-feel-remotely",
+                                                "title": "Keeping a studio feel while working remotely"
+                                            },
+                                            {
+                                                "section": "blogs",
+                                                "slug": "repositioning-a-heritage-brand-online",
+                                                "title": "Repositioning a heritage brand online"
+                                            },
+                                            {
+                                                "section": "blogs",
+                                                "slug": "five-books-that-changed-how-we-design",
+                                                "title": "Five books that changed how we design"
+                                            }
+                                        ],
+                                        "buttonText": "Read more",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "clLayout": "slider",
+                                                "clPerRow": "3",
+                                                "clCard": "raised"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

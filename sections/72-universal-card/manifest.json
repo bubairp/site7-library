@@ -1,0 +1,20 @@
+{
+    "format": 1,
+    "handle": "72-universal-card",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "72 Universal Card",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elContentList",
+        "elHeading"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [],
+    "source": {
+        "uid": "a82a109e-ff99-41b4-87fa-1ebf978a035f",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

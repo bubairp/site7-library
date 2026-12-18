@@ -1,0 +1,28 @@
+{
+    "format": 1,
+    "handle": "22-image-video-with-text",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "22 Image/Video with Text",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elHeading",
+        "elText",
+        "elVideo"
+    ],
+    "requires": [],
+    "images": [
+        {
+            "file": "images/1a87c54c8d33143f.json",
+            "title": "Top 2026 Web Design Trends",
+            "alt": "",
+            "credit": ""
+        }
+    ],
+    "leftOut": [],
+    "source": {
+        "uid": "347a96fc-6345-4b07-9bb7-8c3e18254ee1",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

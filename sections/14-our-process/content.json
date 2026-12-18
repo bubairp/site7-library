@@ -1,0 +1,148 @@
+{
+    "format": 1,
+    "title": "14 Our Process",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "14 Our Process",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "1",
+                        "gap": "lg",
+                        "contentWidth": "boxed",
+                        "background": "lib:aged-paper",
+                        "tone": "light"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "1"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Our process",
+                                        "heading": "Timeline",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Process layout: Timeline.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elSteps",
+                                    "enabled": true,
+                                    "fields": {
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "stLayout": "timeline",
+                                                "stPerRow": "4",
+                                                "stMarker": "icon",
+                                                "stCard": "none"
+                                            }
+                                        }
+                                    },
+                                    "children": {
+                                        "processItems": [
+                                            {
+                                                "type": "processItem",
+                                                "enabled": true,
+                                                "fields": {
+                                                    "plainText": "Discovery",
+                                                    "Description": "<p>Interviews, analytics and a content audit.</p>",
+                                                    "duration": "1–2 weeks",
+                                                    "image": [
+                                                        {
+                                                            "file": "images/3a78a08127e681c5.svg",
+                                                            "alt": "",
+                                                            "title": "Search"
+                                                        }
+                                                    ],
+                                                    "switchOff": false
+                                                }
+                                            },
+                                            {
+                                                "type": "processItem",
+                                                "enabled": true,
+                                                "fields": {
+                                                    "plainText": "Design",
+                                                    "Description": "<p>Wireframes with real copy, then a visual system.</p>",
+                                                    "duration": "2–3 weeks",
+                                                    "image": [
+                                                        {
+                                                            "file": "images/6e1af47249696d5a.svg",
+                                                            "alt": "",
+                                                            "title": "Pencil"
+                                                        }
+                                                    ],
+                                                    "switchOff": false
+                                                }
+                                            },
+                                            {
+                                                "type": "processItem",
+                                                "enabled": true,
+                                                "fields": {
+                                                    "plainText": "Build",
+                                                    "Description": "<p>Craft CMS templates and a block library.</p>",
+                                                    "duration": "4–6 weeks",
+                                                    "image": [
+                                                        {
+                                                            "file": "images/7324ab760da8f38d.svg",
+                                                            "alt": "",
+                                                            "title": "Code"
+                                                        }
+                                                    ],
+                                                    "switchOff": false
+                                                }
+                                            },
+                                            {
+                                                "type": "processItem",
+                                                "enabled": true,
+                                                "fields": {
+                                                    "plainText": "Launch",
+                                                    "Description": "<p>QA, a calm launch day, then a care plan.</p>",
+                                                    "duration": "Ongoing",
+                                                    "image": [
+                                                        {
+                                                            "file": "images/a1636f23e796e112.svg",
+                                                            "alt": "",
+                                                            "title": "Rocket"
+                                                        }
+                                                    ],
+                                                    "switchOff": false
+                                                }
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

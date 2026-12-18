@@ -1,0 +1,51 @@
+{
+    "format": 1,
+    "title": "00 Heading + Content",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "00 Heading + Content",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "1",
+                        "gap": "lg",
+                        "contentWidth": "boxed"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "heading": "Jump to a group",
+                                        "headingTags": "h2"
+                                    }
+                                },
+                                {
+                                    "type": "elText",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "editorFull": "<p>85 blocks in 12 groups. Each one is labelled with the block name, the variant and the CMS settings that produce it, so editors can copy a look exactly.</p><ul class=\"block-library-toc\"><li><a href=\"#entry-block-1\">Text &amp; headings</a> <span>(3)</span></li><li><a href=\"#entry-block-4\">Banners</a> <span>(4)</span></li><li><a href=\"#entry-block-8\">Services</a> <span>(5)</span></li><li><a href=\"#entry-block-13\">Process</a> <span>(4)</span></li><li><a href=\"#entry-block-17\">Image &amp; media</a> <span>(13)</span></li><li><a href=\"#entry-block-30\">Accordion</a> <span>(6)</span></li><li><a href=\"#entry-block-36\">People &amp; proof</a> <span>(15)</span></li><li><a href=\"#entry-block-51\">Listings</a> <span>(11)</span></li><li><a href=\"#entry-block-62\">Pricing</a> <span>(3)</span></li><li><a href=\"#entry-block-65\">Universal card</a> <span>(12)</span></li><li><a href=\"#entry-block-77\">Before/after</a> <span>(3)</span></li><li><a href=\"#entry-block-80\">Contact &amp; forms</a> <span>(6)</span></li></ul>"
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

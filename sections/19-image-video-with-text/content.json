@@ -1,0 +1,140 @@
+{
+    "format": 1,
+    "title": "19 Image/Video with Text",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "19 Image/Video with Text",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "2",
+                        "valign": "middle",
+                        "gap": "lg",
+                        "contentWidth": "boxed"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "2"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Image/video with text",
+                                        "heading": "Video file, 16:9, button",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Image or video: a video file (plays muted on a loop) · Image display side: Left · Image border rounded: on · Shape: 16:9 · Button.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elVideo",
+                                    "enabled": true,
+                                    "fields": {
+                                        "aspectRatio": "sixteenNine",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "radius": "large",
+                                                "vidAuto": "muted"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "heading": "A video in place of the <em>photo</em>",
+                                        "headingTags": "h3"
+                                    }
+                                },
+                                {
+                                    "type": "elText",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "editorFull": "<p>A short loop shows the work moving. It plays muted and inline, like the banners, and never takes over the page.</p>",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "txLists": "ticks"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "type": "elButtonGroup",
+                                    "enabled": true,
+                                    "fields": [],
+                                    "children": {
+                                        "builderGroupButtons": [
+                                            {
+                                                "type": "builderGroupButton",
+                                                "enabled": true,
+                                                "fields": {
+                                                    "linkUrl": {
+                                                        "label": "Start a project",
+                                                        "type": "url",
+                                                        "value": "#"
+                                                    },
+                                                    "builderButtonStyle": "primary",
+                                                    "builderButtonSize": "md"
+                                                }
+                                            },
+                                            {
+                                                "type": "builderGroupButton",
+                                                "enabled": true,
+                                                "fields": {
+                                                    "linkUrl": {
+                                                        "label": "Our process",
+                                                        "type": "url",
+                                                        "value": "#"
+                                                    },
+                                                    "builderButtonStyle": "secondary",
+                                                    "builderButtonSize": "md"
+                                                }
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

@@ -1,0 +1,23 @@
+{
+    "format": 1,
+    "handle": "21-image-video-with-text",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "21 Image/Video with Text",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elHeading",
+        "elText",
+        "elVideo"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [
+        "59105c25ec9b46a78530a016fab118ce.mp4"
+    ],
+    "source": {
+        "uid": "370cd382-6126-4cb5-8bbd-3dea01e322c6",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

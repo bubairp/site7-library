@@ -1,0 +1,20 @@
+{
+    "format": 1,
+    "handle": "85-map",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "85 Map",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elHeading",
+        "elMap"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [],
+    "source": {
+        "uid": "a00016c2-07d3-40e1-8930-a2cb2fd0bab2",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

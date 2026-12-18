@@ -1,0 +1,75 @@
+{
+    "format": 1,
+    "title": "42 Reviews",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "42 Reviews",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "1",
+                        "gap": "lg",
+                        "contentWidth": "boxed"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "1"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Reviews",
+                                        "heading": "All platforms, the ratings only",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Platform: All connected platforms · Show the rating summary: on · How many: 0 · Button.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elReviews",
+                                    "enabled": true,
+                                    "fields": {
+                                        "reviewPlatform": "all",
+                                        "reviewLimit": 0,
+                                        "showSummary": true,
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "rvLayout": "slider",
+                                                "rvPerRow": "3"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

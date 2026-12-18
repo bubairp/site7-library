@@ -1,0 +1,57 @@
+{
+    "format": 1,
+    "handle": "46-client-logos",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "46 Client Logos",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elHeading",
+        "elLogos"
+    ],
+    "requires": [],
+    "images": [
+        {
+            "file": "images/e6e623c727ca9bf6.svg",
+            "title": "Alpine",
+            "alt": "",
+            "credit": ""
+        },
+        {
+            "file": "images/a78d5588a4c9bae7.svg",
+            "title": "Auchan",
+            "alt": "",
+            "credit": ""
+        },
+        {
+            "file": "images/df952c192b590f32.svg",
+            "title": "Philips",
+            "alt": "",
+            "credit": ""
+        },
+        {
+            "file": "images/30b18857ae1c169b.svg",
+            "title": "Suzuki",
+            "alt": "",
+            "credit": ""
+        },
+        {
+            "file": "images/dfe89b4ceab09282.svg",
+            "title": "Airbnb",
+            "alt": "",
+            "credit": ""
+        },
+        {
+            "file": "images/7ce31860c6271400.svg",
+            "title": "Klinos",
+            "alt": "",
+            "credit": ""
+        }
+    ],
+    "leftOut": [],
+    "source": {
+        "uid": "ab5d13fb-04f6-42f2-b30b-0fdef5d923e8",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

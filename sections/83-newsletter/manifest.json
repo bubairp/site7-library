@@ -1,0 +1,21 @@
+{
+    "format": 1,
+    "handle": "83-newsletter",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "83 Newsletter",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elForm",
+        "elHeading",
+        "elText"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [],
+    "source": {
+        "uid": "40f4e584-7216-43d4-9f99-95e9c2453662",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

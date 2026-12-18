@@ -1,0 +1,87 @@
+{
+    "format": 1,
+    "title": "79 Before/After Slider",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "79 Before/After Slider",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "1",
+                        "gap": "lg",
+                        "contentWidth": "boxed"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "1"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Before/after slider",
+                                        "heading": "Optional fields left empty",
+                                        "headingTags": "h2",
+                                        "Description": "<p>No labels (Before and After shown), no heading or description, no start position (50%) · Image shape: 16:9.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elBeforeAfter",
+                                    "enabled": true,
+                                    "fields": {
+                                        "beforeImage": [
+                                            {
+                                                "file": "images/b1194aa39c3d90bc.webp",
+                                                "alt": "",
+                                                "title": "Luca bravo 9l 326 FI Szk unsplash before"
+                                            }
+                                        ],
+                                        "afterImage": [
+                                            {
+                                                "file": "images/c12132e1eb1f4b7d.webp",
+                                                "alt": "",
+                                                "title": "Luca bravo 9l 326 FI Szk unsplash"
+                                            }
+                                        ],
+                                        "startPosition": 50,
+                                        "aspectRatio": "sixteenNine",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "radius": "large"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

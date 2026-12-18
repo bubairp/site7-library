@@ -1,0 +1,20 @@
+{
+    "format": 1,
+    "handle": "25-image-gallery",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "25 Image Gallery",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elContentList",
+        "elHeading"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [],
+    "source": {
+        "uid": "c9ed4cba-fe0b-4eab-bb01-93fe3429e3b0",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

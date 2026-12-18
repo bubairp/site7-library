@@ -1,0 +1,33 @@
+{
+    "format": 1,
+    "handle": "77-before-after-slider",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "77 Before/After Slider",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elBeforeAfter",
+        "elHeading"
+    ],
+    "requires": [],
+    "images": [
+        {
+            "file": "images/e763cbefb19914fc.webp",
+            "title": "Lycs architecture U2 BI3 G Mn SSE unsplash before",
+            "alt": "",
+            "credit": ""
+        },
+        {
+            "file": "images/804ee80fe1883486.webp",
+            "title": "Lycs architecture U2 BI3 G Mn SSE unsplash",
+            "alt": "",
+            "credit": ""
+        }
+    ],
+    "leftOut": [],
+    "source": {
+        "uid": "e53ba457-36af-4ffe-8d46-5046d3ae4742",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

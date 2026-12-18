@@ -1,0 +1,112 @@
+{
+    "format": 1,
+    "title": "17 Image/Video with Text",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "17 Image/Video with Text",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "2",
+                        "valign": "middle",
+                        "gap": "lg",
+                        "contentWidth": "boxed"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "2"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Image/video with text",
+                                        "heading": "Image left, rounded",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Image or video: an image · Image display side: Left · Image border rounded: on · Shape: Default.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elImage",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "image": [
+                                            {
+                                                "file": "images/2527ef944acf3eb6.webp",
+                                                "alt": "",
+                                                "title": "Parallax image"
+                                            }
+                                        ],
+                                        "aspectRatio": "default",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "radius": "large"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "heading": "A title with an <em>italic</em> word",
+                                        "headingTags": "h3"
+                                    }
+                                },
+                                {
+                                    "type": "elText",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "editorFull": "<p>Title supports {braces} for the italic word. Lists render as terracotta check marks.</p><ul><li>Senior lead on every project</li><li>Fixed quote after discovery</li></ul>",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "txLists": "ticks"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

@@ -1,0 +1,105 @@
+{
+    "format": 1,
+    "title": "36 Testimonials",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "36 Testimonials",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "1",
+                        "gap": "lg",
+                        "contentWidth": "boxed"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "1"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Testimonials",
+                                        "heading": "Grid view",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Display view: Grid view · 3 per row.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elTestimonial",
+                                    "enabled": true,
+                                    "fields": {
+                                        "selectTestimonials": [
+                                            {
+                                                "section": "testimonials",
+                                                "slug": "bms-system",
+                                                "title": "Bookings up, stress down"
+                                            },
+                                            {
+                                                "section": "testimonials",
+                                                "slug": "bms-system-2",
+                                                "title": "A migration that just worked"
+                                            },
+                                            {
+                                                "section": "testimonials",
+                                                "slug": "bms-system-2-2",
+                                                "title": "Clear, honest and fast"
+                                            },
+                                            {
+                                                "section": "testimonials",
+                                                "slug": "our-editors-own-the-site",
+                                                "title": "Our editors own the site now"
+                                            },
+                                            {
+                                                "section": "testimonials",
+                                                "slug": "fast-and-calm",
+                                                "title": "Fast, and calm about it"
+                                            },
+                                            {
+                                                "section": "testimonials",
+                                                "slug": "a-partner-not-a-vendor",
+                                                "title": "A partner, not a vendor"
+                                            }
+                                        ],
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "tstLayout": "grid",
+                                                "tstPerRow": "3",
+                                                "tstLook": "card"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

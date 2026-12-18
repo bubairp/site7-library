@@ -1,0 +1,115 @@
+{
+    "format": 1,
+    "title": "43 Teams",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "43 Teams",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "1",
+                        "gap": "lg",
+                        "contentWidth": "boxed"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "1"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Teams",
+                                        "heading": "Grid view, 4 per row",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Display view: Grid view · 4 per row.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elContentList",
+                                    "enabled": true,
+                                    "fields": {
+                                        "builderListSource": "pick",
+                                        "builderListSection": "blogs",
+                                        "builderListOrder": "newest",
+                                        "builderListPaging": "none",
+                                        "builderListFilter": "none",
+                                        "builderListSearch": "none",
+                                        "builderListMain": false,
+                                        "pickedEntries": [
+                                            {
+                                                "section": "teamMembers",
+                                                "slug": "arjun-mehta",
+                                                "title": "Arjun Mehta"
+                                            },
+                                            {
+                                                "section": "teamMembers",
+                                                "slug": "maya-chen",
+                                                "title": "Maya Chen"
+                                            },
+                                            {
+                                                "section": "teamMembers",
+                                                "slug": "samuel-adeyemi",
+                                                "title": "Samuel Adeyemi"
+                                            },
+                                            {
+                                                "section": "teamMembers",
+                                                "slug": "rohan-iyer",
+                                                "title": "Rohan Iyer"
+                                            },
+                                            {
+                                                "section": "teamMembers",
+                                                "slug": "daniel-okafor",
+                                                "title": "Daniel Okafor"
+                                            },
+                                            {
+                                                "section": "teamMembers",
+                                                "slug": "ishaan-rao",
+                                                "title": "Ishaan Rao"
+                                            }
+                                        ],
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "clLayout": "grid",
+                                                "clPerRow": "4",
+                                                "clCard": "simple",
+                                                "clRatio": "square",
+                                                "clText": "hidden",
+                                                "clButton": "hidden"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

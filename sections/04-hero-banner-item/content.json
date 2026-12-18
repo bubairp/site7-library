@@ -1,0 +1,107 @@
+{
+    "format": 1,
+    "title": "04 Hero Banner Item",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "04 Hero Banner Item",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "1",
+                        "gap": "lg",
+                        "contentWidth": "boxed"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "overlay": "surfaceDark",
+                                    "overlayStrength": "60",
+                                    "tone": "dark",
+                                    "radius": "large",
+                                    "paddingTop": "xxl",
+                                    "paddingBottom": "xxl",
+                                    "paddingLeft": "xl",
+                                    "paddingRight": "xl",
+                                    "height": "half",
+                                    "valign": "middle"
+                                }
+                            },
+                            "bgImage": [
+                                {
+                                    "file": "images/804ee80fe1883486.webp",
+                                    "alt": "",
+                                    "title": "Lycs architecture U2 BI3 G Mn SSE unsplash"
+                                }
+                            ]
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Hero Banner Item",
+                                        "heading": "Hero banner item, as a block",
+                                        "headingTags": "h1",
+                                        "Description": "<p>The same hero fields used on the home page, placed inside a page. Theme dark: on, background image set.</p>",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "hdWidth": "narrow"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "type": "elButtonGroup",
+                                    "enabled": true,
+                                    "fields": [],
+                                    "children": {
+                                        "builderGroupButtons": [
+                                            {
+                                                "type": "builderGroupButton",
+                                                "enabled": true,
+                                                "fields": {
+                                                    "linkUrl": {
+                                                        "label": "Start a project",
+                                                        "type": "url",
+                                                        "value": "#"
+                                                    },
+                                                    "builderButtonStyle": "primary",
+                                                    "builderButtonSize": "md"
+                                                }
+                                            },
+                                            {
+                                                "type": "builderGroupButton",
+                                                "enabled": true,
+                                                "fields": {
+                                                    "linkUrl": {
+                                                        "label": "See our work",
+                                                        "type": "url",
+                                                        "value": "#"
+                                                    },
+                                                    "builderButtonStyle": "light",
+                                                    "builderButtonSize": "md"
+                                                }
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

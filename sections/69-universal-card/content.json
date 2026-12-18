@@ -1,0 +1,99 @@
+{
+    "format": 1,
+    "title": "69 Universal Card",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "69 Universal Card",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "1",
+                        "gap": "lg",
+                        "contentWidth": "boxed"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "1"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Universal card",
+                                        "heading": "Image Right",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Card variant: Image Right · 2 per row.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elContentList",
+                                    "enabled": true,
+                                    "fields": {
+                                        "builderListSource": "pick",
+                                        "builderListSection": "blogs",
+                                        "builderListOrder": "newest",
+                                        "builderListPaging": "none",
+                                        "builderListFilter": "none",
+                                        "builderListSearch": "none",
+                                        "builderListMain": false,
+                                        "pickedEntries": [
+                                            {
+                                                "section": "blogs",
+                                                "slug": "writing-a-website-brief",
+                                                "title": "Writing a website brief that gets better proposals"
+                                            },
+                                            {
+                                                "section": "blogs",
+                                                "slug": "choosing-a-cms-your-editors-will-like",
+                                                "title": "Choosing a CMS your editors will actually like"
+                                            },
+                                            {
+                                                "section": "blogs",
+                                                "slug": "launching-an-online-store-the-first-90-days",
+                                                "title": "Launching an online store: the first 90 days"
+                                            }
+                                        ],
+                                        "buttonText": "Read more",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "clLayout": "grid",
+                                                "clPerRow": "2",
+                                                "clCard": "boxed",
+                                                "clPlace": "right"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

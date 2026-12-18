@@ -1,0 +1,108 @@
+{
+    "format": 1,
+    "title": "06 CTA Banner",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "06 CTA Banner",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "1",
+                        "gap": "lg",
+                        "contentWidth": "boxed"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "background": "lib:aged-paper",
+                                    "tone": "light",
+                                    "radius": "large",
+                                    "paddingTop": "xl",
+                                    "paddingBottom": "xl",
+                                    "paddingLeft": "xl",
+                                    "paddingRight": "xl",
+                                    "align": "center",
+                                    "overlay": "lib:aged-paper",
+                                    "overlayStrength": "70"
+                                }
+                            },
+                            "bgImage": [
+                                {
+                                    "file": "images/0a10af64f562f7f2.webp",
+                                    "alt": "",
+                                    "title": "Ingmar o KC Ja JM6w RM unsplash"
+                                }
+                            ]
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "CTA Banner",
+                                        "heading": "CTA banner, <em>Aged Paper</em> card",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Box colour: Aged Paper · Rounded: on · Background image at 25%.</p>"
+                                    }
+                                },
+                                {
+                                    "type": "elButtonGroup",
+                                    "enabled": true,
+                                    "fields": {
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "bgAlign": "center"
+                                            }
+                                        }
+                                    },
+                                    "children": {
+                                        "builderGroupButtons": [
+                                            {
+                                                "type": "builderGroupButton",
+                                                "enabled": true,
+                                                "fields": {
+                                                    "linkUrl": {
+                                                        "label": "Primary action",
+                                                        "type": "url",
+                                                        "value": "#"
+                                                    },
+                                                    "builderButtonStyle": "primary",
+                                                    "builderButtonSize": "md"
+                                                }
+                                            },
+                                            {
+                                                "type": "builderGroupButton",
+                                                "enabled": true,
+                                                "fields": {
+                                                    "linkUrl": {
+                                                        "label": "Secondary",
+                                                        "type": "url",
+                                                        "value": "#"
+                                                    },
+                                                    "builderButtonStyle": "secondary",
+                                                    "builderButtonSize": "md"
+                                                }
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

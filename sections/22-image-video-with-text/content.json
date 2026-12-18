@@ -1,0 +1,112 @@
+{
+    "format": 1,
+    "title": "22 Image/Video with Text",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "22 Image/Video with Text",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "2",
+                        "valign": "middle",
+                        "gap": "lg",
+                        "contentWidth": "boxed"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "2"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Image/video with text",
+                                        "heading": "Embedded video, 4:3",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Image or video: an embedded video (YouTube) · Image display side: Right · Image border rounded: on · Shape: 4:3.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "heading": "An embedded <em>video</em>",
+                                        "headingTags": "h3"
+                                    }
+                                },
+                                {
+                                    "type": "elText",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "editorFull": "<p>An embedded video keeps its player, so visitors can play it with sound.</p>",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "txLists": "ticks"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elVideo",
+                                    "enabled": true,
+                                    "fields": {
+                                        "video": [
+                                            {
+                                                "file": "images/1a87c54c8d33143f.json",
+                                                "alt": "",
+                                                "title": "Top 2026 Web Design Trends"
+                                            }
+                                        ],
+                                        "aspectRatio": "fourThree",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "radius": "large",
+                                                "vidAuto": "click"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

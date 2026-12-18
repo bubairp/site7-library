@@ -1,0 +1,20 @@
+{
+    "format": 1,
+    "handle": "03-buttons",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "03 Buttons",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elButtonGroup",
+        "elHeading"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [],
+    "source": {
+        "uid": "97b649a3-3820-4358-8ef8-30ad4f66569d",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

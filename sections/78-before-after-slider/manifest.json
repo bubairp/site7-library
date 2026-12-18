@@ -1,0 +1,45 @@
+{
+    "format": 1,
+    "handle": "78-before-after-slider",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "78 Before/After Slider",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elBeforeAfter",
+        "elHeading"
+    ],
+    "requires": [],
+    "images": [
+        {
+            "file": "images/c1b8095db8576d3b.webp",
+            "title": "Benjamin child G We0dl VD9e0 unsplash before",
+            "alt": "",
+            "credit": ""
+        },
+        {
+            "file": "images/d4043dcfdf6ad68b.webp",
+            "title": "Benjamin child G We0dl VD9e0 unsplash",
+            "alt": "",
+            "credit": ""
+        },
+        {
+            "file": "images/b1194aa39c3d90bc.webp",
+            "title": "Luca bravo 9l 326 FI Szk unsplash before",
+            "alt": "",
+            "credit": ""
+        },
+        {
+            "file": "images/c12132e1eb1f4b7d.webp",
+            "title": "Luca bravo 9l 326 FI Szk unsplash",
+            "alt": "",
+            "credit": ""
+        }
+    ],
+    "leftOut": [],
+    "source": {
+        "uid": "46df3b5d-8b03-4a53-9ef1-8b16ebb1a000",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

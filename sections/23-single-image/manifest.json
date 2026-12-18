@@ -1,0 +1,27 @@
+{
+    "format": 1,
+    "handle": "23-single-image",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "23 Single-image",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elHeading",
+        "elImage"
+    ],
+    "requires": [],
+    "images": [
+        {
+            "file": "images/07640a6b6ec9c7b3.webp",
+            "title": "Toa heftiba FV3 G Con V Sss unsplash",
+            "alt": "",
+            "credit": ""
+        }
+    ],
+    "leftOut": [],
+    "source": {
+        "uid": "465ecd90-f827-40f2-ac22-8873ded2a3cb",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

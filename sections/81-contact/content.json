@@ -1,0 +1,168 @@
+{
+    "format": 1,
+    "title": "81 Contact",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "81 Contact",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "2",
+                        "gap": "xl",
+                        "contentWidth": "boxed",
+                        "background": "lib:aged-paper",
+                        "tone": "light"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "2"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Contact",
+                                        "heading": "Contact layout 2",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Contact page layout: Layout 2.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "background": "surfaceAlt",
+                                    "radius": "card",
+                                    "paddingTop": "lg",
+                                    "paddingBottom": "lg",
+                                    "paddingLeft": "lg",
+                                    "paddingRight": "lg"
+                                },
+                                "mobile": {
+                                    "paddingTop": "md",
+                                    "paddingBottom": "md",
+                                    "paddingLeft": "md",
+                                    "paddingRight": "md"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "heading": "Start a project",
+                                        "headingTags": "h2"
+                                    }
+                                },
+                                {
+                                    "type": "elText",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "editorFull": "<p>Fill in the form and we will get back to you.</p>",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "txTone": "muted"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "type": "elForm",
+                                    "enabled": true,
+                                    "fields": {
+                                        "selectForm": {
+                                            "form": "Contact Form"
+                                        },
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "frmBox": "none"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "background": "surfaceAlt",
+                                    "radius": "card",
+                                    "paddingTop": "lg",
+                                    "paddingBottom": "lg",
+                                    "paddingLeft": "lg",
+                                    "paddingRight": "lg"
+                                },
+                                "mobile": {
+                                    "paddingTop": "md",
+                                    "paddingBottom": "md",
+                                    "paddingLeft": "md",
+                                    "paddingRight": "md"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "heading": "Contact details",
+                                        "headingTags": "h3"
+                                    }
+                                },
+                                {
+                                    "type": "elContactInfo",
+                                    "enabled": true,
+                                    "fields": {
+                                        "hideAddress": false,
+                                        "hidePhone": false,
+                                        "hideEmail": false,
+                                        "hideTiming": true,
+                                        "showSocial": true,
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "ciLayout": "list",
+                                                "ciBox": "none",
+                                                "ciIcon": "circle"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

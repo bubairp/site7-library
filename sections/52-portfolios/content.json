@@ -1,0 +1,112 @@
+{
+    "format": 1,
+    "title": "52 Portfolios",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "52 Portfolios",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "1",
+                        "gap": "lg",
+                        "contentWidth": "boxed"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "1"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Portfolios",
+                                        "heading": "Slider view",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Display view: Slider view · 2 per row.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elContentList",
+                                    "enabled": true,
+                                    "fields": {
+                                        "builderListSource": "pick",
+                                        "builderListSection": "blogs",
+                                        "builderListOrder": "newest",
+                                        "builderListPaging": "none",
+                                        "builderListFilter": "none",
+                                        "builderListSearch": "none",
+                                        "builderListMain": false,
+                                        "pickedEntries": [
+                                            {
+                                                "section": "portfolios",
+                                                "slug": "lumen-coffee-roasters",
+                                                "title": "Lumen Coffee Roasters"
+                                            },
+                                            {
+                                                "section": "portfolios",
+                                                "slug": "tidewater-hotels",
+                                                "title": "Tidewater Hotels"
+                                            },
+                                            {
+                                                "section": "portfolios",
+                                                "slug": "oak-ledger",
+                                                "title": "Oak & Ledger"
+                                            },
+                                            {
+                                                "section": "portfolios",
+                                                "slug": "meridian-architects",
+                                                "title": "Meridian Architects"
+                                            },
+                                            {
+                                                "section": "portfolios",
+                                                "slug": "saffron-kitchen",
+                                                "title": "Saffron Kitchen"
+                                            },
+                                            {
+                                                "section": "portfolios",
+                                                "slug": "pine-analytics",
+                                                "title": "Pine Analytics"
+                                            }
+                                        ],
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "clLayout": "slider",
+                                                "clPerRow": "2",
+                                                "clCard": "raised"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

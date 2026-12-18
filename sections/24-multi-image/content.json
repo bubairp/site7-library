@@ -1,0 +1,96 @@
+{
+    "format": 1,
+    "title": "24 Multi-image",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "24 Multi-image",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "1",
+                        "gap": "lg",
+                        "contentWidth": "boxed"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "1"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Multi-image",
+                                        "heading": "4 per row",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Columns per row: 4 Items.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elGallery",
+                                    "enabled": true,
+                                    "fields": {
+                                        "images": [
+                                            {
+                                                "file": "images/2527ef944acf3eb6.webp",
+                                                "alt": "",
+                                                "title": "Parallax image"
+                                            },
+                                            {
+                                                "file": "images/77c492d885a1f82d.webp",
+                                                "alt": "",
+                                                "title": "Dylan gillis Kdeq A3a Tn BY unsplash"
+                                            },
+                                            {
+                                                "file": "images/ab5e01b971b085a3.webp",
+                                                "alt": "",
+                                                "title": "Domenico loia h GV2 Tf Oh0ns unsplash"
+                                            },
+                                            {
+                                                "file": "images/07640a6b6ec9c7b3.webp",
+                                                "alt": "",
+                                                "title": "Toa heftiba FV3 G Con V Sss unsplash"
+                                            }
+                                        ],
+                                        "builderPerRow": "4",
+                                        "aspectRatio": "fourThree",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "galLayout": "grid",
+                                                "galCorners": "rounded"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

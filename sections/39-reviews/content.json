@@ -1,0 +1,77 @@
+{
+    "format": 1,
+    "title": "39 Reviews",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "39 Reviews",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "1",
+                        "gap": "lg",
+                        "contentWidth": "boxed",
+                        "background": "lib:aged-paper",
+                        "tone": "light"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "1"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Reviews",
+                                        "heading": "Google, grid, 4 stars and up",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Platform: Google · Lowest rating shown: 4 · Layout: Grid · 3 per row · Aged Paper section.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elReviews",
+                                    "enabled": true,
+                                    "fields": {
+                                        "reviewPlatform": "google",
+                                        "minimumRating": 4,
+                                        "showSummary": false,
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "rvLayout": "grid",
+                                                "rvPerRow": "3"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "format": 1,
+    "handle": "00-heading-content",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "00 Heading + Content",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elHeading",
+        "elText"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [],
+    "source": {
+        "uid": "0c95e33f-94b9-4c41-abfa-11273773502e",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

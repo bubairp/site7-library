@@ -1,0 +1,20 @@
+{
+    "format": 1,
+    "handle": "40-reviews",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "40 Reviews",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elHeading",
+        "elReviews"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [],
+    "source": {
+        "uid": "6de0e506-2258-49b3-9ba7-ad79fde7fe33",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

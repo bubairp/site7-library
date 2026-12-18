@@ -1,0 +1,45 @@
+{
+    "format": 1,
+    "handle": "24-multi-image",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "24 Multi-image",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elGallery",
+        "elHeading"
+    ],
+    "requires": [],
+    "images": [
+        {
+            "file": "images/2527ef944acf3eb6.webp",
+            "title": "Parallax image",
+            "alt": "",
+            "credit": ""
+        },
+        {
+            "file": "images/77c492d885a1f82d.webp",
+            "title": "Dylan gillis Kdeq A3a Tn BY unsplash",
+            "alt": "",
+            "credit": ""
+        },
+        {
+            "file": "images/ab5e01b971b085a3.webp",
+            "title": "Domenico loia h GV2 Tf Oh0ns unsplash",
+            "alt": "",
+            "credit": ""
+        },
+        {
+            "file": "images/07640a6b6ec9c7b3.webp",
+            "title": "Toa heftiba FV3 G Con V Sss unsplash",
+            "alt": "",
+            "credit": ""
+        }
+    ],
+    "leftOut": [],
+    "source": {
+        "uid": "9e999724-61f6-474d-9d71-8166abe88601",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

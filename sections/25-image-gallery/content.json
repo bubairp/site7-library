@@ -1,0 +1,82 @@
+{
+    "format": 1,
+    "title": "25 Image Gallery",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "25 Image Gallery",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "1",
+                        "gap": "lg",
+                        "contentWidth": "boxed"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "1"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Image gallery",
+                                        "heading": "Grid view with category tabs",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Gallery display: Grid view · Choose gallery entries: on · Display category tabs: on · 3 per row.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elContentList",
+                                    "enabled": true,
+                                    "fields": {
+                                        "builderListSource": "section",
+                                        "builderListSection": "gallery",
+                                        "builderListOrder": "arranged",
+                                        "listLimit": 6,
+                                        "builderListPaging": "none",
+                                        "builderListFilter": "category",
+                                        "builderListSearch": "none",
+                                        "builderListMain": false,
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "clLayout": "grid",
+                                                "clPerRow": "3",
+                                                "clCard": "boxed",
+                                                "clText": "hidden"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

@@ -1,0 +1,75 @@
+{
+    "format": 1,
+    "title": "40 Reviews",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "40 Reviews",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "1",
+                        "gap": "lg",
+                        "contentWidth": "boxed"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "1"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Reviews",
+                                        "heading": "Trustpilot, masonry",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Platform: Trustpilot · Show the rating summary: on · How many: 6 · Layout: Masonry · 3 per row.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elReviews",
+                                    "enabled": true,
+                                    "fields": {
+                                        "reviewPlatform": "trustpilot",
+                                        "reviewLimit": 6,
+                                        "showSummary": true,
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "rvLayout": "masonry",
+                                                "rvPerRow": "3"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

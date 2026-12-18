@@ -1,0 +1,132 @@
+{
+    "format": 1,
+    "title": "78 Before/After Slider",
+    "fields": [],
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "78 Before/After Slider",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "columns": "2",
+                        "gap": "lg",
+                        "contentWidth": "boxed",
+                        "background": "lib:aged-paper",
+                        "tone": "light"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": {
+                            "builderColumnStyle": {
+                                "desktop": {
+                                    "span": "2"
+                                }
+                            }
+                        },
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "badgeText": "Before/after slider",
+                                        "heading": "Two per row, 4:3",
+                                        "headingTags": "h2",
+                                        "Description": "<p>Comparisons per row: 2 · Image shape: 4:3 · Start positions 30% and 70% · custom labels.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elBeforeAfter",
+                                    "enabled": true,
+                                    "fields": {
+                                        "beforeImage": [
+                                            {
+                                                "file": "images/c1b8095db8576d3b.webp",
+                                                "alt": "",
+                                                "title": "Benjamin child G We0dl VD9e0 unsplash before"
+                                            }
+                                        ],
+                                        "afterImage": [
+                                            {
+                                                "file": "images/d4043dcfdf6ad68b.webp",
+                                                "alt": "",
+                                                "title": "Benjamin child G We0dl VD9e0 unsplash"
+                                            }
+                                        ],
+                                        "beforeLabel": "Old studio",
+                                        "afterLabel": "New studio",
+                                        "itemHeading": "Workspace",
+                                        "Description": "<p>Drag the divider, or focus it and use the arrow keys.</p>",
+                                        "startPosition": 30,
+                                        "aspectRatio": "fourThree",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "radius": "large"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elBeforeAfter",
+                                    "enabled": true,
+                                    "fields": {
+                                        "beforeImage": [
+                                            {
+                                                "file": "images/b1194aa39c3d90bc.webp",
+                                                "alt": "",
+                                                "title": "Luca bravo 9l 326 FI Szk unsplash before"
+                                            }
+                                        ],
+                                        "afterImage": [
+                                            {
+                                                "file": "images/c12132e1eb1f4b7d.webp",
+                                                "alt": "",
+                                                "title": "Luca bravo 9l 326 FI Szk unsplash"
+                                            }
+                                        ],
+                                        "beforeLabel": "Draft",
+                                        "afterLabel": "Final",
+                                        "itemHeading": "Desk setup",
+                                        "startPosition": 70,
+                                        "aspectRatio": "fourThree",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "radius": "large"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

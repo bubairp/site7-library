@@ -1,0 +1,39 @@
+{
+    "format": 1,
+    "handle": "35-accordion",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "35 Accordion",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elAccordion",
+        "elHeading"
+    ],
+    "requires": [],
+    "images": [
+        {
+            "file": "images/c12132e1eb1f4b7d.webp",
+            "title": "Luca bravo 9l 326 FI Szk unsplash",
+            "alt": "",
+            "credit": ""
+        },
+        {
+            "file": "images/2527ef944acf3eb6.webp",
+            "title": "Parallax image",
+            "alt": "",
+            "credit": ""
+        },
+        {
+            "file": "images/ab5e01b971b085a3.webp",
+            "title": "Domenico loia h GV2 Tf Oh0ns unsplash",
+            "alt": "",
+            "credit": ""
+        }
+    ],
+    "leftOut": [],
+    "source": {
+        "uid": "6c4f6390-eaa0-41ef-bd05-0fc6bb9d4e2f",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

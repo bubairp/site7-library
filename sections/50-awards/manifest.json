@@ -1,0 +1,45 @@
+{
+    "format": 1,
+    "handle": "50-awards",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "50 Awards",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elContentList",
+        "elHeading"
+    ],
+    "requires": [],
+    "images": [
+        {
+            "file": "images/1bcb428e09a59f92.webp",
+            "title": "Giorgio trovato XTY6l D8jg M unsplash",
+            "alt": "",
+            "credit": ""
+        },
+        {
+            "file": "images/b0399e21d751aea0.webp",
+            "title": "Fernando dantas xf Lcoa Ew Ce4 unsplash",
+            "alt": "",
+            "credit": ""
+        },
+        {
+            "file": "images/b4840cbd4855003e.webp",
+            "title": "Ezequiel garrido s6 X Wk KD Kyn Y unsplash",
+            "alt": "",
+            "credit": ""
+        },
+        {
+            "file": "images/86aff3e23f42c267.webp",
+            "title": "Michael dziedzic n I Ib Uc Quz UM unsplash",
+            "alt": "",
+            "credit": ""
+        }
+    ],
+    "leftOut": [],
+    "source": {
+        "uid": "d48faee2-70b8-4c10-ae1b-9acc4db5bbb3",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

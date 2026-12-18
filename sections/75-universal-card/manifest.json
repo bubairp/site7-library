@@ -1,0 +1,20 @@
+{
+    "format": 1,
+    "handle": "75-universal-card",
+    "type": "section",
+    "version": "1.0.0",
+    "title": "75 Universal Card",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elContentList",
+        "elHeading"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [],
+    "source": {
+        "uid": "0c06d0a1-7da6-4391-a364-ea8fa9481957",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}
