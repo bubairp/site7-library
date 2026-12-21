@@ -16,5 +16,12 @@
     "source": {
         "uid": "686f8314-71f0-4557-9532-7089803f44d6",
         "site": "https://site7-engine.ddev.site/"
+    },
+    "fits": {
+        "block": "universalCard",
+        "items": "none",
+        "images": 0,
+        "pick": false,
+        "note": "lists picked blog posts, not the brief's cards"
     }
 }

@@ -29,5 +29,11 @@
     "source": {
         "uid": "a5370887-1575-439e-938e-1a93a1d13a1c",
         "site": "https://site7-engine.ddev.site/"
+    },
+    "fits": {
+        "block": "beforeAfterSlider",
+        "items": "none",
+        "images": 2,
+        "pick": true
     }
 }

@@ -23,5 +23,11 @@
     "source": {
         "uid": "465ecd90-f827-40f2-ac22-8873ded2a3cb",
         "site": "https://site7-engine.ddev.site/"
+    },
+    "fits": {
+        "block": "image",
+        "items": "none",
+        "images": 1,
+        "pick": true
     }
 }

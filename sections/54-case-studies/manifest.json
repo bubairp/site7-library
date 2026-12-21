@@ -16,5 +16,11 @@
     "source": {
         "uid": "284926a5-b4e1-4131-9cf4-86f71899706f",
         "site": "https://site7-engine.ddev.site/"
+    },
+    "fits": {
+        "block": "casestudies",
+        "items": "none",
+        "images": 0,
+        "pick": true
     }
 }

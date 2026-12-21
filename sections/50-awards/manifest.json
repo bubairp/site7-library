@@ -41,5 +41,11 @@
     "source": {
         "uid": "d48faee2-70b8-4c10-ae1b-9acc4db5bbb3",
         "site": "https://site7-engine.ddev.site/"
+    },
+    "fits": {
+        "block": "awards",
+        "items": "list",
+        "images": 0,
+        "pick": true
     }
 }

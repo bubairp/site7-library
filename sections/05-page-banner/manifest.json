@@ -22,5 +22,12 @@
     "source": {
         "uid": "0bff63f9-cc3f-4aa4-b129-6cd150797032",
         "site": "https://site7-engine.ddev.site/"
+    },
+    "fits": {
+        "block": "pageBanner",
+        "items": "none",
+        "images": 1,
+        "pick": false,
+        "note": "a banner goes in the banner field"
     }
 }

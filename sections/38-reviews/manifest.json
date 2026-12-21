@@ -16,5 +16,11 @@
     "source": {
         "uid": "967bef6a-75a3-4aeb-a2c1-5402d4eef4e3",
         "site": "https://site7-engine.ddev.site/"
+    },
+    "fits": {
+        "block": "reviews",
+        "items": "none",
+        "images": 0,
+        "pick": true
     }
 }

@@ -35,5 +35,12 @@
     "source": {
         "uid": "eb6e33c9-6f85-429e-b4d6-315d308341fa",
         "site": "https://site7-engine.ddev.site/"
+    },
+    "fits": {
+        "block": "accordion",
+        "items": "list",
+        "images": 0,
+        "pick": false,
+        "note": "each item needs its own picture"
     }
 }

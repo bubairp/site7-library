@@ -16,5 +16,12 @@
     "source": {
         "uid": "a82a109e-ff99-41b4-87fa-1ebf978a035f",
         "site": "https://site7-engine.ddev.site/"
+    },
+    "fits": {
+        "block": "universalCard",
+        "items": "none",
+        "images": 0,
+        "pick": false,
+        "note": "lists case studies, not the brief's cards"
     }
 }

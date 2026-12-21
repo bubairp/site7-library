@@ -16,5 +16,12 @@
     "source": {
         "uid": "72d5e201-391e-433a-88ef-9e40181b0db6",
         "site": "https://site7-engine.ddev.site/"
+    },
+    "fits": {
+        "block": "pricingCompare",
+        "items": "none",
+        "images": 0,
+        "pick": false,
+        "note": "demo plans and prices"
     }
 }

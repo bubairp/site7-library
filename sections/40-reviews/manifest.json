@@ -16,5 +16,12 @@
     "source": {
         "uid": "6de0e506-2258-49b3-9ba7-ad79fde7fe33",
         "site": "https://site7-engine.ddev.site/"
+    },
+    "fits": {
+        "block": "reviews",
+        "items": "none",
+        "images": 0,
+        "pick": false,
+        "note": "Trustpilot only"
     }
 }

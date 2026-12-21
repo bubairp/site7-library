@@ -16,5 +16,13 @@
     "source": {
         "uid": "c9ed4cba-fe0b-4eab-bb01-93fe3429e3b0",
         "site": "https://site7-engine.ddev.site/"
+    },
+    "fits": {
+        "block": "imageGallery",
+        "look": "grid",
+        "items": "none",
+        "images": 0,
+        "pick": false,
+        "note": "shows the Gallery section, not the brief's pictures"
     }
 }

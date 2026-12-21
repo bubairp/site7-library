@@ -23,5 +23,13 @@
     "source": {
         "uid": "7701fddd-e9e0-4493-8189-f18fa42b6929",
         "site": "https://site7-engine.ddev.site/"
+    },
+    "fits": {
+        "block": "heroBannerItem",
+        "look": "dark",
+        "items": "none",
+        "images": 1,
+        "pick": false,
+        "note": "a banner goes in the banner field"
     }
 }

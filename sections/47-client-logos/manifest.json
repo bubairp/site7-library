@@ -53,5 +53,11 @@
     "source": {
         "uid": "be8a7667-63c9-4cf9-ade5-8f949f665568",
         "site": "https://site7-engine.ddev.site/"
+    },
+    "fits": {
+        "block": "clientLogos",
+        "items": "none",
+        "images": 3,
+        "pick": true
     }
 }

@@ -16,5 +16,12 @@
     "source": {
         "uid": "b2dd47ec-624c-4359-9f2a-f9d9e82fbb38",
         "site": "https://site7-engine.ddev.site/"
+    },
+    "fits": {
+        "block": "services",
+        "look": "slider",
+        "items": "none",
+        "images": 0,
+        "pick": true
     }
 }

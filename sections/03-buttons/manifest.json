@@ -16,5 +16,12 @@
     "source": {
         "uid": "97b649a3-3820-4358-8ef8-30ad4f66569d",
         "site": "https://site7-engine.ddev.site/"
+    },
+    "fits": {
+        "block": "buttons",
+        "items": "none",
+        "images": 0,
+        "pick": false,
+        "note": "five demo buttons; the brief has one"
     }
 }
