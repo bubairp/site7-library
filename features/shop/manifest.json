@@ -33,6 +33,6 @@
     "entryTemplates": [
         "product"
     ],
-    "elements": [],
+    "elements": ["elProductDetails", "elProductReviews"],
     "fingerprint": "d8f68b3a4c9ee86b12ec7589e82b4941"
 }

@@ -23,6 +23,6 @@
     "listPage": null,
     "menu": null,
     "entryTemplates": [],
-    "elements": [],
+    "elements": ["elPricingTable"],
     "fingerprint": "4f5b64bdde8d822ab55f86daf9458373"
 }

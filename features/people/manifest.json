@@ -24,6 +24,6 @@
         "team-member",
         "author"
     ],
-    "elements": [],
+    "elements": ["elPersonProfile", "elAuthorBox"],
     "fingerprint": "bda102802b30c005a2068a370142389e"
 }
