@@ -1,0 +1,193 @@
+{
+    "format": 1,
+    "title": "Author",
+    "fields": {
+        "templateFor": "authors"
+    },
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "Banner",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "paddingTop": "none",
+                        "paddingBottom": "none",
+                        "contentWidth": "edge"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elEntryBanner",
+                                    "enabled": true,
+                                    "fields": {
+                                        "bannerFallback": "hero"
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "Profile",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "paddingTop": "none",
+                        "paddingBottom": "none",
+                        "contentWidth": "edge"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elPersonProfile",
+                                    "enabled": true,
+                                    "fields": []
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "Content",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "paddingTop": "none",
+                        "paddingBottom": "none",
+                        "contentWidth": "edge"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elEntryContent",
+                                    "enabled": true,
+                                    "fields": []
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "Books"
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "heading": "Books",
+                                        "headingTags": "h2"
+                                    }
+                                },
+                                {
+                                    "type": "elContentList",
+                                    "enabled": true,
+                                    "fields": {
+                                        "builderListSource": "person",
+                                        "builderListSection": "products",
+                                        "builderListOrder": "newest",
+                                        "listLimit": 4,
+                                        "builderListPaging": "none",
+                                        "builderListFilter": "none",
+                                        "builderListSearch": "none",
+                                        "builderListMain": false
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "Writing"
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "heading": "Articles",
+                                        "headingTags": "h2"
+                                    }
+                                },
+                                {
+                                    "type": "elContentList",
+                                    "enabled": true,
+                                    "fields": {
+                                        "builderListSource": "person",
+                                        "builderListSection": "blogs",
+                                        "builderListOrder": "newest",
+                                        "listLimit": 3,
+                                        "builderListPaging": "none",
+                                        "builderListFilter": "none",
+                                        "builderListSearch": "none",
+                                        "builderListMain": false
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

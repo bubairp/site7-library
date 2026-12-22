@@ -1,0 +1,22 @@
+{
+    "format": 1,
+    "handle": "portfolio-item",
+    "type": "template",
+    "version": "1.0.0",
+    "title": "Portfolio item",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elContentList",
+        "elEntryBanner",
+        "elEntryContent",
+        "elHeading"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [],
+    "source": {
+        "uid": "aefd999f-bae1-4ca2-93c8-ccc088a44e12",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

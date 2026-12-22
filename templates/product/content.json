@@ -1,0 +1,240 @@
+{
+    "format": 1,
+    "title": "Product",
+    "fields": {
+        "templateFor": "products"
+    },
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "Details",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "paddingTop": "none",
+                        "paddingBottom": "none",
+                        "contentWidth": "edge"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elProductDetails",
+                                    "enabled": true,
+                                    "fields": {
+                                        "productParts": [
+                                            "gallery",
+                                            "category",
+                                            "author",
+                                            "rating",
+                                            "price",
+                                            "lead",
+                                            "bookDetails",
+                                            "button",
+                                            "share",
+                                            "tags",
+                                            "specs"
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "Author",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "paddingTop": "none",
+                        "paddingBottom": "none",
+                        "contentWidth": "edge"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elAuthorBox",
+                                    "enabled": true,
+                                    "fields": []
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "Content",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "paddingTop": "none",
+                        "paddingBottom": "none",
+                        "contentWidth": "edge"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elEntryContent",
+                                    "enabled": true,
+                                    "fields": []
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "Quote",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "background": "surfaceDark",
+                        "tone": "dark"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elText",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "field",
+                                        "cardField": "highlightQuote",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "align": "center",
+                                                "textSize": "2xl",
+                                                "txWidth": "readable"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "Reviews",
+                "builderContainerStyle": {
+                    "desktop": {
+                        "paddingTop": "none",
+                        "paddingBottom": "none",
+                        "contentWidth": "edge"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elProductReviews",
+                                    "enabled": true,
+                                    "fields": []
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "sectionName": "Related"
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "heading": "You may also like",
+                                        "headingTags": "h2"
+                                    }
+                                },
+                                {
+                                    "type": "elContentList",
+                                    "enabled": true,
+                                    "fields": {
+                                        "builderListSource": "related",
+                                        "builderListSection": "blogs",
+                                        "builderListOrder": "newest",
+                                        "listLimit": 4,
+                                        "builderListPaging": "none",
+                                        "builderListFilter": "none",
+                                        "builderListSearch": "none",
+                                        "builderListMain": false,
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "clPerRow": "4"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

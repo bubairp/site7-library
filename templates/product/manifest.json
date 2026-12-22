@@ -1,0 +1,25 @@
+{
+    "format": 1,
+    "handle": "product",
+    "type": "template",
+    "version": "1.0.0",
+    "title": "Product",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elAuthorBox",
+        "elContentList",
+        "elEntryContent",
+        "elHeading",
+        "elProductDetails",
+        "elProductReviews",
+        "elText"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [],
+    "source": {
+        "uid": "386c3ca5-39ff-4acc-81bf-1dd4e9547b2a",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

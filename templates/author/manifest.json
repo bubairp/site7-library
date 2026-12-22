@@ -1,0 +1,23 @@
+{
+    "format": 1,
+    "handle": "author",
+    "type": "template",
+    "version": "1.0.0",
+    "title": "Author",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elContentList",
+        "elEntryBanner",
+        "elEntryContent",
+        "elHeading",
+        "elPersonProfile"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [],
+    "source": {
+        "uid": "37f051e4-c25f-446e-a4e3-d19425f65b91",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

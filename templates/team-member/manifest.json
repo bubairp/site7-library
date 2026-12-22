@@ -1,0 +1,23 @@
+{
+    "format": 1,
+    "handle": "team-member",
+    "type": "template",
+    "version": "1.0.0",
+    "title": "Team member",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elContentList",
+        "elEntryBanner",
+        "elEntryContent",
+        "elHeading",
+        "elPersonProfile"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [],
+    "source": {
+        "uid": "d70ee481-4849-478b-bc2e-59cec7dfefd7",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

@@ -1,0 +1,23 @@
+{
+    "format": 1,
+    "handle": "blog-post",
+    "type": "template",
+    "version": "1.0.0",
+    "title": "Blog post",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elContentList",
+        "elEntryBanner",
+        "elEntryContent",
+        "elHeading",
+        "elShare"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [],
+    "source": {
+        "uid": "9ac056e1-bd60-430c-a694-64bffa6471fa",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

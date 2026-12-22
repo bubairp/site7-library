@@ -1,12 +1,13 @@
 # Site7 Library
 
-Ready-made sections and cards for Site7 sites, built only with page-builder elements.
+Ready-made sections, cards and Entry templates for Site7 sites, built only with page-builder elements.
 The plan is in Site7 Engine `docs/28_LIBRARY_ELEMENTS_ADMIN_PLAN.md`.
 
 ## Folders
 
 - `sections/<handle>/`: a section. It installs as a Saved Section.
 - `cards/<handle>/`: a Custom Card. It installs as a Custom Card entry.
+- `templates/<handle>/`: an Entry template (the layout of one kind of entry: blog post, product...). It installs as an Entry template, switched off until someone checks it and switches it on.
 
 Each package folder holds:
 
@@ -20,6 +21,7 @@ Videos over 2 MB are not shipped. They are listed in `leftOut`, and the editor a
 
 ```
 php craft site7-studio/sections/export <entryId> <handle> --out=<library>/sections
+php craft site7-studio/sections/export <entryTemplateId> <handle> --out=<library>/templates
 php craft site7-studio/sections/export-page <pageId> --out=<library>/sections
 php craft site7-studio/sections/install <library>/sections/<handle>
 ```

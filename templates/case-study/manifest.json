@@ -1,0 +1,22 @@
+{
+    "format": 1,
+    "handle": "case-study",
+    "type": "template",
+    "version": "1.0.0",
+    "title": "Case study",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elContentList",
+        "elEntryBanner",
+        "elEntryContent",
+        "elHeading"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [],
+    "source": {
+        "uid": "f427a0df-d1e7-4bdc-a5b4-687c92b63458",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

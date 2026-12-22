@@ -1,0 +1,22 @@
+{
+    "format": 1,
+    "handle": "service",
+    "type": "template",
+    "version": "1.0.0",
+    "title": "Service",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elContentList",
+        "elEntryBanner",
+        "elEntryContent",
+        "elHeading"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [],
+    "source": {
+        "uid": "a81b6d77-151f-41d3-97a5-e7f79ab5b809",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}
