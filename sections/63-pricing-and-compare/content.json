@@ -59,17 +59,17 @@
                                     "fields": {
                                         "selectPackage": [
                                             {
-                                                "section": "packages",
+                                                "section": "pricingPlans",
                                                 "slug": "free",
                                                 "title": "Essential"
                                             },
                                             {
-                                                "section": "packages",
+                                                "section": "pricingPlans",
                                                 "slug": "standard",
                                                 "title": "Growth"
                                             },
                                             {
-                                                "section": "packages",
+                                                "section": "pricingPlans",
                                                 "slug": "premium",
                                                 "title": "Partner"
                                             }

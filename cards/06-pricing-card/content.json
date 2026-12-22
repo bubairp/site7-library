@@ -2,7 +2,7 @@
     "format": 1,
     "title": "Pricing card",
     "fields": {
-        "previewSection": "packages"
+        "previewSection": "pricingPlans"
     },
     "rows": [
         {

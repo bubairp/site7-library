@@ -55,7 +55,7 @@
                                     "enabled": true,
                                     "fields": {
                                         "builderListSource": "section",
-                                        "builderListSection": "casestudies",
+                                        "builderListSection": "caseStudies",
                                         "builderListOrder": "newest",
                                         "listLimit": 12,
                                         "builderListPaging": "none",

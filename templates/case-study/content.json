@@ -2,7 +2,7 @@
     "format": 1,
     "title": "Case study",
     "fields": {
-        "templateFor": "casestudies"
+        "templateFor": "caseStudies"
     },
     "rows": [
         {
