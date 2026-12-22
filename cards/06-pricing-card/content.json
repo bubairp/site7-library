@@ -1,0 +1,119 @@
+{
+    "format": 1,
+    "title": "Pricing card",
+    "fields": {
+        "previewSection": "packages"
+    },
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "builderContainerStyle": {
+                    "desktop": {
+                        "background": "white",
+                        "radius": "card",
+                        "shadow": "md",
+                        "cardHover": "lift",
+                        "paddingTop": "md",
+                        "paddingRight": "md",
+                        "paddingBottom": "md",
+                        "paddingLeft": "md"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "title",
+                                        "heading": "Plan name",
+                                        "headingTags": "h3",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "align": "center"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "type": "elText",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "field",
+                                        "cardField": "monthlyPrice",
+                                        "editorFull": "<p>₹0</p>",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "align": "center",
+                                                "textSize": "2xl",
+                                                "color": "primary"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "type": "elText",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "field",
+                                        "cardField": "monthlyPriceLabel",
+                                        "editorFull": "<p>per month</p>",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "align": "center",
+                                                "txTone": "muted",
+                                                "textSize": "sm"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "type": "elText",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "text",
+                                        "editorFull": "<p>Who this plan is for.</p>",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "align": "center",
+                                                "txTone": "muted"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "type": "elButton",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "own",
+                                        "linkUrl": {
+                                            "label": "Choose plan",
+                                            "type": "url",
+                                            "value": "#"
+                                        },
+                                        "builderButtonStyle": "primary",
+                                        "builderButtonSize": "md",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "align": "center"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

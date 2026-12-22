@@ -1,0 +1,21 @@
+{
+    "format": 1,
+    "handle": "06-pricing-card",
+    "type": "card",
+    "version": "1.0.0",
+    "title": "Pricing card",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elButton",
+        "elHeading",
+        "elText"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [],
+    "source": {
+        "uid": "ac1f4e64-dfd9-4723-a4a2-ed1ecdee6867",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

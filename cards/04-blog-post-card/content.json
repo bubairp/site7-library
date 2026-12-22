@@ -1,0 +1,109 @@
+{
+    "format": 1,
+    "title": "Blog post card",
+    "fields": {
+        "previewSection": "blogs"
+    },
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "builderContainerStyle": {
+                    "desktop": {
+                        "background": "white",
+                        "radius": "card",
+                        "shadow": "md",
+                        "cardHover": "lift",
+                        "paddingTop": "md",
+                        "paddingRight": "md",
+                        "paddingBottom": "md",
+                        "paddingLeft": "md"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elImage",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "picture",
+                                        "aspectRatio": "sixteenNine",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "radius": "card"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "type": "elText",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "meta",
+                                        "editorFull": "<p>Date · Category</p>",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "txTone": "muted",
+                                                "textSize": "sm"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "title",
+                                        "heading": "Post title",
+                                        "headingTags": "h3"
+                                    }
+                                },
+                                {
+                                    "type": "elText",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "text",
+                                        "editorFull": "<p>A short summary of the post.</p>",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "txTone": "muted"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "type": "elButton",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "link",
+                                        "linkUrl": {
+                                            "label": "Read more",
+                                            "type": "url",
+                                            "value": "#"
+                                        },
+                                        "builderButtonStyle": "ghost",
+                                        "builderButtonSize": "sm",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "buttonIcon": "after",
+                                                "buttonIconMove": "nudge"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

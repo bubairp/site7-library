@@ -1,0 +1,90 @@
+{
+    "format": 1,
+    "title": "Testimonial card",
+    "fields": {
+        "previewSection": "testimonials"
+    },
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "builderContainerStyle": {
+                    "desktop": {
+                        "background": "white",
+                        "radius": "card",
+                        "shadow": "md",
+                        "paddingTop": "md",
+                        "paddingRight": "md",
+                        "paddingBottom": "md",
+                        "paddingLeft": "md"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elText",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "text",
+                                        "editorFull": "<p>What the customer said.</p>",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "textSize": "lg"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "type": "elImage",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "picture",
+                                        "aspectRatio": "square",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "radius": "full",
+                                                "width": "quarter",
+                                                "spaceTop": "lg"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "title",
+                                        "heading": "Customer name",
+                                        "headingTags": "h4"
+                                    }
+                                },
+                                {
+                                    "type": "elText",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "role",
+                                        "editorFull": "<p>Role, Company</p>",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "txTone": "muted",
+                                                "textSize": "sm"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

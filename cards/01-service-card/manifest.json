@@ -1,0 +1,22 @@
+{
+    "format": 1,
+    "handle": "01-service-card",
+    "type": "card",
+    "version": "1.0.0",
+    "title": "Service card",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elButton",
+        "elHeading",
+        "elImage",
+        "elText"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [],
+    "source": {
+        "uid": "1ee1b146-4dd7-494e-a5c5-e1dd6a050f31",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

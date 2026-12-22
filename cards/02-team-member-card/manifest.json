@@ -1,0 +1,21 @@
+{
+    "format": 1,
+    "handle": "02-team-member-card",
+    "type": "card",
+    "version": "1.0.0",
+    "title": "Team member card",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elHeading",
+        "elImage",
+        "elText"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [],
+    "source": {
+        "uid": "393e32a4-ab45-468b-984d-8d7a62986cfa",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

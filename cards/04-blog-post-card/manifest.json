@@ -1,0 +1,22 @@
+{
+    "format": 1,
+    "handle": "04-blog-post-card",
+    "type": "card",
+    "version": "1.0.0",
+    "title": "Blog post card",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elButton",
+        "elHeading",
+        "elImage",
+        "elText"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [],
+    "source": {
+        "uid": "905f498d-0190-4187-be38-b3b6e3f5dc9f",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

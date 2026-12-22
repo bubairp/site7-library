@@ -1,0 +1,89 @@
+{
+    "format": 1,
+    "title": "Service card",
+    "fields": {
+        "previewSection": "services"
+    },
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "builderContainerStyle": {
+                    "desktop": {
+                        "background": "white",
+                        "radius": "card",
+                        "shadow": "md",
+                        "cardHover": "lift",
+                        "paddingTop": "md",
+                        "paddingRight": "md",
+                        "paddingBottom": "md",
+                        "paddingLeft": "md"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elImage",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "picture",
+                                        "aspectRatio": "fourThree",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "radius": "card"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "title",
+                                        "heading": "Service name",
+                                        "headingTags": "h3"
+                                    }
+                                },
+                                {
+                                    "type": "elText",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "text",
+                                        "editorFull": "<p>A short text about this service.</p>",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "txTone": "muted"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "type": "elButton",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "link",
+                                        "linkUrl": {
+                                            "label": "Learn more",
+                                            "type": "url",
+                                            "value": "#"
+                                        },
+                                        "builderButtonStyle": "outline",
+                                        "builderButtonSize": "sm"
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

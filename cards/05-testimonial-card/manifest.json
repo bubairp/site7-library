@@ -1,0 +1,21 @@
+{
+    "format": 1,
+    "handle": "05-testimonial-card",
+    "type": "card",
+    "version": "1.0.0",
+    "title": "Testimonial card",
+    "description": "",
+    "category": "",
+    "elements": [
+        "elHeading",
+        "elImage",
+        "elText"
+    ],
+    "requires": [],
+    "images": [],
+    "leftOut": [],
+    "source": {
+        "uid": "8126918e-bb3e-4836-9da4-3f2bf4a7182b",
+        "site": "https://site7-engine.ddev.site/"
+    }
+}

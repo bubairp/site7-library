@@ -1,0 +1,99 @@
+{
+    "format": 1,
+    "title": "Team member card",
+    "fields": {
+        "previewSection": "teamMembers"
+    },
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "builderContainerStyle": {
+                    "desktop": {
+                        "background": "white",
+                        "radius": "card",
+                        "shadow": "md",
+                        "cardHover": "lift",
+                        "paddingTop": "md",
+                        "paddingRight": "md",
+                        "paddingBottom": "md",
+                        "paddingLeft": "md"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elImage",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "picture",
+                                        "aspectRatio": "square",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "radius": "full",
+                                                "width": "third",
+                                                "align": "center"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "title",
+                                        "heading": "Full name",
+                                        "headingTags": "h3",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "align": "center"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "type": "elText",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "role",
+                                        "editorFull": "<p>Role</p>",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "align": "center",
+                                                "color": "primary",
+                                                "textSize": "sm"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "type": "elText",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "text",
+                                        "editorFull": "<p>A short bio.</p>",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "align": "center",
+                                                "txTone": "muted",
+                                                "textSize": "sm"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

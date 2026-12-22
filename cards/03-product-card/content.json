@@ -1,0 +1,106 @@
+{
+    "format": 1,
+    "title": "Product card",
+    "fields": {
+        "previewSection": "products"
+    },
+    "rows": [
+        {
+            "type": "builderContainer",
+            "enabled": true,
+            "fields": {
+                "builderContainerStyle": {
+                    "desktop": {
+                        "background": "white",
+                        "radius": "card",
+                        "shadow": "md",
+                        "cardHover": "lift",
+                        "paddingTop": "md",
+                        "paddingRight": "md",
+                        "paddingBottom": "md",
+                        "paddingLeft": "md"
+                    }
+                }
+            },
+            "children": {
+                "builderColumns": [
+                    {
+                        "type": "builderColumn",
+                        "enabled": true,
+                        "fields": [],
+                        "children": {
+                            "builderElements": [
+                                {
+                                    "type": "elImage",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "picture",
+                                        "aspectRatio": "square",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "radius": "card"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "type": "elBadge",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "category",
+                                        "label": "Category",
+                                        "builderBadgeStyle": "neutral",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "bdgStyle": "soft",
+                                                "bdgShape": "pill",
+                                                "bdgSize": "sm"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "type": "elHeading",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "title",
+                                        "heading": "Product name",
+                                        "headingTags": "h3"
+                                    }
+                                },
+                                {
+                                    "type": "elText",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "price",
+                                        "editorFull": "<p>₹0</p>",
+                                        "builderStyle": {
+                                            "desktop": {
+                                                "textSize": "lg",
+                                                "color": "primary"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "type": "elButton",
+                                    "enabled": true,
+                                    "fields": {
+                                        "cardFill": "link",
+                                        "linkUrl": {
+                                            "label": "View",
+                                            "type": "url",
+                                            "value": "#"
+                                        },
+                                        "builderButtonStyle": "primary",
+                                        "builderButtonSize": "sm"
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}
