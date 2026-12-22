@@ -1,0 +1,18 @@
+{
+    "format": 1,
+    "type": "feature",
+    "handle": "shop",
+    "version": "1.0.0",
+    "title": "Shop",
+    "description": "Products and books with categories, prices, sales and customer reviews, a shop page and a page for each product.",
+    "sections": [
+        { "handle": "products", "heading": "Content" },
+        { "handle": "productCategories", "heading": "Categories" },
+        { "handle": "productReviews", "heading": "Reviews" }
+    ],
+    "uses": ["people"],
+    "listPage": { "slug": "products", "title": "Shop" },
+    "menu": { "label": "Shop", "url": "products" },
+    "entryTemplates": ["product"],
+    "elements": []
+}

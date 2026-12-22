@@ -1,0 +1,18 @@
+{
+    "format": 1,
+    "type": "feature",
+    "handle": "blog",
+    "version": "1.0.0",
+    "title": "Blog",
+    "description": "Articles with categories and reader reviews, a blog list page and a page for each post.",
+    "sections": [
+        { "handle": "blogs", "heading": "Content" },
+        { "handle": "blogCategories", "heading": "Categories" },
+        { "handle": "blogReviews", "heading": "Reviews" }
+    ],
+    "uses": ["people"],
+    "listPage": { "slug": "blogs", "title": "Journal" },
+    "menu": { "label": "Blog", "url": "blogs" },
+    "entryTemplates": ["blog-post"],
+    "elements": []
+}

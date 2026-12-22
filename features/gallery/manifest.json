@@ -1,0 +1,17 @@
+{
+    "format": 1,
+    "type": "feature",
+    "handle": "gallery",
+    "version": "1.0.0",
+    "title": "Gallery",
+    "description": "Photo albums with categories, a gallery page and a page for each album.",
+    "sections": [
+        { "handle": "gallery", "heading": "Content" },
+        { "handle": "galleryCategories", "heading": "Categories" }
+    ],
+    "uses": [],
+    "listPage": { "slug": "gallery", "title": "Gallery" },
+    "menu": { "label": "Gallery", "url": "gallery" },
+    "entryTemplates": [],
+    "elements": []
+}

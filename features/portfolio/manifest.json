@@ -1,0 +1,17 @@
+{
+    "format": 1,
+    "type": "feature",
+    "handle": "portfolio",
+    "version": "1.0.0",
+    "title": "Portfolio",
+    "description": "Pieces of work with categories, a portfolio list page and a page for each item.",
+    "sections": [
+        { "handle": "portfolios", "heading": "Content" },
+        { "handle": "portfolioCategories", "heading": "Categories" }
+    ],
+    "uses": [],
+    "listPage": { "slug": "portfolios", "title": "Work" },
+    "menu": { "label": "Portfolio", "url": "portfolios" },
+    "entryTemplates": ["portfolio-item"],
+    "elements": []
+}

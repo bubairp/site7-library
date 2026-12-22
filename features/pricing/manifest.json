@@ -1,0 +1,18 @@
+{
+    "format": 1,
+    "type": "feature",
+    "handle": "pricing",
+    "version": "1.0.0",
+    "title": "Pricing",
+    "description": "Pricing plans with their features in groups, for pricing tables on any page.",
+    "sections": [
+        { "handle": "pricingPlans", "heading": "Pricing" },
+        { "handle": "pricingFeatures", "heading": "Pricing" },
+        { "handle": "pricingFeatureGroups", "heading": "Pricing" }
+    ],
+    "uses": [],
+    "listPage": null,
+    "menu": null,
+    "entryTemplates": [],
+    "elements": []
+}

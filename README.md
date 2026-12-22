@@ -8,6 +8,7 @@ The plan is in Site7 Engine `docs/28_LIBRARY_ELEMENTS_ADMIN_PLAN.md`.
 - `sections/<handle>/`: a section. It installs as a Saved Section.
 - `cards/<handle>/`: a Custom Card. It installs as a Custom Card entry.
 - `templates/<handle>/`: an Entry template (the layout of one kind of entry: blog post, product...). It installs as an Entry template, switched off until someone checks it and switches it on.
+- `features/<handle>/`: a site feature (Blog, Shop, People...): the sections it adds, their list page, menu link and Entry templates. A site installs or removes it from Site7 Studio > Library > Features (Site7 Studio docs/65).
 
 Each package folder holds:
 

@@ -1,0 +1,16 @@
+{
+    "format": 1,
+    "type": "feature",
+    "handle": "case-studies",
+    "version": "1.0.0",
+    "title": "Case Studies",
+    "description": "Client projects told as stories: the challenge, the work and the results, with a list page.",
+    "sections": [
+        { "handle": "caseStudies", "heading": "Content" }
+    ],
+    "uses": ["people"],
+    "listPage": { "slug": "case-studies", "title": "Case studies" },
+    "menu": { "label": "Case Studies", "url": "case-studies" },
+    "entryTemplates": ["case-study"],
+    "elements": []
+}
