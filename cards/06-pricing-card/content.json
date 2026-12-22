@@ -48,8 +48,7 @@
                                     "type": "elText",
                                     "enabled": true,
                                     "fields": {
-                                        "cardFill": "field",
-                                        "cardField": "monthlyPrice",
+                                        "cardFill": "price",
                                         "editorFull": "<p>₹0</p>",
                                         "builderStyle": {
                                             "desktop": {
