@@ -6,11 +6,25 @@
     "title": "Case Studies",
     "description": "Client projects told as stories: the challenge, the work and the results, with a list page.",
     "sections": [
-        { "handle": "caseStudies", "heading": "Content" }
+        {
+            "handle": "caseStudies",
+            "heading": "Content"
+        }
     ],
-    "uses": ["people"],
-    "listPage": { "slug": "case-studies", "title": "Case studies" },
-    "menu": { "label": "Case Studies", "url": "case-studies" },
-    "entryTemplates": ["case-study"],
-    "elements": []
+    "uses": [
+        "people"
+    ],
+    "listPage": {
+        "slug": "case-studies",
+        "title": "Case studies"
+    },
+    "menu": {
+        "label": "Case Studies",
+        "url": "case-studies"
+    },
+    "entryTemplates": [
+        "case-study"
+    ],
+    "elements": [],
+    "fingerprint": "ca6f065b4f3930b3f9c735837aff6254"
 }

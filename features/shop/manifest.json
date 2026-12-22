@@ -6,13 +6,33 @@
     "title": "Shop",
     "description": "Products and books with categories, prices, sales and customer reviews, a shop page and a page for each product.",
     "sections": [
-        { "handle": "products", "heading": "Content" },
-        { "handle": "productCategories", "heading": "Categories" },
-        { "handle": "productReviews", "heading": "Reviews" }
+        {
+            "handle": "products",
+            "heading": "Content"
+        },
+        {
+            "handle": "productCategories",
+            "heading": "Categories"
+        },
+        {
+            "handle": "productReviews",
+            "heading": "Reviews"
+        }
     ],
-    "uses": ["people"],
-    "listPage": { "slug": "products", "title": "Shop" },
-    "menu": { "label": "Shop", "url": "products" },
-    "entryTemplates": ["product"],
-    "elements": []
+    "uses": [
+        "people"
+    ],
+    "listPage": {
+        "slug": "products",
+        "title": "Shop"
+    },
+    "menu": {
+        "label": "Shop",
+        "url": "products"
+    },
+    "entryTemplates": [
+        "product"
+    ],
+    "elements": [],
+    "fingerprint": "d8f68b3a4c9ee86b12ec7589e82b4941"
 }

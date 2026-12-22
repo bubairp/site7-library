@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="40" viewBox="0 0 250 40" role="img" aria-label="Saffron Kitchen">
+  <g fill="#2a2b2f">
+    <circle cx="18" cy="20" r="14" fill="none" stroke="#b05a36" stroke-width="3"></circle>
+    <circle cx="18" cy="20" r="5" fill="#b05a36"></circle>
+    <text x="46" y="27" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="400" letter-spacing="0.2">Saffron Kitchen</text>
+  </g>
+</svg>

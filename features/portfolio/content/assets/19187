@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="212" height="40" viewBox="0 0 212 40" role="img" aria-label="Lumen Coffee">
+  <g fill="#2a2b2f">
+    <ellipse cx="18" cy="20" rx="10" ry="14"></ellipse>
+    <path d="M18 7c-4 6 4 20 0 26" fill="none" stroke="#fef9ef" stroke-width="2.5"></path>
+    <text x="46" y="27" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="600" letter-spacing="0.2">Lumen Coffee</text>
+  </g>
+</svg>

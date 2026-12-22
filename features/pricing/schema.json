@@ -1,0 +1,1005 @@
+{
+    "formatVersion": 1,
+    "sourceSites": [
+        "7cffd3cf-93a1-487d-85d3-87c804278253"
+    ],
+    "sourceSiteGroups": [
+        "260eab4d-fdc6-4957-a57e-b65631bc68ea"
+    ],
+    "pageBuilderField": null,
+    "pageBuilderEntryTypes": [],
+    "items": [
+        {
+            "path": "entryTypes.31f6b348-6d3a-4a34-96fe-03a44e76d6b4",
+            "handle": "pricingFeature",
+            "config": {
+                "allowLineBreaksInTitles": false,
+                "color": "cyan",
+                "description": null,
+                "fieldLayouts": {
+                    "cfef4476-9dcf-4f1e-b1db-45ab91cc5514": {
+                        "cardThumbAlignment": "end",
+                        "tabs": [
+                            {
+                                "elementCondition": null,
+                                "elements": [
+                                    {
+                                        "autocapitalize": true,
+                                        "autocomplete": false,
+                                        "autocorrect": true,
+                                        "class": null,
+                                        "dateAdded": "2025-05-28T07:46:26+00:00",
+                                        "disabled": false,
+                                        "elementCondition": null,
+                                        "id": null,
+                                        "inputType": null,
+                                        "instructions": null,
+                                        "label": null,
+                                        "max": null,
+                                        "min": null,
+                                        "name": null,
+                                        "orientation": null,
+                                        "placeholder": null,
+                                        "readonly": false,
+                                        "required": true,
+                                        "size": null,
+                                        "step": null,
+                                        "tip": null,
+                                        "title": null,
+                                        "type": "craft\\fieldlayoutelements\\entries\\EntryTitleField",
+                                        "uid": "2993d3f3-39b1-4382-a06b-a61ebd58713b",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 100
+                                    },
+                                    {
+                                        "dateAdded": "2025-05-28T10:59:55+00:00",
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "72d2486a-cdf4-4c64-a014-3d58da8f5f89",
+                                        "handle": null,
+                                        "instructions": null,
+                                        "label": "Description",
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "6665d40c-b596-47b5-b5d5-b5fd41eac334",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 100
+                                    }
+                                ],
+                                "name": "Content",
+                                "uid": "92b96423-b82d-4806-be4a-4fb441426d78",
+                                "userCondition": null
+                            }
+                        ],
+                        "thumbFieldKey": null
+                    }
+                },
+                "handle": "pricingFeature",
+                "hasTitleField": true,
+                "icon": "suitcase",
+                "name": "Pricing Feature",
+                "showSlugField": true,
+                "showStatusField": true,
+                "slugTranslationKeyFormat": null,
+                "slugTranslationMethod": "site",
+                "titleFormat": null,
+                "titleTranslationKeyFormat": null,
+                "titleTranslationMethod": "site",
+                "uiLabelFormat": "{title}"
+            }
+        },
+        {
+            "path": "sections.0dce24f0-8746-4e14-95d0-6b0566dda3bf",
+            "handle": "pricingFeatures",
+            "config": {
+                "defaultPlacement": "end",
+                "enableVersioning": true,
+                "entryTypes": [
+                    {
+                        "uid": "31f6b348-6d3a-4a34-96fe-03a44e76d6b4"
+                    }
+                ],
+                "handle": "pricingFeatures",
+                "maxAuthors": 1,
+                "minAuthors": 1,
+                "name": "Pricing Features",
+                "previewTargets": [
+                    {
+                        "label": "Primary entry page",
+                        "refresh": "1",
+                        "urlFormat": "{url}"
+                    }
+                ],
+                "propagationMethod": "all",
+                "siteSettings": {
+                    "7cffd3cf-93a1-487d-85d3-87c804278253": {
+                        "enabledByDefault": true,
+                        "hasUrls": false,
+                        "template": null,
+                        "uriFormat": null
+                    }
+                },
+                "structure": {
+                    "maxLevels": 1,
+                    "uid": "871f7bc2-4442-4a49-930d-8f89e42df8ff"
+                },
+                "type": "structure"
+            }
+        },
+        {
+            "path": "entryTypes.20b60dff-9b0d-473e-b264-c2e6e4a401b8",
+            "handle": "pricingPlanService",
+            "config": {
+                "allowLineBreaksInTitles": false,
+                "color": "red",
+                "description": null,
+                "fieldLayouts": {
+                    "e7e9f608-a9b9-4e46-9b0f-26f83776f850": {
+                        "cardThumbAlignment": "end",
+                        "tabs": [
+                            {
+                                "elementCondition": null,
+                                "elements": [
+                                    {
+                                        "autocapitalize": true,
+                                        "autocomplete": false,
+                                        "autocorrect": true,
+                                        "class": null,
+                                        "dateAdded": "2025-05-30T07:49:48+00:00",
+                                        "disabled": false,
+                                        "elementCondition": null,
+                                        "id": null,
+                                        "inputType": null,
+                                        "instructions": null,
+                                        "label": null,
+                                        "max": null,
+                                        "min": null,
+                                        "name": null,
+                                        "orientation": null,
+                                        "placeholder": null,
+                                        "readonly": false,
+                                        "required": true,
+                                        "size": null,
+                                        "step": null,
+                                        "tip": null,
+                                        "title": null,
+                                        "type": "craft\\fieldlayoutelements\\entries\\EntryTitleField",
+                                        "uid": "fbd077f2-6a1f-4ea8-a0e3-4fc035528d96",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 100
+                                    }
+                                ],
+                                "name": "Content",
+                                "uid": "3a8d1f30-6516-423c-bcb2-5048c118cb36",
+                                "userCondition": null
+                            }
+                        ],
+                        "thumbFieldKey": null
+                    }
+                },
+                "handle": "pricingPlanService",
+                "hasTitleField": true,
+                "icon": "cube",
+                "name": "Pricing Plan (Service)",
+                "showSlugField": true,
+                "showStatusField": true,
+                "slugTranslationKeyFormat": null,
+                "slugTranslationMethod": "site",
+                "titleFormat": null,
+                "titleTranslationKeyFormat": null,
+                "titleTranslationMethod": "site",
+                "uiLabelFormat": "{title}"
+            }
+        },
+        {
+            "path": "fields.c6cc8d16-0f5c-486d-9f86-82ba58669077",
+            "handle": "selectFeature",
+            "config": {
+                "columnSuffix": null,
+                "handle": "selectFeature",
+                "instructions": null,
+                "name": "Select Feature",
+                "searchable": false,
+                "settings": {
+                    "allowSelfRelations": false,
+                    "branchLimit": null,
+                    "defaultPlacement": "end",
+                    "maintainHierarchy": false,
+                    "maxRelations": 1,
+                    "minRelations": 1,
+                    "selectionLabel": null,
+                    "showSearchInput": true,
+                    "showSiteMenu": true,
+                    "showUnpermittedEntries": true,
+                    "showUnpermittedSections": true,
+                    "sources": [
+                        "section:0dce24f0-8746-4e14-95d0-6b0566dda3bf"
+                    ],
+                    "targetSiteId": null,
+                    "validateRelatedElements": false,
+                    "viewMode": "list"
+                },
+                "translationKeyFormat": null,
+                "translationMethod": "none",
+                "type": "craft\\fields\\Entries"
+            }
+        },
+        {
+            "path": "entryTypes.6c71b602-5171-4c36-ac04-9e0a1c29421d",
+            "handle": "pricingFeatureGroup",
+            "config": {
+                "allowLineBreaksInTitles": false,
+                "color": "lime",
+                "description": null,
+                "fieldLayouts": {
+                    "111ba805-ef26-4b9c-b301-f3ec3a0a3bbe": {
+                        "cardThumbAlignment": "end",
+                        "tabs": [
+                            {
+                                "elementCondition": null,
+                                "elements": [
+                                    {
+                                        "autocapitalize": true,
+                                        "autocomplete": false,
+                                        "autocorrect": true,
+                                        "class": null,
+                                        "dateAdded": "2025-05-28T10:50:33+00:00",
+                                        "disabled": false,
+                                        "elementCondition": null,
+                                        "id": null,
+                                        "inputType": null,
+                                        "instructions": null,
+                                        "label": null,
+                                        "max": null,
+                                        "min": null,
+                                        "name": null,
+                                        "orientation": null,
+                                        "placeholder": null,
+                                        "readonly": false,
+                                        "required": true,
+                                        "size": null,
+                                        "step": null,
+                                        "tip": null,
+                                        "title": null,
+                                        "type": "craft\\fieldlayoutelements\\entries\\EntryTitleField",
+                                        "uid": "14cdf390-c4be-4cf6-875e-9caa4510613a",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 100
+                                    }
+                                ],
+                                "name": "Content",
+                                "uid": "dd089210-8219-476d-b3b2-c5b644b88fc3",
+                                "userCondition": null
+                            }
+                        ],
+                        "thumbFieldKey": null
+                    }
+                },
+                "handle": "pricingFeatureGroup",
+                "hasTitleField": true,
+                "icon": "layer-group",
+                "name": "Pricing Feature Group",
+                "showSlugField": true,
+                "showStatusField": true,
+                "slugTranslationKeyFormat": null,
+                "slugTranslationMethod": "site",
+                "titleFormat": null,
+                "titleTranslationKeyFormat": null,
+                "titleTranslationMethod": "site",
+                "uiLabelFormat": "{title}"
+            }
+        },
+        {
+            "path": "sections.86eeea88-f2d7-475a-b69f-fce7832a6f69",
+            "handle": "pricingFeatureGroups",
+            "config": {
+                "defaultPlacement": "end",
+                "enableVersioning": true,
+                "entryTypes": [
+                    {
+                        "uid": "6c71b602-5171-4c36-ac04-9e0a1c29421d"
+                    }
+                ],
+                "handle": "pricingFeatureGroups",
+                "maxAuthors": 1,
+                "minAuthors": 1,
+                "name": "Pricing Feature Groups",
+                "previewTargets": [
+                    {
+                        "label": "Primary entry page",
+                        "refresh": "1",
+                        "urlFormat": "{url}"
+                    }
+                ],
+                "propagationMethod": "all",
+                "siteSettings": {
+                    "7cffd3cf-93a1-487d-85d3-87c804278253": {
+                        "enabledByDefault": true,
+                        "hasUrls": false,
+                        "template": null,
+                        "uriFormat": null
+                    }
+                },
+                "structure": {
+                    "maxLevels": null,
+                    "uid": "b4376058-50cd-42b1-8fe6-b78178c94fc4"
+                },
+                "type": "structure"
+            }
+        },
+        {
+            "path": "fields.c7c45680-8043-4bf8-8ad5-265af0152ee8",
+            "handle": "selectFeatureGroup",
+            "config": {
+                "columnSuffix": null,
+                "handle": "selectFeatureGroup",
+                "instructions": null,
+                "name": "Select Feature Group",
+                "searchable": false,
+                "settings": {
+                    "allowSelfRelations": false,
+                    "branchLimit": null,
+                    "defaultPlacement": "end",
+                    "maintainHierarchy": false,
+                    "maxRelations": 1,
+                    "minRelations": null,
+                    "selectionLabel": null,
+                    "showSearchInput": true,
+                    "showSiteMenu": true,
+                    "showUnpermittedEntries": true,
+                    "showUnpermittedSections": true,
+                    "sources": [
+                        "section:86eeea88-f2d7-475a-b69f-fce7832a6f69"
+                    ],
+                    "targetSiteId": null,
+                    "validateRelatedElements": false,
+                    "viewMode": "list"
+                },
+                "translationKeyFormat": null,
+                "translationMethod": "none",
+                "type": "craft\\fields\\Entries"
+            }
+        },
+        {
+            "path": "fields.58121fac-a08a-4878-81ef-b08c6a8d6fad",
+            "handle": "selectValueType",
+            "config": {
+                "columnSuffix": null,
+                "handle": "selectValueType",
+                "instructions": null,
+                "name": "Select Value Type",
+                "searchable": false,
+                "settings": {
+                    "customOptions": false,
+                    "options": [
+                        {
+                            "__assoc__": [
+                                [
+                                    "label",
+                                    "Text"
+                                ],
+                                [
+                                    "value",
+                                    "text"
+                                ],
+                                [
+                                    "default",
+                                    "1"
+                                ]
+                            ]
+                        },
+                        {
+                            "__assoc__": [
+                                [
+                                    "label",
+                                    "Numeric "
+                                ],
+                                [
+                                    "value",
+                                    "numeric"
+                                ],
+                                [
+                                    "default",
+                                    ""
+                                ]
+                            ]
+                        },
+                        {
+                            "__assoc__": [
+                                [
+                                    "label",
+                                    "Boolean "
+                                ],
+                                [
+                                    "value",
+                                    "boolean"
+                                ],
+                                [
+                                    "default",
+                                    ""
+                                ]
+                            ]
+                        }
+                    ]
+                },
+                "translationKeyFormat": null,
+                "translationMethod": "none",
+                "type": "craft\\fields\\Dropdown"
+            }
+        },
+        {
+            "path": "entryTypes.aeedb257-9119-4467-9179-1ef9510ef5a3",
+            "handle": "packageFeaturesItem",
+            "config": {
+                "allowLineBreaksInTitles": false,
+                "color": "orange",
+                "description": null,
+                "fieldLayouts": {
+                    "0d128b8c-7bc1-42cc-be7c-4c36565172c1": {
+                        "cardThumbAlignment": "end",
+                        "tabs": [
+                            {
+                                "elementCondition": null,
+                                "elements": [
+                                    {
+                                        "autocapitalize": true,
+                                        "autocomplete": false,
+                                        "autocorrect": true,
+                                        "class": null,
+                                        "dateAdded": "2025-05-28T11:28:26+00:00",
+                                        "disabled": false,
+                                        "elementCondition": null,
+                                        "id": null,
+                                        "inputType": null,
+                                        "instructions": null,
+                                        "label": null,
+                                        "max": null,
+                                        "min": null,
+                                        "name": null,
+                                        "orientation": null,
+                                        "placeholder": null,
+                                        "readonly": false,
+                                        "required": true,
+                                        "size": null,
+                                        "step": null,
+                                        "tip": null,
+                                        "title": null,
+                                        "type": "craft\\fieldlayoutelements\\entries\\EntryTitleField",
+                                        "uid": "de100cf8-97ff-436a-ab37-9cc01bd0f8f8",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 100
+                                    },
+                                    {
+                                        "dateAdded": "2025-05-30T07:58:08+00:00",
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "c6cc8d16-0f5c-486d-9f86-82ba58669077",
+                                        "handle": null,
+                                        "instructions": null,
+                                        "label": "Select Feature Name",
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "69b7ceb3-8646-4fe6-b088-0a73ee9eac01",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 50
+                                    },
+                                    {
+                                        "dateAdded": "2025-05-30T10:13:46+00:00",
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "c7c45680-8043-4bf8-8ad5-265af0152ee8",
+                                        "handle": null,
+                                        "instructions": null,
+                                        "label": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "b384f37f-1b4a-450e-8423-f4eb7b1cbdfb",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 50
+                                    },
+                                    {
+                                        "dateAdded": "2025-05-30T10:17:20+00:00",
+                                        "elementCondition": null,
+                                        "type": "craft\\fieldlayoutelements\\HorizontalRule",
+                                        "uid": "da44c489-97dd-44ca-b2d7-5f8aaef39690",
+                                        "userCondition": null
+                                    },
+                                    {
+                                        "dateAdded": "2025-05-30T05:44:47+00:00",
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "58121fac-a08a-4878-81ef-b08c6a8d6fad",
+                                        "handle": null,
+                                        "instructions": null,
+                                        "label": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "c90c038c-dfca-447b-8704-6be549ae9696",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 50
+                                    },
+                                    {
+                                        "dateAdded": "2025-05-28T11:32:35+00:00",
+                                        "editCondition": null,
+                                        "elementCondition": {
+                                            "class": "craft\\elements\\conditions\\entries\\EntryCondition",
+                                            "conditionRules": [
+                                                {
+                                                    "class": "craft\\fields\\conditions\\OptionsFieldConditionRule",
+                                                    "fieldUid": "58121fac-a08a-4878-81ef-b08c6a8d6fad",
+                                                    "layoutElementUid": "c90c038c-dfca-447b-8704-6be549ae9696",
+                                                    "operator": "in",
+                                                    "uid": "ff4570a8-57bc-4655-b3ff-c6b3f3161ef3",
+                                                    "values": [
+                                                        "text"
+                                                    ]
+                                                }
+                                            ],
+                                            "elementType": "craft\\elements\\Entry",
+                                            "fieldContext": "global"
+                                        },
+                                        "elementEditCondition": null,
+                                        "fieldUid": "76d00c6d-1cfa-4977-8322-0bfa2e297408",
+                                        "handle": null,
+                                        "instructions": null,
+                                        "label": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "437078e6-572e-46b3-acd2-21fd94ec1be9",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 50
+                                    },
+                                    {
+                                        "dateAdded": "2025-05-30T05:36:14+00:00",
+                                        "editCondition": null,
+                                        "elementCondition": {
+                                            "class": "craft\\elements\\conditions\\entries\\EntryCondition",
+                                            "conditionRules": [
+                                                {
+                                                    "class": "craft\\fields\\conditions\\OptionsFieldConditionRule",
+                                                    "fieldUid": "58121fac-a08a-4878-81ef-b08c6a8d6fad",
+                                                    "layoutElementUid": "c90c038c-dfca-447b-8704-6be549ae9696",
+                                                    "operator": "in",
+                                                    "uid": "32e39304-108a-453c-9412-971486ad30c2",
+                                                    "values": [
+                                                        "numeric"
+                                                    ]
+                                                }
+                                            ],
+                                            "elementType": "craft\\elements\\Entry",
+                                            "fieldContext": "global"
+                                        },
+                                        "elementEditCondition": null,
+                                        "fieldUid": "6d884fdd-3cb4-442f-bfb1-c92245f1089e",
+                                        "handle": null,
+                                        "instructions": null,
+                                        "label": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "17189c60-427a-4669-9036-cdd01a59d1fb",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 50
+                                    },
+                                    {
+                                        "dateAdded": "2025-05-29T12:41:12+00:00",
+                                        "editCondition": null,
+                                        "elementCondition": {
+                                            "class": "craft\\elements\\conditions\\entries\\EntryCondition",
+                                            "conditionRules": [
+                                                {
+                                                    "class": "craft\\fields\\conditions\\OptionsFieldConditionRule",
+                                                    "fieldUid": "58121fac-a08a-4878-81ef-b08c6a8d6fad",
+                                                    "layoutElementUid": "c90c038c-dfca-447b-8704-6be549ae9696",
+                                                    "operator": "in",
+                                                    "uid": "fe987e28-979b-48af-93e8-ccf8ba6f6a5a",
+                                                    "values": [
+                                                        "boolean"
+                                                    ]
+                                                }
+                                            ],
+                                            "elementType": "craft\\elements\\Entry",
+                                            "fieldContext": "global"
+                                        },
+                                        "elementEditCondition": null,
+                                        "fieldUid": "2f1a4a0f-a931-42c0-93ff-81370cbf18c1",
+                                        "handle": "switchOffBoolean",
+                                        "instructions": null,
+                                        "label": "Boolean",
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "33383c20-1695-4384-84bd-56330eb494f3",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 50
+                                    }
+                                ],
+                                "name": "Content",
+                                "uid": "fcf7eb84-a9f8-4b63-a143-595008d25cba",
+                                "userCondition": null
+                            }
+                        ],
+                        "thumbFieldKey": null
+                    }
+                },
+                "handle": "packageFeaturesItem",
+                "hasTitleField": false,
+                "icon": "table-list",
+                "name": "Package Features Item",
+                "showSlugField": true,
+                "showStatusField": true,
+                "slugTranslationKeyFormat": null,
+                "slugTranslationMethod": "site",
+                "titleFormat": "{title}",
+                "titleTranslationKeyFormat": null,
+                "titleTranslationMethod": "site",
+                "uiLabelFormat": "{title}"
+            }
+        },
+        {
+            "path": "fields.7510ad38-bcf1-453f-a963-297e9d70772a",
+            "handle": "packageFeaturesEntry",
+            "config": {
+                "columnSuffix": null,
+                "handle": "packageFeaturesEntry",
+                "instructions": null,
+                "name": "Package Features Entry",
+                "searchable": false,
+                "settings": {
+                    "createButtonLabel": null,
+                    "defaultIndexViewMode": "cards",
+                    "enableVersioning": false,
+                    "entryTypes": [
+                        {
+                            "__assoc__": [
+                                [
+                                    "uid",
+                                    "aeedb257-9119-4467-9179-1ef9510ef5a3"
+                                ]
+                            ]
+                        }
+                    ],
+                    "includeTableView": false,
+                    "maxEntries": null,
+                    "minEntries": null,
+                    "pageSize": null,
+                    "propagationKeyFormat": null,
+                    "propagationMethod": "all",
+                    "showCardsInGrid": false,
+                    "viewMode": "blocks"
+                },
+                "translationKeyFormat": null,
+                "translationMethod": "site",
+                "type": "craft\\fields\\Matrix"
+            }
+        },
+        {
+            "path": "entryTypes.d1dbedac-e615-4cf4-8357-91ea81703c07",
+            "handle": "pricingPlan",
+            "config": {
+                "allowLineBreaksInTitles": false,
+                "color": "teal",
+                "description": null,
+                "fieldLayouts": {
+                    "c61598f5-22b6-4f19-9088-c13c49012bc0": {
+                        "cardThumbAlignment": "end",
+                        "tabs": [
+                            {
+                                "elementCondition": null,
+                                "elements": [
+                                    {
+                                        "autocapitalize": true,
+                                        "autocomplete": false,
+                                        "autocorrect": true,
+                                        "class": null,
+                                        "dateAdded": "2025-05-28T07:48:58+00:00",
+                                        "disabled": false,
+                                        "elementCondition": null,
+                                        "id": null,
+                                        "inputType": null,
+                                        "instructions": null,
+                                        "label": null,
+                                        "max": null,
+                                        "min": null,
+                                        "name": null,
+                                        "orientation": null,
+                                        "placeholder": null,
+                                        "readonly": false,
+                                        "required": true,
+                                        "size": null,
+                                        "step": null,
+                                        "tip": null,
+                                        "title": null,
+                                        "type": "craft\\fieldlayoutelements\\entries\\EntryTitleField",
+                                        "uid": "52f8c9f1-b089-44e2-b4f7-b4a6281cff12",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 75
+                                    },
+                                    {
+                                        "dateAdded": "2025-06-02T06:45:59+00:00",
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "2f1a4a0f-a931-42c0-93ff-81370cbf18c1",
+                                        "handle": null,
+                                        "instructions": null,
+                                        "label": "Recommended",
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "3a24b674-fdc0-4c4f-a404-84a35df5448e",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 25
+                                    },
+                                    {
+                                        "dateAdded": "2025-05-30T10:30:57+00:00",
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "72d2486a-cdf4-4c64-a014-3d58da8f5f89",
+                                        "handle": null,
+                                        "instructions": null,
+                                        "label": "Description",
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "8a5e5cb9-d1fd-4d7b-b351-17d5c3eac985",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 100
+                                    },
+                                    {
+                                        "dateAdded": "2025-05-31T05:43:39+00:00",
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "76d00c6d-1cfa-4977-8322-0bfa2e297408",
+                                        "handle": "monthlyPrice",
+                                        "instructions": null,
+                                        "label": "Monthly Price",
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "731c31bf-f404-44fc-90c0-b1feb85114e9",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 50
+                                    },
+                                    {
+                                        "dateAdded": "2025-05-30T10:30:57+00:00",
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "76d00c6d-1cfa-4977-8322-0bfa2e297408",
+                                        "handle": "monthlyPriceLabel",
+                                        "instructions": null,
+                                        "label": "Monthly Price Label",
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "4f6af17b-0144-4332-a35c-69eabe78f86e",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 50
+                                    },
+                                    {
+                                        "dateAdded": "2026-03-26T14:46:26+00:00",
+                                        "elementCondition": null,
+                                        "type": "craft\\fieldlayoutelements\\HorizontalRule",
+                                        "uid": "0aeb48ad-ac3b-46ac-9bc8-8f517580404e",
+                                        "userCondition": null
+                                    },
+                                    {
+                                        "dateAdded": "2026-03-26T14:46:26+00:00",
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "76d00c6d-1cfa-4977-8322-0bfa2e297408",
+                                        "handle": "yearlyPrice",
+                                        "instructions": null,
+                                        "label": "Yearly Price ",
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "ba52cf63-6d40-4eae-8bbc-6a8e6898aac7",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 50
+                                    },
+                                    {
+                                        "dateAdded": "2026-03-26T14:46:26+00:00",
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "76d00c6d-1cfa-4977-8322-0bfa2e297408",
+                                        "handle": "yearlyPriceLabel",
+                                        "instructions": null,
+                                        "label": "Yearly Price Label",
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "3827cf58-2787-4a1b-948a-cc6026e6fac7",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 50
+                                    },
+                                    {
+                                        "dateAdded": "2025-05-30T10:30:57+00:00",
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "9c757d01-c77b-4635-a8e1-dcda41e12ab5",
+                                        "handle": null,
+                                        "instructions": null,
+                                        "label": null,
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "57def3b8-76df-49aa-abcd-d60f5afcf70b",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 100
+                                    },
+                                    {
+                                        "dateAdded": "2025-05-30T10:30:57+00:00",
+                                        "elementCondition": null,
+                                        "type": "craft\\fieldlayoutelements\\HorizontalRule",
+                                        "uid": "3522161a-6b3b-4f1b-bddc-167ed22a0a7e",
+                                        "userCondition": null
+                                    },
+                                    {
+                                        "dateAdded": "2025-05-30T07:52:51+00:00",
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "7510ad38-bcf1-453f-a963-297e9d70772a",
+                                        "handle": null,
+                                        "instructions": null,
+                                        "label": null,
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "d3cec811-f064-4f4e-8124-b39a9bb327ab",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 100
+                                    }
+                                ],
+                                "name": "Content",
+                                "uid": "dd5a4a8f-90a4-4176-a49b-14d6cc23b59e",
+                                "userCondition": null
+                            }
+                        ],
+                        "thumbFieldKey": null
+                    }
+                },
+                "handle": "pricingPlan",
+                "hasTitleField": true,
+                "icon": "cubes",
+                "name": "Pricing Plan",
+                "showSlugField": true,
+                "showStatusField": true,
+                "slugTranslationKeyFormat": null,
+                "slugTranslationMethod": "site",
+                "titleFormat": null,
+                "titleTranslationKeyFormat": null,
+                "titleTranslationMethod": "site",
+                "uiLabelFormat": "{title}"
+            }
+        },
+        {
+            "path": "sections.cac83cbc-9614-41ae-b149-17ba099d2fd8",
+            "handle": "pricingPlans",
+            "config": {
+                "defaultPlacement": "end",
+                "enableVersioning": true,
+                "entryTypes": [
+                    {
+                        "uid": "20b60dff-9b0d-473e-b264-c2e6e4a401b8"
+                    },
+                    {
+                        "uid": "d1dbedac-e615-4cf4-8357-91ea81703c07"
+                    }
+                ],
+                "handle": "pricingPlans",
+                "maxAuthors": 1,
+                "minAuthors": 1,
+                "name": "Pricing Plans",
+                "previewTargets": [
+                    {
+                        "label": "Primary entry page",
+                        "refresh": "1",
+                        "urlFormat": "{url}"
+                    }
+                ],
+                "propagationMethod": "all",
+                "siteSettings": {
+                    "7cffd3cf-93a1-487d-85d3-87c804278253": {
+                        "enabledByDefault": true,
+                        "hasUrls": false,
+                        "template": null,
+                        "uriFormat": null
+                    }
+                },
+                "structure": {
+                    "maxLevels": 2,
+                    "uid": "aace26e7-13da-4adc-bb76-dcf23dd7295f"
+                },
+                "type": "structure"
+            }
+        }
+    ],
+    "needs": [
+        {
+            "path": "fields.72d2486a-cdf4-4c64-a014-3d58da8f5f89",
+            "handle": "editorFull"
+        },
+        {
+            "path": "fields.76d00c6d-1cfa-4977-8322-0bfa2e297408",
+            "handle": "plainText"
+        },
+        {
+            "path": "fields.96a82c8f-a3a4-45f2-84f2-695c2d4a7fa2",
+            "handle": "cssClasses"
+        },
+        {
+            "path": "fields.2f1a4a0f-a931-42c0-93ff-81370cbf18c1",
+            "handle": "switchOff"
+        },
+        {
+            "path": "fields.2b44b0f4-8f0e-4236-8577-3223ac49483d",
+            "handle": "colorPalette"
+        },
+        {
+            "path": "fields.75f1f897-0b83-4cc6-87a5-46993198f215",
+            "handle": "textAlign"
+        },
+        {
+            "path": "fields.841d5d31-b4c7-4955-ab98-7baad886a211",
+            "handle": "linkUrl"
+        },
+        {
+            "path": "entryTypes.b614767d-36bf-4981-911a-09ac70d628a0",
+            "handle": "button"
+        },
+        {
+            "path": "fields.9c757d01-c77b-4635-a8e1-dcda41e12ab5",
+            "handle": "button"
+        },
+        {
+            "path": "fields.6d884fdd-3cb4-442f-bfb1-c92245f1089e",
+            "handle": "number"
+        }
+    ]
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="236" height="40" viewBox="0 0 236 40" role="img" aria-label="Pine Analytics">
+  <g fill="#2a2b2f">
+    <path d="M18 4 6 22h7L5 34h26l-8-12h7z"></path>
+    <text x="46" y="27" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="600" letter-spacing="0.2">Pine Analytics</text>
+  </g>
+</svg>

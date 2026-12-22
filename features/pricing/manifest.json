@@ -6,13 +6,23 @@
     "title": "Pricing",
     "description": "Pricing plans with their features in groups, for pricing tables on any page.",
     "sections": [
-        { "handle": "pricingPlans", "heading": "Pricing" },
-        { "handle": "pricingFeatures", "heading": "Pricing" },
-        { "handle": "pricingFeatureGroups", "heading": "Pricing" }
+        {
+            "handle": "pricingPlans",
+            "heading": "Pricing"
+        },
+        {
+            "handle": "pricingFeatures",
+            "heading": "Pricing"
+        },
+        {
+            "handle": "pricingFeatureGroups",
+            "heading": "Pricing"
+        }
     ],
     "uses": [],
     "listPage": null,
     "menu": null,
     "entryTemplates": [],
-    "elements": []
+    "elements": [],
+    "fingerprint": "4f5b64bdde8d822ab55f86daf9458373"
 }

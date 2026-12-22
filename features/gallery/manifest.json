@@ -6,12 +6,25 @@
     "title": "Gallery",
     "description": "Photo albums with categories, a gallery page and a page for each album.",
     "sections": [
-        { "handle": "gallery", "heading": "Content" },
-        { "handle": "galleryCategories", "heading": "Categories" }
+        {
+            "handle": "gallery",
+            "heading": "Content"
+        },
+        {
+            "handle": "galleryCategories",
+            "heading": "Categories"
+        }
     ],
     "uses": [],
-    "listPage": { "slug": "gallery", "title": "Gallery" },
-    "menu": { "label": "Gallery", "url": "gallery" },
+    "listPage": {
+        "slug": "gallery",
+        "title": "Gallery"
+    },
+    "menu": {
+        "label": "Gallery",
+        "url": "gallery"
+    },
     "entryTemplates": [],
-    "elements": []
+    "elements": [],
+    "fingerprint": "cc775c84692758a1f9117ea12b9fc62f"
 }

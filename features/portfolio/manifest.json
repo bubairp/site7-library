@@ -6,12 +6,27 @@
     "title": "Portfolio",
     "description": "Pieces of work with categories, a portfolio list page and a page for each item.",
     "sections": [
-        { "handle": "portfolios", "heading": "Content" },
-        { "handle": "portfolioCategories", "heading": "Categories" }
+        {
+            "handle": "portfolios",
+            "heading": "Content"
+        },
+        {
+            "handle": "portfolioCategories",
+            "heading": "Categories"
+        }
     ],
     "uses": [],
-    "listPage": { "slug": "portfolios", "title": "Work" },
-    "menu": { "label": "Portfolio", "url": "portfolios" },
-    "entryTemplates": ["portfolio-item"],
-    "elements": []
+    "listPage": {
+        "slug": "portfolios",
+        "title": "Work"
+    },
+    "menu": {
+        "label": "Portfolio",
+        "url": "portfolios"
+    },
+    "entryTemplates": [
+        "portfolio-item"
+    ],
+    "elements": [],
+    "fingerprint": "7b8a2f7d96a87918c09be83094ff4e0a"
 }

@@ -1,0 +1,19 @@
+{
+    "counts": {
+        "elements": 162,
+        "elements_sites": 162,
+        "elements_owners": 128,
+        "entries": 133,
+        "entries_authors": 5,
+        "contentblocks": 0,
+        "categories": 0,
+        "tags": 8,
+        "assets": 21,
+        "assets_sites": 21,
+        "structureelements": 0,
+        "relations": 33,
+        "links": 299
+    },
+    "skipped": [],
+    "assetFiles": 21
+}

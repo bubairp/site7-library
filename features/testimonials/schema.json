@@ -1,0 +1,934 @@
+{
+    "formatVersion": 1,
+    "sourceSites": [
+        "7cffd3cf-93a1-487d-85d3-87c804278253"
+    ],
+    "sourceSiteGroups": [
+        "260eab4d-fdc6-4957-a57e-b65631bc68ea"
+    ],
+    "pageBuilderField": null,
+    "pageBuilderEntryTypes": [],
+    "items": [
+        {
+            "path": "fields.77866065-1d77-492b-b03d-288d7dea3c28",
+            "handle": "ratings",
+            "config": {
+                "columnSuffix": null,
+                "handle": "ratings",
+                "instructions": null,
+                "name": "Ratings",
+                "searchable": false,
+                "settings": {
+                    "customOptions": false,
+                    "options": [
+                        {
+                            "__assoc__": [
+                                [
+                                    "label",
+                                    "1"
+                                ],
+                                [
+                                    "value",
+                                    "1"
+                                ],
+                                [
+                                    "default",
+                                    ""
+                                ]
+                            ]
+                        },
+                        {
+                            "__assoc__": [
+                                [
+                                    "label",
+                                    "2"
+                                ],
+                                [
+                                    "value",
+                                    "2"
+                                ],
+                                [
+                                    "default",
+                                    ""
+                                ]
+                            ]
+                        },
+                        {
+                            "__assoc__": [
+                                [
+                                    "label",
+                                    "3"
+                                ],
+                                [
+                                    "value",
+                                    "3"
+                                ],
+                                [
+                                    "default",
+                                    ""
+                                ]
+                            ]
+                        },
+                        {
+                            "__assoc__": [
+                                [
+                                    "label",
+                                    "4"
+                                ],
+                                [
+                                    "value",
+                                    "4"
+                                ],
+                                [
+                                    "default",
+                                    ""
+                                ]
+                            ]
+                        },
+                        {
+                            "__assoc__": [
+                                [
+                                    "label",
+                                    "5"
+                                ],
+                                [
+                                    "value",
+                                    "5"
+                                ],
+                                [
+                                    "default",
+                                    ""
+                                ]
+                            ]
+                        }
+                    ]
+                },
+                "translationKeyFormat": null,
+                "translationMethod": "none",
+                "type": "craft\\fields\\Dropdown"
+            }
+        },
+        {
+            "path": "entryTypes.bd4d0393-d2ad-4711-af3b-29baedcf5c80",
+            "handle": "testimonial",
+            "config": {
+                "allowLineBreaksInTitles": false,
+                "color": "sky",
+                "description": null,
+                "fieldLayouts": {
+                    "565f59d9-0ccb-4d63-9bcc-ccb8850f5299": {
+                        "cardThumbAlignment": "end",
+                        "tabs": [
+                            {
+                                "elementCondition": null,
+                                "elements": [
+                                    {
+                                        "autocapitalize": true,
+                                        "autocomplete": false,
+                                        "autocorrect": true,
+                                        "class": null,
+                                        "dateAdded": "2024-10-16T13:58:27+00:00",
+                                        "disabled": false,
+                                        "elementCondition": null,
+                                        "id": null,
+                                        "inputType": null,
+                                        "instructions": null,
+                                        "label": null,
+                                        "max": null,
+                                        "min": null,
+                                        "name": null,
+                                        "orientation": null,
+                                        "placeholder": null,
+                                        "readonly": false,
+                                        "required": true,
+                                        "size": null,
+                                        "step": null,
+                                        "tip": null,
+                                        "title": null,
+                                        "type": "craft\\fieldlayoutelements\\entries\\EntryTitleField",
+                                        "uid": "ab12b727-f18c-47a1-8ec3-6c477749ad96",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 100
+                                    },
+                                    {
+                                        "dateAdded": "2025-05-08T11:32:27+00:00",
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "4227d4d3-78dc-46a0-a113-6fca08453b44",
+                                        "handle": "featureImage",
+                                        "instructions": null,
+                                        "label": "Feature Image",
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "43548755-c8f7-4d5d-a5be-8f113ba3abfa",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 100
+                                    },
+                                    {
+                                        "dateAdded": "2024-10-17T05:57:03+00:00",
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "76d00c6d-1cfa-4977-8322-0bfa2e297408",
+                                        "handle": "authorName",
+                                        "instructions": null,
+                                        "label": "Author",
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "46138f63-b036-499f-ba83-25506dc30f27",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 100
+                                    },
+                                    {
+                                        "dateAdded": "2024-10-18T11:12:13+00:00",
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "4227d4d3-78dc-46a0-a113-6fca08453b44",
+                                        "handle": null,
+                                        "instructions": null,
+                                        "label": "Author Image",
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "07f53f6f-d6b8-489c-847f-33a32ac55bac",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 100
+                                    },
+                                    {
+                                        "dateAdded": "2024-12-09T11:11:33+00:00",
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "76d00c6d-1cfa-4977-8322-0bfa2e297408",
+                                        "handle": "authorRole",
+                                        "instructions": null,
+                                        "label": "Author Role",
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "40ce8a8e-fc20-4b6c-8a54-ea2ce5070e3f",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 100
+                                    },
+                                    {
+                                        "dateAdded": "2024-12-09T11:09:52+00:00",
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "a1cf70be-9fcd-44cd-88b5-3ec49ce3dc12",
+                                        "handle": "comment",
+                                        "instructions": null,
+                                        "label": "Comment",
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "41e9ba8f-03fc-4842-b403-2a9b768cfe95",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 100
+                                    },
+                                    {
+                                        "dateAdded": "2024-12-09T11:08:16+00:00",
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "77866065-1d77-492b-b03d-288d7dea3c28",
+                                        "handle": null,
+                                        "instructions": null,
+                                        "label": null,
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "50fc3b31-7b42-4245-a098-84baa1f0c636",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 100
+                                    }
+                                ],
+                                "name": "Page",
+                                "uid": "85f07f76-842e-4240-8ad5-49868f9fe531",
+                                "userCondition": null
+                            },
+                            {
+                                "elementCondition": null,
+                                "elements": [
+                                    {
+                                        "dateAdded": "2026-08-01T08:44:22+00:00",
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "86ea2ace-31d2-40b5-988f-9fa771263646",
+                                        "handle": null,
+                                        "instructions": null,
+                                        "label": null,
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "feb03ac6-9eee-426c-be1a-5d4d6c67dbb0",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 100
+                                    }
+                                ],
+                                "name": "Content",
+                                "uid": "153146ce-5c8d-4d8a-b534-02b35d101f5f",
+                                "userCondition": null
+                            },
+                            {
+                                "elementCondition": null,
+                                "elements": [
+                                    {
+                                        "dateAdded": "2025-05-08T11:06:42+00:00",
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "48ac3790-5f1b-4a76-b88b-941f3a65531c",
+                                        "handle": null,
+                                        "instructions": null,
+                                        "label": null,
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "af28006e-5734-49d0-9b38-922b32ae9348",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 100
+                                    }
+                                ],
+                                "name": "SEO",
+                                "uid": "28afb4f7-d5eb-4461-8660-eb125ea5406d",
+                                "userCondition": null
+                            }
+                        ],
+                        "thumbFieldKey": null
+                    }
+                },
+                "handle": "testimonial",
+                "hasTitleField": true,
+                "icon": "comment",
+                "name": "Testimonial",
+                "showSlugField": true,
+                "showStatusField": true,
+                "slugTranslationKeyFormat": null,
+                "slugTranslationMethod": "site",
+                "titleFormat": null,
+                "titleTranslationKeyFormat": null,
+                "titleTranslationMethod": "site",
+                "uiLabelFormat": "{title}"
+            }
+        },
+        {
+            "path": "sections.9320986f-d7b7-470f-9744-440e5a4c164c",
+            "handle": "testimonials",
+            "config": {
+                "defaultPlacement": "end",
+                "enableVersioning": true,
+                "entryTypes": [
+                    {
+                        "uid": "bd4d0393-d2ad-4711-af3b-29baedcf5c80"
+                    }
+                ],
+                "handle": "testimonials",
+                "maxAuthors": 1,
+                "minAuthors": 1,
+                "name": "Testimonials",
+                "previewTargets": [
+                    {
+                        "label": "Primary entry page",
+                        "refresh": "1",
+                        "urlFormat": "{url}"
+                    }
+                ],
+                "propagationMethod": "all",
+                "siteSettings": {
+                    "7cffd3cf-93a1-487d-85d3-87c804278253": {
+                        "enabledByDefault": true,
+                        "hasUrls": false,
+                        "template": null,
+                        "uriFormat": null
+                    }
+                },
+                "structure": {
+                    "maxLevels": null,
+                    "uid": "8ec20973-4541-449e-bd20-00ca954cdbf3"
+                },
+                "type": "structure"
+            }
+        }
+    ],
+    "needs": [
+        {
+            "path": "fs.public",
+            "handle": "Public"
+        },
+        {
+            "path": "volumes.bfdb387b-9eab-4a3f-9402-c5f478e60afb",
+            "handle": "publicAsset"
+        },
+        {
+            "path": "fields.72d2486a-cdf4-4c64-a014-3d58da8f5f89",
+            "handle": "editorFull"
+        },
+        {
+            "path": "fields.4227d4d3-78dc-46a0-a113-6fca08453b44",
+            "handle": "image"
+        },
+        {
+            "path": "fields.76d00c6d-1cfa-4977-8322-0bfa2e297408",
+            "handle": "plainText"
+        },
+        {
+            "path": "fields.a1cf70be-9fcd-44cd-88b5-3ec49ce3dc12",
+            "handle": "Description"
+        },
+        {
+            "path": "fields.96a82c8f-a3a4-45f2-84f2-695c2d4a7fa2",
+            "handle": "cssClasses"
+        },
+        {
+            "path": "fields.2f1a4a0f-a931-42c0-93ff-81370cbf18c1",
+            "handle": "switchOff"
+        },
+        {
+            "path": "fields.2b44b0f4-8f0e-4236-8577-3223ac49483d",
+            "handle": "colorPalette"
+        },
+        {
+            "path": "fields.75f1f897-0b83-4cc6-87a5-46993198f215",
+            "handle": "textAlign"
+        },
+        {
+            "path": "fields.67b7863f-e411-46fb-a8f5-7cf4e4df7529",
+            "handle": "shortDescription"
+        },
+        {
+            "path": "fields.12781b09-979c-42ed-beee-0413ce5e6a36",
+            "handle": "imageVideo"
+        },
+        {
+            "path": "fields.841d5d31-b4c7-4955-ab98-7baad886a211",
+            "handle": "linkUrl"
+        },
+        {
+            "path": "entryTypes.b614767d-36bf-4981-911a-09ac70d628a0",
+            "handle": "button"
+        },
+        {
+            "path": "fields.9c757d01-c77b-4635-a8e1-dcda41e12ab5",
+            "handle": "button"
+        },
+        {
+            "path": "fields.75b518ce-7a0b-4c30-bf0f-ff8ba37ba31a",
+            "handle": "builderCardFill"
+        },
+        {
+            "path": "fields.a90c1d58-17b2-4816-bd01-e6488dfd2597",
+            "handle": "builderCardField"
+        },
+        {
+            "path": "fields.88e5c0cd-cfb6-4ad8-b69f-e03328ebb9ec",
+            "handle": "headingTags"
+        },
+        {
+            "path": "fields.911d592b-9121-489a-b85b-320cb868a307",
+            "handle": "builderStyle"
+        },
+        {
+            "path": "entryTypes.f3edec03-5dc9-4452-b2a0-3d90d248b0eb",
+            "handle": "elTitle"
+        },
+        {
+            "path": "fields.2166ac72-632d-480f-adae-597eb6b87b0d",
+            "handle": "badgeText"
+        },
+        {
+            "path": "entryTypes.bd87e16f-97ea-4b49-b027-6c1dcc3e139c",
+            "handle": "elHeading"
+        },
+        {
+            "path": "entryTypes.066bbf20-59be-4e9d-8b63-b63b449d65ce",
+            "handle": "elText"
+        },
+        {
+            "path": "fields.db563ea7-4ae2-44b1-b57a-5d3b1b18d255",
+            "handle": "aspectRatio"
+        },
+        {
+            "path": "entryTypes.0685cfb0-751a-497b-ac15-7e784ec6b9dc",
+            "handle": "elImage"
+        },
+        {
+            "path": "fields.efa69a43-5f18-4a3c-a459-aa4aa2ebdd6e",
+            "handle": "builderButtonStyle"
+        },
+        {
+            "path": "fields.339019af-1e11-427e-863c-0e5731ff9125",
+            "handle": "builderButtonSize"
+        },
+        {
+            "path": "entryTypes.be9eed5a-da44-4995-8e17-17e0f3ecc2f8",
+            "handle": "elButton"
+        },
+        {
+            "path": "entryTypes.c5fa38c7-9a8c-443e-ba28-ed700cc83587",
+            "handle": "builderGroupButton"
+        },
+        {
+            "path": "fields.93d55273-06fa-4673-a5c4-311d0b377a0c",
+            "handle": "builderGroupButtons"
+        },
+        {
+            "path": "entryTypes.5782a3de-8134-4b72-96e0-2c7a16b5456c",
+            "handle": "elButtonGroup"
+        },
+        {
+            "path": "fields.21f74ca2-0e7b-4f9c-99e4-ca377b9ce8b1",
+            "handle": "iconSize"
+        },
+        {
+            "path": "entryTypes.c8bf101e-cf2c-4a28-8038-6b5a80f19ad0",
+            "handle": "elIcon"
+        },
+        {
+            "path": "fields.7dd137b2-280b-4be7-86ae-163140e9c701",
+            "handle": "builderIconList"
+        },
+        {
+            "path": "entryTypes.8a2c0d23-890c-4987-9506-b3d657fad18d",
+            "handle": "elIconList"
+        },
+        {
+            "path": "entryTypes.ed7395d2-bef0-495d-b843-a54416d005f2",
+            "handle": "elSpacer"
+        },
+        {
+            "path": "fields.abbf6337-4365-49fb-8b2b-7975388baba6",
+            "handle": "builderDividerStyle"
+        },
+        {
+            "path": "entryTypes.61d2daae-c7ae-4148-af48-e804d11331e3",
+            "handle": "elDivider"
+        },
+        {
+            "path": "fields.5b70d93c-ad3c-45fe-92e8-d55d788c7f76",
+            "handle": "video"
+        },
+        {
+            "path": "entryTypes.d0633d0e-bde8-4dc0-81eb-0bfeacc3fbce",
+            "handle": "elVideo"
+        },
+        {
+            "path": "entryTypes.91d44bb5-cb0c-43c9-abfe-349936ca9a37",
+            "handle": "elMap"
+        },
+        {
+            "path": "entryTypes.0896b721-a05b-4df2-a59b-c42922f414d2",
+            "handle": "elContactInfo"
+        },
+        {
+            "path": "fields.8f87aadd-8034-405b-b67a-01167faf53b1",
+            "handle": "builderHtml"
+        },
+        {
+            "path": "entryTypes.9f3adbd3-cb40-4318-899f-0c6fcca2237e",
+            "handle": "elHtml"
+        },
+        {
+            "path": "fields.ff6cf524-e7f6-44e7-ad94-90597363feb5",
+            "handle": "decimalNumber"
+        },
+        {
+            "path": "fields.6d884fdd-3cb4-442f-bfb1-c92245f1089e",
+            "handle": "number"
+        },
+        {
+            "path": "entryTypes.e37b43f4-096f-4316-838c-65e3fc5c1488",
+            "handle": "elCounter"
+        },
+        {
+            "path": "fields.bc73d683-7cce-4af5-8cf2-9fb9e9c5e0bc",
+            "handle": "decimal"
+        },
+        {
+            "path": "entryTypes.ccd1693e-a091-42ee-bd5d-fb7d42f07cc8",
+            "handle": "elProgress"
+        },
+        {
+            "path": "entryTypes.4d0d5537-0c39-47ed-84b6-a7305a27c336",
+            "handle": "elRating"
+        },
+        {
+            "path": "entryTypes.67624338-ca65-4493-8dda-383276339d55",
+            "handle": "elImageBox"
+        },
+        {
+            "path": "entryTypes.cf2b17fb-6beb-43c1-9a47-d59b7d345f45",
+            "handle": "elIconBox"
+        },
+        {
+            "path": "fields.48ac3790-5f1b-4a76-b88b-941f3a65531c",
+            "handle": "basicSeo"
+        },
+        {
+            "path": "fields.af4654b6-28f2-45c2-8d54-48f3e94cae83",
+            "handle": "selectTestimonials"
+        },
+        {
+            "path": "entryTypes.54cbaed6-1758-46ba-8a0d-870cbae1950a",
+            "handle": "elTestimonial"
+        },
+        {
+            "path": "fields.6d087d08-c28e-4ca3-82a3-04fc506f5f4b",
+            "handle": "reviewPlatform"
+        },
+        {
+            "path": "entryTypes.7aea6de6-b66f-45e4-a1ec-33b26fc17f8e",
+            "handle": "elReviews"
+        },
+        {
+            "path": "fields.4986ef6b-1633-46ff-ad1d-7c21eb54a7a7",
+            "handle": "images"
+        },
+        {
+            "path": "entryTypes.974f81f3-10aa-45c9-aba9-52be757d699a",
+            "handle": "tabItem"
+        },
+        {
+            "path": "fields.ad84f699-f6c4-4597-9bfd-269a39fd19e2",
+            "handle": "tabItems"
+        },
+        {
+            "path": "fields.094c354f-77c9-4f43-8770-f800bdc41f8d",
+            "handle": "builderItems"
+        },
+        {
+            "path": "entryTypes.e2d2485c-2bf8-433b-8319-aeb928588ea7",
+            "handle": "elTabs"
+        },
+        {
+            "path": "entryTypes.c5b7fb80-8804-458d-9794-736bcfa2a73c",
+            "handle": "expandableContent"
+        },
+        {
+            "path": "fields.839c2646-ed8d-4c8f-895b-ec17db8d3a09",
+            "handle": "expandableContent"
+        },
+        {
+            "path": "fields.a04234cf-f292-41ee-867f-ec45d78adace",
+            "handle": "accordionDisplayMode"
+        },
+        {
+            "path": "fields.04ad650c-288d-43f5-bd23-668bf6ac8bba",
+            "handle": "columnReverse"
+        },
+        {
+            "path": "entryTypes.a952842b-9333-44db-b6ab-41ff51f73981",
+            "handle": "elAccordion"
+        },
+        {
+            "path": "entryTypes.f6b87c69-e01d-4995-9043-11c866dcedd1",
+            "handle": "elToggle"
+        },
+        {
+            "path": "fields.32c7a8b3-fc68-4134-949b-44bb397a57ef",
+            "handle": "builderSocialLinks"
+        },
+        {
+            "path": "entryTypes.da9acfb7-080a-491a-b14c-2d843937e8ac",
+            "handle": "elSocialIcons"
+        },
+        {
+            "path": "fields.32e52bfe-4ad2-43c8-aa6d-c3431a970585",
+            "handle": "builderShareNetworks"
+        },
+        {
+            "path": "entryTypes.9fb3afd7-1f87-4c19-b3d0-735497417e31",
+            "handle": "elShare"
+        },
+        {
+            "path": "fields.79ebc68d-d3b9-4b8e-9034-479fd7964ea8",
+            "handle": "builderAlertType"
+        },
+        {
+            "path": "entryTypes.a698b3c3-c99d-4e0f-94fb-7cbff2c7ed91",
+            "handle": "elAlert"
+        },
+        {
+            "path": "fields.b26d78ce-c181-44cf-bee8-89572a086dfe",
+            "handle": "builderPerRow"
+        },
+        {
+            "path": "entryTypes.c17ef61e-1984-4e0a-bec0-0ef35072200a",
+            "handle": "elGallery"
+        },
+        {
+            "path": "entryTypes.600df8ab-a288-4aa7-9750-d7b331f7890d",
+            "handle": "elCarousel"
+        },
+        {
+            "path": "fields.f547805a-fefb-4d24-9581-8574f1b8b8c4",
+            "handle": "builderListSource"
+        },
+        {
+            "path": "fields.d2f0a6c3-64bb-4718-a5ec-2d3bd00dff42",
+            "handle": "builderListSection"
+        },
+        {
+            "path": "fields.8057711d-db14-486a-a275-e102c1d96f6b",
+            "handle": "builderListOrder"
+        },
+        {
+            "path": "fields.3ee8fb79-3cf1-4fb1-bf0a-868eccefa720",
+            "handle": "builderListPaging"
+        },
+        {
+            "path": "fields.f7010c99-e655-4587-8b04-00e3b6b35d07",
+            "handle": "builderListFilter"
+        },
+        {
+            "path": "fields.20f92b7e-fc51-4d11-8d6b-349dbe3e225b",
+            "handle": "builderListSearch"
+        },
+        {
+            "path": "fields.36f67cef-4a0c-4564-a9d6-3680d30078ca",
+            "handle": "builderListMain"
+        },
+        {
+            "path": "fields.d647ec36-b280-436a-b18d-726511d379af",
+            "handle": "entriesCard"
+        },
+        {
+            "path": "entryTypes.e8c67063-321c-4538-a61d-2c0ca2351c09",
+            "handle": "builderCard"
+        },
+        {
+            "path": "fields.ff7e1f65-5b10-4294-816e-afa60f296d04",
+            "handle": "builderCards"
+        },
+        {
+            "path": "fields.96382322-3356-4b37-be32-3a76238da955",
+            "handle": "builderCustomCard"
+        },
+        {
+            "path": "entryTypes.abf96270-9990-4ecc-a7f5-3e8c492f1250",
+            "handle": "elContentList"
+        },
+        {
+            "path": "entryTypes.1a8c1afd-0928-4f33-814a-8c5bbe1928f8",
+            "handle": "featureCustom"
+        },
+        {
+            "path": "fields.72ab69bc-f934-469b-9160-90fb8a520816",
+            "handle": "featureEntry"
+        },
+        {
+            "path": "entryTypes.b162148d-336c-4a99-81b2-b56604a07145",
+            "handle": "featureEntry"
+        },
+        {
+            "path": "fields.d78b1a1c-193a-40ff-b5b9-eab6ad82f72c",
+            "handle": "featuredItems"
+        },
+        {
+            "path": "entryTypes.f7c34975-50e6-4e8f-9a1e-60c4b2c612a0",
+            "handle": "capabilityItem"
+        },
+        {
+            "path": "fields.c71ed738-3b34-4faa-8b49-5e51bc2f73a2",
+            "handle": "capabilityItems"
+        },
+        {
+            "path": "entryTypes.f43af362-9603-4774-9574-d57c940c7366",
+            "handle": "elFeatureGrid"
+        },
+        {
+            "path": "entryTypes.20070afe-958c-406e-b057-49c1a4fee0fd",
+            "handle": "elMenuAnchor"
+        },
+        {
+            "path": "entryTypes.7f605c50-38e5-4ae6-af5d-ae1cdf4203f0",
+            "handle": "elAudio"
+        },
+        {
+            "path": "fields.f2e3a995-52ce-4804-89f7-12e9e2e848ba",
+            "handle": "builderBadgeStyle"
+        },
+        {
+            "path": "entryTypes.69f1983e-0d13-46b0-b241-b51104800ba8",
+            "handle": "elBadge"
+        },
+        {
+            "path": "fields.4f828181-efd2-4493-be11-2ed04bf5b920",
+            "handle": "dateAndTime"
+        },
+        {
+            "path": "entryTypes.53cdc0e3-a03d-4cfc-bf3c-ea443b1b3a27",
+            "handle": "elCountdown"
+        },
+        {
+            "path": "fields.ff694394-108c-4fa3-b1b3-fd86204ac9ed",
+            "handle": "builderHighlight"
+        },
+        {
+            "path": "entryTypes.efd0ae4c-d5a3-44ca-9a51-45798aba3377",
+            "handle": "elPricing"
+        },
+        {
+            "path": "entryTypes.8beff412-17f0-4139-b1a2-56164cf9bdd4",
+            "handle": "processItem"
+        },
+        {
+            "path": "fields.de7e2f90-2004-4ab2-ae1b-050bce4757fc",
+            "handle": "processItems"
+        },
+        {
+            "path": "entryTypes.25ad8c02-13dc-4dd0-9686-cbed600c6a6c",
+            "handle": "elSteps"
+        },
+        {
+            "path": "fields.ead4680f-8e28-42ab-84b4-ae0c2a3d2e32",
+            "handle": "selectPackage"
+        },
+        {
+            "path": "fields.5dacda3e-b037-48fd-a01b-213adc1f362c",
+            "handle": "currencySymbol"
+        },
+        {
+            "path": "entryTypes.a9c4d001-64d5-4a6b-927b-ec60abf896dc",
+            "handle": "elPricingTable"
+        },
+        {
+            "path": "entryTypes.d6d65024-1670-42c4-86f3-c3cd99a8f9e0",
+            "handle": "imageTitleLink"
+        },
+        {
+            "path": "fields.9a975a51-dca4-4b5d-879f-5af20536a104",
+            "handle": "imageTitleLink"
+        },
+        {
+            "path": "entryTypes.39581d99-cf31-4fb6-ac7a-4cb8c3d43d2e",
+            "handle": "elLogos"
+        },
+        {
+            "path": "fields.bcd23df3-647f-4ddb-a5fd-e89d31e3735d",
+            "handle": "builderTable"
+        },
+        {
+            "path": "entryTypes.0fc3ecab-6220-449a-8d5c-0598599803f6",
+            "handle": "elTable"
+        },
+        {
+            "path": "fields.72b396f6-f0a3-4f2d-be98-f45843a94718",
+            "handle": "selectForm"
+        },
+        {
+            "path": "entryTypes.44ee3a35-09d8-4c42-933c-0931f808c4cc",
+            "handle": "elForm"
+        },
+        {
+            "path": "entryTypes.d226ed7f-5cea-4c35-8b36-4337c30e192e",
+            "handle": "elBeforeAfter"
+        },
+        {
+            "path": "fields.aa9d7115-e2b9-4546-8ee0-e802efb3c258",
+            "handle": "builderSavedPick"
+        },
+        {
+            "path": "entryTypes.0280b10a-674f-4c6d-8851-db4ee244f064",
+            "handle": "elBlock"
+        },
+        {
+            "path": "fields.924aed43-3bb2-4e90-b2c4-90370017439a",
+            "handle": "bannerFallback"
+        },
+        {
+            "path": "entryTypes.be8eaa70-4e14-49d2-89f4-0d9924511567",
+            "handle": "elEntryBanner"
+        },
+        {
+            "path": "entryTypes.192c68f7-2229-4f8b-ad60-e02f1be7b703",
+            "handle": "elEntryContent"
+        },
+        {
+            "path": "entryTypes.8748a261-fe58-4031-99c4-32bcf064f9bd",
+            "handle": "elPersonProfile"
+        },
+        {
+            "path": "fields.4b50c586-ba1d-4ed1-8de9-7c0089c520bc",
+            "handle": "productParts"
+        },
+        {
+            "path": "entryTypes.88776f56-b425-489d-86cd-e5b499079da9",
+            "handle": "elProductDetails"
+        },
+        {
+            "path": "entryTypes.63e1184f-1d8b-4727-b626-7ccb400e9939",
+            "handle": "elProductReviews"
+        },
+        {
+            "path": "entryTypes.8646437e-f2e3-4efd-8852-be5d86525b5b",
+            "handle": "elAuthorBox"
+        },
+        {
+            "path": "fields.12ae3290-1116-4f31-afff-e718eab7a95b",
+            "handle": "builderInnerElements"
+        },
+        {
+            "path": "fields.c4ab2e5c-9b24-4f54-9104-5a1720e2bc4d",
+            "handle": "builderColumnStyle"
+        },
+        {
+            "path": "entryTypes.06e6f3e9-1f94-4e48-a889-f3b8e93e9ef3",
+            "handle": "builderInnerColumn"
+        },
+        {
+            "path": "fields.fb5bf1fe-b072-4ee3-8218-64ca5c1b8ed9",
+            "handle": "builderInnerColumns"
+        },
+        {
+            "path": "fields.27f6d155-c1ae-4cca-b177-4d291ed121da",
+            "handle": "builderContainerStyle"
+        },
+        {
+            "path": "entryTypes.b961d5cb-8bdc-44ea-b480-0ada67be6706",
+            "handle": "builderInnerSection"
+        },
+        {
+            "path": "fields.e4d42bfb-eaf9-4b64-ab89-017afa034835",
+            "handle": "builderElements"
+        },
+        {
+            "path": "entryTypes.5c35ace0-d832-4e3c-a574-ff5825d2362d",
+            "handle": "builderColumn"
+        },
+        {
+            "path": "fields.63585cb6-2aab-44fe-a87a-7a23c17f5e20",
+            "handle": "builderColumns"
+        },
+        {
+            "path": "entryTypes.bdd62e0c-9ab7-45ea-a948-b24267051d28",
+            "handle": "builderContainer"
+        },
+        {
+            "path": "fields.86ea2ace-31d2-40b5-988f-9fa771263646",
+            "handle": "matrixContent"
+        }
+    ]
+}

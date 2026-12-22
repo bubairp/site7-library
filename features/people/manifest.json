@@ -6,11 +6,24 @@
     "title": "People",
     "description": "Team members and authors in one list. A person's roles say which they are: on the team, an author, or both.",
     "sections": [
-        { "handle": "people", "heading": "Content" }
+        {
+            "handle": "people",
+            "heading": "Content"
+        }
     ],
     "uses": [],
-    "listPage": { "slug": "team", "title": "Team" },
-    "menu": { "label": "Team", "url": "team" },
-    "entryTemplates": ["team-member", "author"],
-    "elements": []
+    "listPage": {
+        "slug": "team",
+        "title": "Team"
+    },
+    "menu": {
+        "label": "Team",
+        "url": "team"
+    },
+    "entryTemplates": [
+        "team-member",
+        "author"
+    ],
+    "elements": [],
+    "fingerprint": "bda102802b30c005a2068a370142389e"
 }

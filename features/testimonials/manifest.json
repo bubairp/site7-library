@@ -6,11 +6,18 @@
     "title": "Testimonials",
     "description": "What clients say about you, with their name, role and photo, to show on any page.",
     "sections": [
-        { "handle": "testimonials", "heading": "Content" }
+        {
+            "handle": "testimonials",
+            "heading": "Content"
+        }
     ],
     "uses": [],
-    "listPage": { "slug": "testimonials", "title": "Kind words" },
+    "listPage": {
+        "slug": "testimonials",
+        "title": "Kind words"
+    },
     "menu": null,
     "entryTemplates": [],
-    "elements": []
+    "elements": [],
+    "fingerprint": "7d740ac2739c2f62b901cf7bf8e80ce8"
 }

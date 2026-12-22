@@ -1,0 +1,273 @@
+{
+    "formatVersion": 1,
+    "sourceSites": [
+        "7cffd3cf-93a1-487d-85d3-87c804278253"
+    ],
+    "sourceSiteGroups": [
+        "260eab4d-fdc6-4957-a57e-b65631bc68ea"
+    ],
+    "pageBuilderField": null,
+    "pageBuilderEntryTypes": [],
+    "items": [
+        {
+            "path": "entryTypes.30c4f5aa-b0dc-41ad-ac54-fa80f96c76ba",
+            "handle": "gallery",
+            "config": {
+                "allowLineBreaksInTitles": false,
+                "color": "orange",
+                "description": null,
+                "fieldLayouts": {
+                    "87189b0e-3e5d-4c49-b0fc-aa6930109cc9": {
+                        "cardThumbAlignment": "end",
+                        "tabs": [
+                            {
+                                "elementCondition": null,
+                                "elements": [
+                                    {
+                                        "autocapitalize": true,
+                                        "autocomplete": false,
+                                        "autocorrect": true,
+                                        "class": null,
+                                        "dateAdded": "2025-05-14T07:05:45+00:00",
+                                        "disabled": false,
+                                        "elementCondition": null,
+                                        "id": null,
+                                        "inputType": null,
+                                        "instructions": null,
+                                        "label": null,
+                                        "max": null,
+                                        "min": null,
+                                        "name": null,
+                                        "orientation": null,
+                                        "placeholder": null,
+                                        "readonly": false,
+                                        "required": true,
+                                        "size": null,
+                                        "step": null,
+                                        "tip": null,
+                                        "title": null,
+                                        "type": "craft\\fieldlayoutelements\\entries\\EntryTitleField",
+                                        "uid": "a6312e21-8971-430f-a9de-81fa1076bbc6",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 100
+                                    },
+                                    {
+                                        "dateAdded": "2025-05-14T11:56:21+00:00",
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "4227d4d3-78dc-46a0-a113-6fca08453b44",
+                                        "handle": "categoryThumb",
+                                        "instructions": null,
+                                        "label": "Category Thumb",
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "f6c3d13b-916e-4c26-a471-59372eadc175",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 100
+                                    },
+                                    {
+                                        "dateAdded": "2025-05-14T10:48:21+00:00",
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "4986ef6b-1633-46ff-ad1d-7c21eb54a7a7",
+                                        "handle": null,
+                                        "instructions": null,
+                                        "label": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "7e670219-4464-4e2a-8e43-9a63f08b22a9",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 100
+                                    }
+                                ],
+                                "name": "Content",
+                                "uid": "2f175f56-7404-46f0-bc51-5740ca086a8e",
+                                "userCondition": null
+                            }
+                        ],
+                        "thumbFieldKey": null
+                    }
+                },
+                "handle": "gallery",
+                "hasTitleField": true,
+                "icon": "gallery-thumbnails",
+                "name": "Gallery",
+                "showSlugField": true,
+                "showStatusField": true,
+                "slugTranslationKeyFormat": null,
+                "slugTranslationMethod": "site",
+                "titleFormat": null,
+                "titleTranslationKeyFormat": null,
+                "titleTranslationMethod": "site",
+                "uiLabelFormat": "{title}"
+            }
+        },
+        {
+            "path": "sections.3f65c462-d3fa-4210-ac72-3cac9f60b0fb",
+            "handle": "gallery",
+            "config": {
+                "defaultPlacement": "end",
+                "enableVersioning": true,
+                "entryTypes": [
+                    {
+                        "uid": "30c4f5aa-b0dc-41ad-ac54-fa80f96c76ba"
+                    }
+                ],
+                "handle": "gallery",
+                "maxAuthors": 1,
+                "minAuthors": 1,
+                "name": "Galleries",
+                "previewTargets": [
+                    {
+                        "label": "Primary entry page",
+                        "refresh": "1",
+                        "urlFormat": "{url}"
+                    }
+                ],
+                "propagationMethod": "all",
+                "siteSettings": {
+                    "7cffd3cf-93a1-487d-85d3-87c804278253": {
+                        "enabledByDefault": true,
+                        "hasUrls": true,
+                        "template": "entries/structures/gallery.twig",
+                        "uriFormat": "gallery/{slug}"
+                    }
+                },
+                "structure": {
+                    "maxLevels": null,
+                    "uid": "da580670-3f30-4651-aec8-52308fbd45b4"
+                },
+                "type": "structure"
+            }
+        },
+        {
+            "path": "entryTypes.e42f3d46-68ab-45db-9d27-16605a988ce9",
+            "handle": "galleryCategory",
+            "config": {
+                "allowLineBreaksInTitles": false,
+                "color": null,
+                "description": null,
+                "fieldLayouts": {
+                    "78713dce-bbc2-48e8-be80-696f910e0e67": {
+                        "cardThumbAlignment": "end",
+                        "tabs": [
+                            {
+                                "elementCondition": null,
+                                "elements": [
+                                    {
+                                        "autocapitalize": true,
+                                        "autocomplete": false,
+                                        "autocorrect": true,
+                                        "class": null,
+                                        "dateAdded": "2025-05-14T07:38:34+00:00",
+                                        "disabled": false,
+                                        "elementCondition": null,
+                                        "id": null,
+                                        "inputType": null,
+                                        "instructions": null,
+                                        "label": null,
+                                        "max": null,
+                                        "min": null,
+                                        "name": null,
+                                        "orientation": null,
+                                        "placeholder": null,
+                                        "readonly": false,
+                                        "required": true,
+                                        "size": null,
+                                        "step": null,
+                                        "tip": null,
+                                        "title": null,
+                                        "type": "craft\\fieldlayoutelements\\entries\\EntryTitleField",
+                                        "uid": "c5bfdcfa-b337-47ef-86b6-1331bec180f8",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 100
+                                    }
+                                ],
+                                "name": "Content",
+                                "uid": "58f89035-16bc-451f-94c9-f97ff69199b0",
+                                "userCondition": null
+                            }
+                        ],
+                        "thumbFieldKey": null
+                    }
+                },
+                "handle": "galleryCategory",
+                "hasTitleField": true,
+                "icon": null,
+                "name": "Gallery Category",
+                "showSlugField": true,
+                "showStatusField": true,
+                "slugTranslationKeyFormat": null,
+                "slugTranslationMethod": "site",
+                "titleFormat": null,
+                "titleTranslationKeyFormat": null,
+                "titleTranslationMethod": "site",
+                "uiLabelFormat": "{title}"
+            }
+        },
+        {
+            "path": "sections.2056a326-b48d-415c-8d2e-2c4eb7f4f891",
+            "handle": "galleryCategories",
+            "config": {
+                "defaultPlacement": "end",
+                "enableVersioning": true,
+                "entryTypes": [
+                    {
+                        "uid": "e42f3d46-68ab-45db-9d27-16605a988ce9"
+                    }
+                ],
+                "handle": "galleryCategories",
+                "maxAuthors": 1,
+                "minAuthors": 1,
+                "name": "Gallery Categories",
+                "previewTargets": [
+                    {
+                        "label": "Primary entry page",
+                        "refresh": "1",
+                        "urlFormat": "{url}"
+                    }
+                ],
+                "propagationMethod": "all",
+                "siteSettings": {
+                    "7cffd3cf-93a1-487d-85d3-87c804278253": {
+                        "enabledByDefault": true,
+                        "hasUrls": false,
+                        "template": null,
+                        "uriFormat": null
+                    }
+                },
+                "structure": {
+                    "maxLevels": null,
+                    "uid": "b781d94b-aac3-489d-9bfb-adbeeeb1fa89"
+                },
+                "type": "structure"
+            }
+        }
+    ],
+    "needs": [
+        {
+            "path": "fs.public",
+            "handle": "Public"
+        },
+        {
+            "path": "volumes.bfdb387b-9eab-4a3f-9402-c5f478e60afb",
+            "handle": "publicAsset"
+        },
+        {
+            "path": "fields.4227d4d3-78dc-46a0-a113-6fca08453b44",
+            "handle": "image"
+        },
+        {
+            "path": "fields.4986ef6b-1633-46ff-ad1d-7c21eb54a7a7",
+            "handle": "images"
+        }
+    ]
+}

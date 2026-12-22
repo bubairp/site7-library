@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="40" viewBox="0 0 170 40" role="img" aria-label="Tidewater">
+  <g fill="#2a2b2f">
+    <path d="M4 18c4-4 8-4 12 0s8 4 12 0 8-4 4 0M4 27c4-4 8-4 12 0s8 4 12 0" fill="none" stroke="#2a2b2f" stroke-width="3" stroke-linecap="round"></path>
+    <text x="46" y="27" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="400" letter-spacing="0.2">Tidewater</text>
+  </g>
+</svg>

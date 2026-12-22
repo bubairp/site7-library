@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="40" viewBox="0 0 220 40" role="img" aria-label="Oak &amp; Ledger">
+  <g fill="#2a2b2f">
+    <path d="M18 4c-8 6-12 12-12 18a12 12 0 0 0 24 0c0-6-4-12-12-18zm-1.5 10h3v20h-3z"></path>
+    <text x="46" y="27" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="400" letter-spacing="0.2">Oak &amp; Ledger</text>
+  </g>
+</svg>
