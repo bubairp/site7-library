@@ -978,16 +978,16 @@
             "handle": "switchOff"
         },
         {
-            "path": "fields.2b44b0f4-8f0e-4236-8577-3223ac49483d",
-            "handle": "colorPalette"
-        },
-        {
             "path": "fields.75f1f897-0b83-4cc6-87a5-46993198f215",
             "handle": "textAlign"
         },
         {
             "path": "fields.841d5d31-b4c7-4955-ab98-7baad886a211",
             "handle": "linkUrl"
+        },
+        {
+            "path": "fields.2b44b0f4-8f0e-4236-8577-3223ac49483d",
+            "handle": "colorPalette"
         },
         {
             "path": "entryTypes.b614767d-36bf-4981-911a-09ac70d628a0",

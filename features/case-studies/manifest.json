@@ -2,7 +2,7 @@
     "format": 1,
     "type": "feature",
     "handle": "case-studies",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "title": "Case Studies",
     "description": "Client projects told as stories: the challenge, the work and the results, with a list page.",
     "sections": [
@@ -26,5 +26,5 @@
         "case-study"
     ],
     "elements": [],
-    "fingerprint": "ca6f065b4f3930b3f9c735837aff6254"
+    "fingerprint": "cdc9ed1f55f6fc93c85e839729427e02"
 }

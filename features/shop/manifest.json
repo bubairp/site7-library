@@ -2,7 +2,7 @@
     "format": 1,
     "type": "feature",
     "handle": "shop",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "title": "Shop",
     "description": "Products and books with categories, prices, sales and customer reviews, a shop page and a page for each product.",
     "sections": [
@@ -33,6 +33,9 @@
     "entryTemplates": [
         "product"
     ],
-    "elements": ["elProductDetails", "elProductReviews"],
-    "fingerprint": "d8f68b3a4c9ee86b12ec7589e82b4941"
+    "elements": [
+        "elProductDetails",
+        "elProductReviews"
+    ],
+    "fingerprint": "c04b69386d1390cc2a659a96f58458c5"
 }

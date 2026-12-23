@@ -246,24 +246,6 @@
                                         "width": 100
                                     },
                                     {
-                                        "dateAdded": "2025-09-19T05:36:09+00:00",
-                                        "editCondition": null,
-                                        "elementCondition": null,
-                                        "elementEditCondition": null,
-                                        "fieldUid": "dfab0b89-08b3-4f43-b5a2-921e6dce529e",
-                                        "handle": null,
-                                        "instructions": null,
-                                        "label": null,
-                                        "oldFieldUid": null,
-                                        "required": false,
-                                        "tip": null,
-                                        "type": "craft\\fieldlayoutelements\\CustomField",
-                                        "uid": "b8b98702-8bf0-43b0-b35f-7a0e82b94bb0",
-                                        "userCondition": null,
-                                        "warning": null,
-                                        "width": 100
-                                    },
-                                    {
                                         "dateAdded": "2025-09-25T08:33:59+00:00",
                                         "editCondition": null,
                                         "elementCondition": null,
@@ -451,28 +433,8 @@
             "handle": "cssClasses"
         },
         {
-            "path": "fields.2dab540b-af13-406a-8f25-462189148f89",
-            "handle": "singleContainerWidth"
-        },
-        {
-            "path": "fields.6bbf32fb-e157-4619-8e79-f324421f2994",
-            "handle": "colorLibrary"
-        },
-        {
             "path": "fields.2f1a4a0f-a931-42c0-93ff-81370cbf18c1",
             "handle": "switchOff"
-        },
-        {
-            "path": "fields.2b44b0f4-8f0e-4236-8577-3223ac49483d",
-            "handle": "colorPalette"
-        },
-        {
-            "path": "entryTypes.0b3036af-d40d-46e5-9c68-2f59a27225d7",
-            "handle": "pageStyle"
-        },
-        {
-            "path": "fields.dfab0b89-08b3-4f43-b5a2-921e6dce529e",
-            "handle": "pageStyle"
         },
         {
             "path": "fields.75f1f897-0b83-4cc6-87a5-46993198f215",
@@ -489,6 +451,10 @@
         {
             "path": "fields.841d5d31-b4c7-4955-ab98-7baad886a211",
             "handle": "linkUrl"
+        },
+        {
+            "path": "fields.2b44b0f4-8f0e-4236-8577-3223ac49483d",
+            "handle": "colorPalette"
         },
         {
             "path": "entryTypes.b614767d-36bf-4981-911a-09ac70d628a0",

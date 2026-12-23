@@ -785,24 +785,6 @@
                                         "userCondition": null
                                     },
                                     {
-                                        "dateAdded": "2025-09-17T13:46:15+00:00",
-                                        "editCondition": null,
-                                        "elementCondition": null,
-                                        "elementEditCondition": null,
-                                        "fieldUid": "dfab0b89-08b3-4f43-b5a2-921e6dce529e",
-                                        "handle": null,
-                                        "instructions": null,
-                                        "label": null,
-                                        "oldFieldUid": null,
-                                        "required": false,
-                                        "tip": null,
-                                        "type": "craft\\fieldlayoutelements\\CustomField",
-                                        "uid": "1d41725a-91ae-49a4-b13e-60e8aea5bed2",
-                                        "userCondition": null,
-                                        "warning": null,
-                                        "width": 100
-                                    },
-                                    {
                                         "dateAdded": null,
                                         "editCondition": null,
                                         "elementCondition": null,
@@ -1051,6 +1033,7 @@
                                         "handle": "featureImage",
                                         "instructions": null,
                                         "label": "Feature Image",
+                                        "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
@@ -1068,6 +1051,7 @@
                                         "handle": "image",
                                         "instructions": null,
                                         "label": "Product Thumb Image",
+                                        "oldFieldUid": null,
                                         "required": true,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
@@ -1085,6 +1069,7 @@
                                         "handle": null,
                                         "instructions": null,
                                         "label": "Product Gallery Images",
+                                        "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
@@ -1109,6 +1094,7 @@
                                         "handle": null,
                                         "instructions": null,
                                         "label": "Category",
+                                        "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
@@ -1126,6 +1112,7 @@
                                         "handle": null,
                                         "instructions": null,
                                         "label": null,
+                                        "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
@@ -1150,6 +1137,7 @@
                                         "handle": "productDiscription",
                                         "instructions": null,
                                         "label": null,
+                                        "oldFieldUid": null,
                                         "required": true,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
@@ -1167,6 +1155,7 @@
                                         "handle": null,
                                         "instructions": null,
                                         "label": "Author",
+                                        "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
@@ -1184,6 +1173,7 @@
                                         "handle": "publisher",
                                         "instructions": null,
                                         "label": "Publisher",
+                                        "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
@@ -1201,6 +1191,7 @@
                                         "handle": "publishDate",
                                         "instructions": null,
                                         "label": "Publish date",
+                                        "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
@@ -1218,6 +1209,7 @@
                                         "handle": "isbn",
                                         "instructions": null,
                                         "label": "ISBN",
+                                        "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
@@ -1235,6 +1227,7 @@
                                         "handle": "pageCount",
                                         "instructions": null,
                                         "label": "Pages",
+                                        "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
@@ -1252,6 +1245,7 @@
                                         "handle": "bookFormat",
                                         "instructions": "For example Paperback, Hardcover or E-book.",
                                         "label": "Format",
+                                        "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
@@ -1269,6 +1263,7 @@
                                         "handle": null,
                                         "instructions": null,
                                         "label": null,
+                                        "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
@@ -1286,6 +1281,7 @@
                                         "handle": null,
                                         "instructions": null,
                                         "label": "Sale price",
+                                        "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
@@ -1303,6 +1299,7 @@
                                         "handle": "showPrice",
                                         "instructions": "Off: no price is shown (price on request).",
                                         "label": "Show price",
+                                        "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
@@ -1320,6 +1317,7 @@
                                         "handle": null,
                                         "instructions": null,
                                         "label": null,
+                                        "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
@@ -1337,6 +1335,7 @@
                                         "handle": null,
                                         "instructions": null,
                                         "label": "Show Share Button",
+                                        "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
@@ -1354,6 +1353,7 @@
                                         "handle": "showSpecifications",
                                         "instructions": null,
                                         "label": "Show specifications",
+                                        "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
@@ -1371,6 +1371,7 @@
                                         "handle": "showReviews",
                                         "instructions": null,
                                         "label": "Show reviews",
+                                        "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
@@ -1388,6 +1389,7 @@
                                         "handle": "showRelated",
                                         "instructions": null,
                                         "label": "Show related products",
+                                        "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
@@ -1412,6 +1414,7 @@
                                         "handle": "highlightQuote",
                                         "instructions": null,
                                         "label": "Quote / Highlight Text",
+                                        "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
@@ -1429,6 +1432,7 @@
                                         "handle": null,
                                         "instructions": null,
                                         "label": "Product Features",
+                                        "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
@@ -1445,23 +1449,6 @@
                                         "userCondition": null
                                     },
                                     {
-                                        "dateAdded": "2025-09-17T13:46:15+00:00",
-                                        "editCondition": null,
-                                        "elementCondition": null,
-                                        "elementEditCondition": null,
-                                        "fieldUid": "dfab0b89-08b3-4f43-b5a2-921e6dce529e",
-                                        "handle": null,
-                                        "instructions": null,
-                                        "label": null,
-                                        "required": false,
-                                        "tip": null,
-                                        "type": "craft\\fieldlayoutelements\\CustomField",
-                                        "uid": "ba549786-9dbe-4450-a62d-8fa5e7587a5b",
-                                        "userCondition": null,
-                                        "warning": null,
-                                        "width": 100
-                                    },
-                                    {
                                         "dateAdded": null,
                                         "editCondition": null,
                                         "elementCondition": null,
@@ -1470,6 +1457,7 @@
                                         "handle": "hideFooterNewsletter",
                                         "instructions": "Turn on to hide the newsletter section above the footer on this page.",
                                         "label": "Hide Footer Newsletter",
+                                        "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
@@ -1495,6 +1483,7 @@
                                         "handle": null,
                                         "instructions": null,
                                         "label": null,
+                                        "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
@@ -1520,6 +1509,7 @@
                                         "handle": null,
                                         "instructions": null,
                                         "label": null,
+                                        "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
@@ -1673,28 +1663,8 @@
             "handle": "cssClasses"
         },
         {
-            "path": "fields.2dab540b-af13-406a-8f25-462189148f89",
-            "handle": "singleContainerWidth"
-        },
-        {
-            "path": "fields.6bbf32fb-e157-4619-8e79-f324421f2994",
-            "handle": "colorLibrary"
-        },
-        {
             "path": "fields.2f1a4a0f-a931-42c0-93ff-81370cbf18c1",
             "handle": "switchOff"
-        },
-        {
-            "path": "fields.2b44b0f4-8f0e-4236-8577-3223ac49483d",
-            "handle": "colorPalette"
-        },
-        {
-            "path": "entryTypes.0b3036af-d40d-46e5-9c68-2f59a27225d7",
-            "handle": "pageStyle"
-        },
-        {
-            "path": "fields.dfab0b89-08b3-4f43-b5a2-921e6dce529e",
-            "handle": "pageStyle"
         },
         {
             "path": "fields.3a5a89e1-13d4-49eb-ae0c-ab882300ac0a",
@@ -1713,12 +1683,20 @@
             "handle": "shortDescription"
         },
         {
+            "path": "fields.6bbf32fb-e157-4619-8e79-f324421f2994",
+            "handle": "colorLibrary"
+        },
+        {
             "path": "fields.12781b09-979c-42ed-beee-0413ce5e6a36",
             "handle": "imageVideo"
         },
         {
             "path": "fields.841d5d31-b4c7-4955-ab98-7baad886a211",
             "handle": "linkUrl"
+        },
+        {
+            "path": "fields.2b44b0f4-8f0e-4236-8577-3223ac49483d",
+            "handle": "colorPalette"
         },
         {
             "path": "entryTypes.b614767d-36bf-4981-911a-09ac70d628a0",

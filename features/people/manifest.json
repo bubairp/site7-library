@@ -2,7 +2,7 @@
     "format": 1,
     "type": "feature",
     "handle": "people",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "title": "People",
     "description": "Team members and authors in one list. A person's roles say which they are: on the team, an author, or both.",
     "sections": [
@@ -24,6 +24,9 @@
         "team-member",
         "author"
     ],
-    "elements": ["elPersonProfile", "elAuthorBox"],
-    "fingerprint": "bda102802b30c005a2068a370142389e"
+    "elements": [
+        "elPersonProfile",
+        "elAuthorBox"
+    ],
+    "fingerprint": "71fee20076c615571e1be4145af07195"
 }
