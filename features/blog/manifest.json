@@ -2,7 +2,7 @@
     "format": 1,
     "type": "feature",
     "handle": "blog",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "title": "Blog",
     "description": "Articles with categories and reader reviews, a blog list page and a page for each post.",
     "sections": [
@@ -34,5 +34,5 @@
         "blog-post"
     ],
     "elements": [],
-    "fingerprint": "35f45a8e0a22de379ee2873ab7f46593"
+    "fingerprint": "81f2bfa1d22c8b73d3f74a7c100b7ec7"
 }

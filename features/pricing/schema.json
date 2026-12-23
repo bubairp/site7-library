@@ -970,12 +970,12 @@
             "handle": "plainText"
         },
         {
-            "path": "fields.96a82c8f-a3a4-45f2-84f2-695c2d4a7fa2",
-            "handle": "cssClasses"
-        },
-        {
             "path": "fields.2f1a4a0f-a931-42c0-93ff-81370cbf18c1",
             "handle": "switchOff"
+        },
+        {
+            "path": "fields.96a82c8f-a3a4-45f2-84f2-695c2d4a7fa2",
+            "handle": "cssClasses"
         },
         {
             "path": "fields.75f1f897-0b83-4cc6-87a5-46993198f215",

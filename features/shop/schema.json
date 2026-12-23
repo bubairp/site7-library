@@ -53,21 +53,40 @@
                                         "width": 100
                                     },
                                     {
-                                        "dateAdded": "2026-05-14T10:52:15+00:00",
+                                        "dateAdded": null,
                                         "editCondition": null,
                                         "elementCondition": null,
                                         "elementEditCondition": null,
-                                        "fieldUid": "4227d4d3-78dc-46a0-a113-6fca08453b44",
-                                        "handle": "featureImage",
+                                        "fieldUid": "76d00c6d-1cfa-4977-8322-0bfa2e297408",
+                                        "handle": "h1Title",
                                         "instructions": null,
-                                        "label": "Feature Image",
+                                        "label": "Page H1 Title",
+                                        "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
-                                        "uid": "778df579-2a9d-46d0-8d24-8b15ad572483",
+                                        "uid": "521e6834-26e0-4e3f-afd0-d6acedac79a7",
                                         "userCondition": null,
                                         "warning": null,
-                                        "width": 100
+                                        "width": 75
+                                    },
+                                    {
+                                        "dateAdded": null,
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "2f1a4a0f-a931-42c0-93ff-81370cbf18c1",
+                                        "handle": "hideTitleHere",
+                                        "instructions": null,
+                                        "label": "Hide H1 title",
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "4148f3b2-e7d0-44ef-998f-6094000f070e",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 25
                                     },
                                     {
                                         "dateAdded": "2026-05-14T10:03:38+00:00",
@@ -78,6 +97,7 @@
                                         "handle": "shortDescription",
                                         "instructions": null,
                                         "label": "Short Description",
+                                        "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
@@ -85,6 +105,31 @@
                                         "userCondition": null,
                                         "warning": null,
                                         "width": 100
+                                    },
+                                    {
+                                        "dateAdded": "2026-05-14T10:52:15+00:00",
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "4227d4d3-78dc-46a0-a113-6fca08453b44",
+                                        "handle": "featureImage",
+                                        "instructions": null,
+                                        "label": "Feature Image",
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "778df579-2a9d-46d0-8d24-8b15ad572483",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 100
+                                    },
+                                    {
+                                        "dateAdded": null,
+                                        "elementCondition": null,
+                                        "type": "craft\\fieldlayoutelements\\HorizontalRule",
+                                        "uid": "7e9d0d5b-a869-49da-848d-f584c8ebbf43",
+                                        "userCondition": null
                                     },
                                     {
                                         "dateAdded": "2026-05-08T09:43:42+00:00",
@@ -95,6 +140,7 @@
                                         "handle": null,
                                         "instructions": null,
                                         "label": "Category Icon Image Or Class",
+                                        "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
@@ -128,6 +174,7 @@
                                         "handle": null,
                                         "instructions": null,
                                         "label": "Category Icon Image",
+                                        "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
@@ -161,6 +208,7 @@
                                         "handle": null,
                                         "instructions": null,
                                         "label": "Category Icon Class",
+                                        "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
@@ -178,27 +226,11 @@
                                         "handle": null,
                                         "instructions": null,
                                         "label": "Category Color",
+                                        "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
                                         "uid": "cb405ee4-634d-4726-a56f-884a2695dd78",
-                                        "userCondition": null,
-                                        "warning": null,
-                                        "width": 100
-                                    },
-                                    {
-                                        "dateAdded": null,
-                                        "editCondition": null,
-                                        "elementCondition": null,
-                                        "elementEditCondition": null,
-                                        "fieldUid": "2f1a4a0f-a931-42c0-93ff-81370cbf18c1",
-                                        "handle": "hideFooterNewsletter",
-                                        "instructions": "Turn on to hide the newsletter section above the footer on this page.",
-                                        "label": "Hide Footer Newsletter",
-                                        "required": false,
-                                        "tip": null,
-                                        "type": "craft\\fieldlayoutelements\\CustomField",
-                                        "uid": "77e8a92e-a71b-4bc9-9356-9e2fd752de2c",
                                         "userCondition": null,
                                         "warning": null,
                                         "width": 100
@@ -220,6 +252,7 @@
                                         "handle": null,
                                         "instructions": "Leave empty for this page's default. Layout 1: text beside a framed image. Layout 2: centred text with a wide image below. Layout 3: full-width image behind the text.",
                                         "label": "Banner Layout",
+                                        "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
@@ -237,6 +270,7 @@
                                         "handle": "hideBanner",
                                         "instructions": "Turn on to show this page without its banner.",
                                         "label": "Hide Banner",
+                                        "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
@@ -254,6 +288,7 @@
                                         "handle": null,
                                         "instructions": "Optional. Without slides the banner shows this entry's title, short description and feature image.",
                                         "label": null,
+                                        "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
@@ -279,6 +314,7 @@
                                         "handle": null,
                                         "instructions": null,
                                         "label": null,
+                                        "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
@@ -290,6 +326,76 @@
                                 ],
                                 "name": "Content",
                                 "uid": "e10db953-4906-4b87-98f2-7f1ed2a9381a",
+                                "userCondition": null
+                            },
+                            {
+                                "elementCondition": null,
+                                "elements": [
+                                    {
+                                        "dateAdded": null,
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "30836dac-1d1c-455a-aafc-66018af51718",
+                                        "handle": null,
+                                        "instructions": null,
+                                        "label": null,
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "5984e35b-4195-4373-bbd4-df3105d85097",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 100
+                                    },
+                                    {
+                                        "dateAdded": null,
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "2f1a4a0f-a931-42c0-93ff-81370cbf18c1",
+                                        "handle": "hideFooterNewsletter",
+                                        "instructions": "Turn on to hide the newsletter section above the footer on this page.",
+                                        "label": "Hide Footer Newsletter",
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "77e8a92e-a71b-4bc9-9356-9e2fd752de2c",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 100
+                                    }
+                                ],
+                                "name": "Style",
+                                "uid": "ae8ff8f3-9376-42b1-bac1-b100797e4cb1",
+                                "userCondition": null
+                            },
+                            {
+                                "elementCondition": null,
+                                "elements": [
+                                    {
+                                        "dateAdded": null,
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "48ac3790-5f1b-4a76-b88b-941f3a65531c",
+                                        "handle": null,
+                                        "instructions": null,
+                                        "label": null,
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "d8df3394-ef0f-4e7a-94b5-0854e48d3ebb",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 100
+                                    }
+                                ],
+                                "name": "SEO",
+                                "uid": "05c3abd5-144c-4d89-8401-c7cbd276ea1a",
                                 "userCondition": null
                             }
                         ],
@@ -469,6 +575,60 @@
                                         "width": 100
                                     },
                                     {
+                                        "dateAdded": null,
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "76d00c6d-1cfa-4977-8322-0bfa2e297408",
+                                        "handle": "h1Title",
+                                        "instructions": null,
+                                        "label": "Page H1 Title",
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "6e286397-bcce-4364-9c27-dcf02620044b",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 75
+                                    },
+                                    {
+                                        "dateAdded": null,
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "2f1a4a0f-a931-42c0-93ff-81370cbf18c1",
+                                        "handle": "hideTitleHere",
+                                        "instructions": null,
+                                        "label": "Hide H1 title",
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "604478d3-4fd1-47db-8942-73732fa49357",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 25
+                                    },
+                                    {
+                                        "dateAdded": "2025-08-14T07:17:22+00:00",
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "67b7863f-e411-46fb-a8f5-7cf4e4df7529",
+                                        "handle": "productDiscription",
+                                        "instructions": null,
+                                        "label": "Short Description",
+                                        "oldFieldUid": null,
+                                        "required": true,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "f11b065f-ef7d-4884-afa3-c9c83ea0f4f4",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 100
+                                    },
+                                    {
                                         "dateAdded": "2025-08-12T10:38:45+00:00",
                                         "editCondition": null,
                                         "elementCondition": null,
@@ -503,6 +663,13 @@
                                         "userCondition": null,
                                         "warning": null,
                                         "width": 50
+                                    },
+                                    {
+                                        "dateAdded": null,
+                                        "elementCondition": null,
+                                        "type": "craft\\fieldlayoutelements\\HorizontalRule",
+                                        "uid": "6dc32052-c662-4d6f-972f-2a4625ba785d",
+                                        "userCondition": null
                                     },
                                     {
                                         "dateAdded": "2025-08-14T08:08:47+00:00",
@@ -571,24 +738,6 @@
                                         "type": "craft\\fieldlayoutelements\\HorizontalRule",
                                         "uid": "640b11a7-e65b-4dc4-a0e8-e186fe86009c",
                                         "userCondition": null
-                                    },
-                                    {
-                                        "dateAdded": "2025-08-14T07:17:22+00:00",
-                                        "editCondition": null,
-                                        "elementCondition": null,
-                                        "elementEditCondition": null,
-                                        "fieldUid": "67b7863f-e411-46fb-a8f5-7cf4e4df7529",
-                                        "handle": "productDiscription",
-                                        "instructions": null,
-                                        "label": null,
-                                        "oldFieldUid": null,
-                                        "required": true,
-                                        "tip": null,
-                                        "type": "craft\\fieldlayoutelements\\CustomField",
-                                        "uid": "f11b065f-ef7d-4884-afa3-c9c83ea0f4f4",
-                                        "userCondition": null,
-                                        "warning": null,
-                                        "width": 100
                                     },
                                     {
                                         "dateAdded": "2026-10-14T12:00:00+00:00",
@@ -776,13 +925,32 @@
                                         "userCondition": null,
                                         "warning": null,
                                         "width": 100
-                                    },
+                                    }
+                                ],
+                                "name": "Page",
+                                "uid": "1298d9b6-f925-4abf-ab62-dab75c0f7edf",
+                                "userCondition": null
+                            },
+                            {
+                                "elementCondition": null,
+                                "elements": [
                                     {
-                                        "dateAdded": "2026-05-11T07:46:52+00:00",
+                                        "dateAdded": null,
+                                        "editCondition": null,
                                         "elementCondition": null,
-                                        "type": "craft\\fieldlayoutelements\\HorizontalRule",
-                                        "uid": "de21e107-8673-448b-8b4d-9f5ddc337cdd",
-                                        "userCondition": null
+                                        "elementEditCondition": null,
+                                        "fieldUid": "3a5a89e1-13d4-49eb-ae0c-ab882300ac0a",
+                                        "handle": null,
+                                        "instructions": "Layout 1: text beside a framed image. Layout 2: centred text with a wide image below. Layout 3: full-width image behind the text. Slides without an image show a plain text band.",
+                                        "label": "Banner Layout",
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "45ec86b0-fe79-4b60-b168-13cf5d813ac9",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 75
                                     },
                                     {
                                         "dateAdded": null,
@@ -790,21 +958,39 @@
                                         "elementCondition": null,
                                         "elementEditCondition": null,
                                         "fieldUid": "2f1a4a0f-a931-42c0-93ff-81370cbf18c1",
-                                        "handle": "hideFooterNewsletter",
-                                        "instructions": "Turn on to hide the newsletter section above the footer on this page.",
-                                        "label": "Hide Footer Newsletter",
+                                        "handle": "hideBanner",
+                                        "instructions": "Turn on to show this page without its banner.",
+                                        "label": "Hide Banner",
                                         "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
-                                        "uid": "24ceb54a-9bee-4e2c-88e4-188c855b6eed",
+                                        "uid": "ac85af9a-b8ad-4bf4-b3bb-d025ca79ee4c",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 25
+                                    },
+                                    {
+                                        "dateAdded": null,
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "919d7529-ee9e-4b4c-9fc1-0693659bbe89",
+                                        "handle": null,
+                                        "instructions": null,
+                                        "label": null,
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "f66a74f9-5efc-4a3c-8480-fcc2ffccd283",
                                         "userCondition": null,
                                         "warning": null,
                                         "width": 100
                                     }
                                 ],
-                                "name": "Page",
-                                "uid": "1298d9b6-f925-4abf-ab62-dab75c0f7edf",
+                                "name": "Banner",
+                                "uid": "071cc477-1d43-417f-a1c5-9d9060fdeae8",
                                 "userCondition": null
                             },
                             {
@@ -831,6 +1017,50 @@
                                 ],
                                 "name": "Content",
                                 "uid": "b6c1a91a-cce0-44fe-9578-25bc5dfe2e9d",
+                                "userCondition": null
+                            },
+                            {
+                                "elementCondition": null,
+                                "elements": [
+                                    {
+                                        "dateAdded": null,
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "30836dac-1d1c-455a-aafc-66018af51718",
+                                        "handle": null,
+                                        "instructions": null,
+                                        "label": null,
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "f132bf32-a41d-41e5-83ec-c3574044e072",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 100
+                                    },
+                                    {
+                                        "dateAdded": null,
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "2f1a4a0f-a931-42c0-93ff-81370cbf18c1",
+                                        "handle": "hideFooterNewsletter",
+                                        "instructions": "Turn on to hide the newsletter section above the footer on this page.",
+                                        "label": "Hide Footer Newsletter",
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "24ceb54a-9bee-4e2c-88e4-188c855b6eed",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 100
+                                    }
+                                ],
+                                "name": "Style",
+                                "uid": "9de26308-6422-472f-9d94-4f8cdb8e4b3c",
                                 "userCondition": null
                             },
                             {
@@ -1025,6 +1255,60 @@
                                         "width": 100
                                     },
                                     {
+                                        "dateAdded": null,
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "76d00c6d-1cfa-4977-8322-0bfa2e297408",
+                                        "handle": "h1Title",
+                                        "instructions": null,
+                                        "label": "Page H1 Title",
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "6c46993c-d243-4f41-bc69-eefeb9d4d7d3",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 75
+                                    },
+                                    {
+                                        "dateAdded": null,
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "2f1a4a0f-a931-42c0-93ff-81370cbf18c1",
+                                        "handle": "hideTitleHere",
+                                        "instructions": null,
+                                        "label": "Hide H1 title",
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "cd75e2ba-ce13-4d03-9a2f-6c8aafc8f434",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 25
+                                    },
+                                    {
+                                        "dateAdded": "2025-08-14T07:17:22+00:00",
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "67b7863f-e411-46fb-a8f5-7cf4e4df7529",
+                                        "handle": "productDiscription",
+                                        "instructions": null,
+                                        "label": "Short Description",
+                                        "oldFieldUid": null,
+                                        "required": true,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "6783bad5-132c-4aa2-8a74-c4834be403d8",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 100
+                                    },
+                                    {
                                         "dateAdded": "2025-08-12T10:38:45+00:00",
                                         "editCondition": null,
                                         "elementCondition": null,
@@ -1059,6 +1343,13 @@
                                         "userCondition": null,
                                         "warning": null,
                                         "width": 50
+                                    },
+                                    {
+                                        "dateAdded": null,
+                                        "elementCondition": null,
+                                        "type": "craft\\fieldlayoutelements\\HorizontalRule",
+                                        "uid": "bea45ff9-21c0-4489-b092-5f5a952cd3f7",
+                                        "userCondition": null
                                     },
                                     {
                                         "dateAdded": "2025-08-14T08:08:47+00:00",
@@ -1127,24 +1418,6 @@
                                         "type": "craft\\fieldlayoutelements\\HorizontalRule",
                                         "uid": "b70399e6-59d5-493a-abbc-2d70f6d3d042",
                                         "userCondition": null
-                                    },
-                                    {
-                                        "dateAdded": "2025-08-14T07:17:22+00:00",
-                                        "editCondition": null,
-                                        "elementCondition": null,
-                                        "elementEditCondition": null,
-                                        "fieldUid": "67b7863f-e411-46fb-a8f5-7cf4e4df7529",
-                                        "handle": "productDiscription",
-                                        "instructions": null,
-                                        "label": null,
-                                        "oldFieldUid": null,
-                                        "required": true,
-                                        "tip": null,
-                                        "type": "craft\\fieldlayoutelements\\CustomField",
-                                        "uid": "6783bad5-132c-4aa2-8a74-c4834be403d8",
-                                        "userCondition": null,
-                                        "warning": null,
-                                        "width": 100
                                     },
                                     {
                                         "dateAdded": "2026-10-14T12:00:00+00:00",
@@ -1440,13 +1713,32 @@
                                         "userCondition": null,
                                         "warning": null,
                                         "width": 100
-                                    },
+                                    }
+                                ],
+                                "name": "Page",
+                                "uid": "e87191cc-d07e-4846-94db-e51f645d7286",
+                                "userCondition": null
+                            },
+                            {
+                                "elementCondition": null,
+                                "elements": [
                                     {
-                                        "dateAdded": "2026-05-11T07:46:52+00:00",
+                                        "dateAdded": null,
+                                        "editCondition": null,
                                         "elementCondition": null,
-                                        "type": "craft\\fieldlayoutelements\\HorizontalRule",
-                                        "uid": "f8396527-1baa-4ddc-a2ac-33ba69db5f87",
-                                        "userCondition": null
+                                        "elementEditCondition": null,
+                                        "fieldUid": "3a5a89e1-13d4-49eb-ae0c-ab882300ac0a",
+                                        "handle": null,
+                                        "instructions": "Layout 1: text beside a framed image. Layout 2: centred text with a wide image below. Layout 3: full-width image behind the text. Slides without an image show a plain text band.",
+                                        "label": "Banner Layout",
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "bc635423-a0db-440d-b0c9-bc5dd0278c0c",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 75
                                     },
                                     {
                                         "dateAdded": null,
@@ -1454,21 +1746,39 @@
                                         "elementCondition": null,
                                         "elementEditCondition": null,
                                         "fieldUid": "2f1a4a0f-a931-42c0-93ff-81370cbf18c1",
-                                        "handle": "hideFooterNewsletter",
-                                        "instructions": "Turn on to hide the newsletter section above the footer on this page.",
-                                        "label": "Hide Footer Newsletter",
+                                        "handle": "hideBanner",
+                                        "instructions": "Turn on to show this page without its banner.",
+                                        "label": "Hide Banner",
                                         "oldFieldUid": null,
                                         "required": false,
                                         "tip": null,
                                         "type": "craft\\fieldlayoutelements\\CustomField",
-                                        "uid": "a4aabe98-efe3-4a21-ab45-c8d5d5167a8b",
+                                        "uid": "e96ae223-d4d0-46b2-95b5-5fdc635b5f87",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 25
+                                    },
+                                    {
+                                        "dateAdded": null,
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "919d7529-ee9e-4b4c-9fc1-0693659bbe89",
+                                        "handle": null,
+                                        "instructions": null,
+                                        "label": null,
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "cf7b54df-69c1-455a-9faf-43f06ed445c3",
                                         "userCondition": null,
                                         "warning": null,
                                         "width": 100
                                     }
                                 ],
-                                "name": "Page",
-                                "uid": "e87191cc-d07e-4846-94db-e51f645d7286",
+                                "name": "Banner",
+                                "uid": "7b903869-2e92-4f72-9af6-ce11292ed4ad",
                                 "userCondition": null
                             },
                             {
@@ -1495,6 +1805,50 @@
                                 ],
                                 "name": "Content",
                                 "uid": "cda13e2b-ae23-49f8-8185-641568201490",
+                                "userCondition": null
+                            },
+                            {
+                                "elementCondition": null,
+                                "elements": [
+                                    {
+                                        "dateAdded": null,
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "30836dac-1d1c-455a-aafc-66018af51718",
+                                        "handle": null,
+                                        "instructions": null,
+                                        "label": null,
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "271d0aff-a591-441e-b8b0-a871feb091b3",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 100
+                                    },
+                                    {
+                                        "dateAdded": null,
+                                        "editCondition": null,
+                                        "elementCondition": null,
+                                        "elementEditCondition": null,
+                                        "fieldUid": "2f1a4a0f-a931-42c0-93ff-81370cbf18c1",
+                                        "handle": "hideFooterNewsletter",
+                                        "instructions": "Turn on to hide the newsletter section above the footer on this page.",
+                                        "label": "Hide Footer Newsletter",
+                                        "oldFieldUid": null,
+                                        "required": false,
+                                        "tip": null,
+                                        "type": "craft\\fieldlayoutelements\\CustomField",
+                                        "uid": "a4aabe98-efe3-4a21-ab45-c8d5d5167a8b",
+                                        "userCondition": null,
+                                        "warning": null,
+                                        "width": 100
+                                    }
+                                ],
+                                "name": "Style",
+                                "uid": "488f47d1-0ebd-47c9-892e-4db8c6d05c50",
                                 "userCondition": null
                             },
                             {
@@ -1627,6 +1981,18 @@
             "handle": "editorFull"
         },
         {
+            "path": "fields.76d00c6d-1cfa-4977-8322-0bfa2e297408",
+            "handle": "plainText"
+        },
+        {
+            "path": "fields.2f1a4a0f-a931-42c0-93ff-81370cbf18c1",
+            "handle": "switchOff"
+        },
+        {
+            "path": "fields.67b7863f-e411-46fb-a8f5-7cf4e4df7529",
+            "handle": "shortDescription"
+        },
+        {
             "path": "fields.4227d4d3-78dc-46a0-a113-6fca08453b44",
             "handle": "image"
         },
@@ -1643,16 +2009,12 @@
             "handle": "personRoles"
         },
         {
-            "path": "fields.76d00c6d-1cfa-4977-8322-0bfa2e297408",
-            "handle": "plainText"
+            "path": "fields.a1cf70be-9fcd-44cd-88b5-3ec49ce3dc12",
+            "handle": "Description"
         },
         {
             "path": "fields.78507861-ed14-4d42-a42d-525ddca79548",
             "handle": "email"
-        },
-        {
-            "path": "fields.a1cf70be-9fcd-44cd-88b5-3ec49ce3dc12",
-            "handle": "Description"
         },
         {
             "path": "fields.b99e6f30-852f-4d75-9a93-38e3613f047a",
@@ -1661,10 +2023,6 @@
         {
             "path": "fields.96a82c8f-a3a4-45f2-84f2-695c2d4a7fa2",
             "handle": "cssClasses"
-        },
-        {
-            "path": "fields.2f1a4a0f-a931-42c0-93ff-81370cbf18c1",
-            "handle": "switchOff"
         },
         {
             "path": "fields.3a5a89e1-13d4-49eb-ae0c-ab882300ac0a",
@@ -1677,10 +2035,6 @@
         {
             "path": "fields.75f1f897-0b83-4cc6-87a5-46993198f215",
             "handle": "textAlign"
-        },
-        {
-            "path": "fields.67b7863f-e411-46fb-a8f5-7cf4e4df7529",
-            "handle": "shortDescription"
         },
         {
             "path": "fields.6bbf32fb-e157-4619-8e79-f324421f2994",
@@ -2015,12 +2369,16 @@
             "handle": "featureCustom"
         },
         {
-            "path": "fields.583022f4-6c8e-4a40-ab0c-c2b0dd037a8a",
-            "handle": "switchOn"
+            "path": "fields.30836dac-1d1c-455a-aafc-66018af51718",
+            "handle": "builderPageStyle"
         },
         {
             "path": "fields.d155f34e-acdd-4499-a72a-c41e9f2a7888",
             "handle": "featureItemTable"
+        },
+        {
+            "path": "fields.583022f4-6c8e-4a40-ab0c-c2b0dd037a8a",
+            "handle": "switchOn"
         },
         {
             "path": "fields.72ab69bc-f934-469b-9160-90fb8a520816",

@@ -2,7 +2,7 @@
     "format": 1,
     "type": "feature",
     "handle": "portfolio",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "title": "Portfolio",
     "description": "Pieces of work with categories, a portfolio list page and a page for each item.",
     "sections": [
@@ -28,5 +28,5 @@
         "portfolio-item"
     ],
     "elements": [],
-    "fingerprint": "d20c79b8d4787eeae41d80c6e451e0b8"
+    "fingerprint": "ff895ddadd30d91ec0978a83ba4bab45"
 }

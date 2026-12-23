@@ -2,7 +2,7 @@
     "format": 1,
     "type": "feature",
     "handle": "pricing",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "title": "Pricing",
     "description": "Pricing plans with their features in groups, for pricing tables on any page.",
     "sections": [
@@ -26,5 +26,5 @@
     "elements": [
         "elPricingTable"
     ],
-    "fingerprint": "d971c4fd4a1bdb2574f60e57ee93bd3b"
+    "fingerprint": "0f75ecd05528215d542be31b0e9a64d6"
 }

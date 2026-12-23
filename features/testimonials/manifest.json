@@ -2,7 +2,7 @@
     "format": 1,
     "type": "feature",
     "handle": "testimonials",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "title": "Testimonials",
     "description": "What clients say about you, with their name, role and photo, to show on any page.",
     "sections": [
@@ -19,5 +19,5 @@
     "menu": null,
     "entryTemplates": [],
     "elements": [],
-    "fingerprint": "a290d48146629d899981d66529ba3fab"
+    "fingerprint": "f56dac7f195741a37aaab0b6c4274481"
 }

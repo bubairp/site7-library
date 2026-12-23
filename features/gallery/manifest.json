@@ -2,7 +2,7 @@
     "format": 1,
     "type": "feature",
     "handle": "gallery",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "title": "Gallery",
     "description": "Photo albums with categories, a gallery page and a page for each album.",
     "sections": [
@@ -26,5 +26,5 @@
     },
     "entryTemplates": [],
     "elements": [],
-    "fingerprint": "cd40694d004b9325d9a476b525c6e0f7"
+    "fingerprint": "f99a1f15f8d72c53e7fbb5186fd4d598"
 }
